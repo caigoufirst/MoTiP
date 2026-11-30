@@ -7,18 +7,18 @@
     },
     {
       "path": "LICENSE_STATUS.txt",
-      "bytes": 859,
-      "sha256": "5f628997311ddb65d845bb4d516d482965a22c1134449bb810825617869374b3"
+      "bytes": 895,
+      "sha256": "fda6a72e0d65bb89cdea82c9358c2a5270751d34820ef51c380dfc7ba6a95b35"
     },
     {
       "path": "README.md",
-      "bytes": 3923,
-      "sha256": "2eedd1c2f54de837f0fb530fbd836e7087b7c53a8fe9a54df12f6e35046c00e0"
+      "bytes": 4177,
+      "sha256": "850d316baf0feb859776cc91f0c90df0620d791ca363bfaf2f715e98a20e1d44"
     },
     {
       "path": "README_zh.md",
-      "bytes": 2808,
-      "sha256": "7a05e3423179e2b5fed08ba1a23e0a1392611c5cc64df023895f2b5d99118968"
+      "bytes": 2990,
+      "sha256": "94bd0da3cbf67fa5656c19e3c390fd39f2ce07ebc6a10e3fca5fbf8820079cee"
     },
     {
       "path": "configs/coad.paths.example.json",
@@ -37,8 +37,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES.md",
-      "bytes": 2754,
-      "sha256": "fe95c2e0deac76126055dfea051533e0a12647d3ce08481021de8ad14173a0a9"
+      "bytes": 2887,
+      "sha256": "1a94613391b1b0f4b4e0a8760b4f7e550392510bb01f33159e578e37ee5ae3d4"
     },
     {
       "path": "docs/REPRODUCING.md",
@@ -357,8 +357,8 @@
     },
     {
       "path": "provenance/PAPER_IDENTITY.json",
-      "bytes": 421,
-      "sha256": "304aafa2112c74ade836e0488ca60419f5b3e228be56f40e01839679f2c9e7a7"
+      "bytes": 569,
+      "sha256": "ad3bffedcd443e57c326929dff298f3b27639e77eea40917c430e472fa3f501c"
     },
     {
       "path": "provenance/SOURCE_MANIFEST.json",

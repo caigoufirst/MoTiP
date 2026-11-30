@@ -1,8 +1,9 @@
 License status: pending author/institution selection.
 
-No open-source license has been assigned to this repository. The authors have
-authorized publication of the source code; a code reuse license remains to be
-selected. Public availability does not itself assign a reuse license.
+No open-source license has been assigned to this repository. The repository
+remains private during submission. Public release is planned upon paper
+publication, subject to applicable third-party license restrictions. A code
+reuse license remains to be selected.
 
 Third-party components are referenced rather than bundled as model weights or
 installed libraries. The workflows use UNI2-h, PyTorch/torchvision, timm,

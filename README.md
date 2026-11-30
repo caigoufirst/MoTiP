@@ -15,7 +15,12 @@ pathology**. The manuscript snapshot is recorded in
 to be specified; see [license status](LICENSE_STATUS.txt).
 
 Repository: [caigoufirst/MoTiP](https://github.com/caigoufirst/MoTiP).
-Initial source release: `v0.1.0`.
+Private submission snapshot: `v0.1.0`.
+
+The implementation is not publicly available at initial submission. We plan to
+release the source code, training and evaluation configurations, and
+reproducibility materials upon publication, subject to applicable third-party
+license restrictions.
 
 ## Start here
 

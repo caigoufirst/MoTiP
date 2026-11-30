@@ -52,7 +52,9 @@ python scripts/run_checks.py --output /tmp/motip-checks
 尚待作者确定。原始切片、临床 Excel、IHGC 私有图像、编码器权重和模型文件不在
 本仓库中。
 
-仓库地址：https://github.com/caigoufirst/MoTiP 。首个代码版本为 `v0.1.0`。
+仓库地址：https://github.com/caigoufirst/MoTiP 。投稿阶段的私有代码版本为 `v0.1.0`。
+首次投稿时代码不公开。计划在论文发表时公开源代码、训练与评估配置，以及复现材料，
+但须遵守适用的第三方许可限制。
 
 代码发布不修改论文、图片、Overleaf 源码或已有实验结果。论文中的代码可用性声明
 应由作者在仓库公开后填写实际网址及版本。

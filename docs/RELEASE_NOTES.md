@@ -1,10 +1,11 @@
-# MoTiP source release
+# MoTiP private submission snapshot
 
-Code organization was completed on 2026-11-30. Public GitHub release was
-authorized by the author on 2026-12-01.
+Code organization was completed on 2026-11-30. On 2026-12-01, the author requested
+private GitHub storage during submission. Public release is planned upon paper
+publication, subject to applicable third-party license restrictions.
 
 Repository: https://github.com/caigoufirst/MoTiP
-Source release tag: `v0.1.0`
+Private snapshot tag: `v0.1.0`
 
 ## Changes made during code organization
 
