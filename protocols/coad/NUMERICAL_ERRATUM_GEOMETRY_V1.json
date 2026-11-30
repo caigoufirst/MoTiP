@@ -1,0 +1,37 @@
+{
+  "GPU_recomputation_required": false,
+  "acceptance": "Every window of three fixed pilot baselines and all tissue edit/restore states matches corrected independent raster graph; sampled distances exhaustive; full AP and coarse measurement equality on fixed AA pilot",
+  "affected_features": false,
+  "at": "2026-11-02T12:17:55.800577+00:00",
+  "cause": "GEOS spatial candidate query omitted some exact boundary-distance pairs at 224 pixels; integer distance is exactly 50176",
+  "code": [
+    {
+      "bytes": 1303,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/geometry_exact.py",
+      "sha256": "7727ca05c6a9da3420ecf10923dba8a855800fd1b40e200f599d7a64abced985"
+    },
+    {
+      "bytes": 12769,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/reusable_geometry.py",
+      "sha256": "9ac1270b50f16926652980028ce3f4b23403e71d57a16c26728fa23d4dac5acb"
+    }
+  ],
+  "correction": "Candidate-only spatial query padded to 225 pixels; exact integer acceptance stays distance_sq <= 50176 (112 um). Original graph states retained; corrected v2 cache used for formal work.",
+  "diagnosis": {
+    "bytes": 855,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/GEOMETRY_EQUALITY_BOUNDARY_DIAGNOSIS.json",
+    "sha256": "a399d177f77f89ca25386b5ae8f060a7031aefc31ab50b894a31102088d48ad9"
+  },
+  "exact_boundary_window_entries": 90,
+  "formal_models_or_test_responses_started": false,
+  "frozen": true,
+  "old_artifacts_preserved": true,
+  "scientific_threshold_changed": false,
+  "validated_roots": 19,
+  "validation": {
+    "bytes": 28535,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/REUSABLE_GEOMETRY_VALIDATION.json",
+    "sha256": "7e9766d190566aa4034f766576803207a79dc3ad13009c63d40c648cef1c829d"
+  },
+  "version": "COAD_NUMERICAL_ERRATUM_GEOMETRY_V1"
+}

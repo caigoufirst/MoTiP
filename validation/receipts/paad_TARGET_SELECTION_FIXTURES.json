@@ -1,0 +1,15 @@
+{
+  "at": "2026-11-30T23:48:29.264609+08:00",
+  "passed": true,
+  "synthetic_fixture": true,
+  "checks": [
+    "reserved_target_not_gated_by_original_five_compositions",
+    "coverage_priority_within_training_contribution_pool",
+    "budget_sufficient_condition_excludes_small_source_area",
+    "patient_order_invariance",
+    "explicit_no_candidate_retains_secondary_families",
+    "all_380_repeated_state_pairs_six_exact_context_encodings_match_independent_decoder"
+  ],
+  "source_sha256": "82be672b82daced4286cca37878c74ba0a3f0c8ab702a949b9baaee5dabdf4ca",
+  "selection_source_sha256": "df0b215b30f2b46d68c05e88450ccbe7eb44bb40ce01d5295c91232402c9015b"
+}

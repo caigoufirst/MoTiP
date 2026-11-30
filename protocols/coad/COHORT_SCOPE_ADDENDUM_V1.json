@@ -1,0 +1,76 @@
+{
+  "at": "2026-11-02T11:31:45.257982+00:00",
+  "authority": "user authorization to complete unresolved local operational definitions before evaluation",
+  "clinical": {
+    "age": "finite original years; training median and missing indicator from reference",
+    "clinical_semantics_fully_confirmed": false,
+    "endpoint": "provided table GDC-field-derived all-cause survival; event/time preserved, initial pathologic diagnosis origin supported by archived dictionary",
+    "sex": "MALE=1/FEMALE=0; unrecognized/missing sex cannot silently enter CT",
+    "stage": "Categorical Roman parent I/II/III/IV; registered A/B/C substages collapse to parent; unknow/unknown/missing -> unknown. Unrecognized strings fail, not silently coerced.",
+    "unresolved": [
+      "original table independent clinical adjudication",
+      "explicit H&E metadata for every WSI"
+    ]
+  },
+  "code": {
+    "bytes": 9572,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/cohort_scopes.py",
+    "sha256": "ebd18250373827b7a29a35a676c9aee96254df4f520003c2334bbd5d63eed123"
+  },
+  "formal_fits_started": false,
+  "frozen": true,
+  "outer_test_performance_or_response_used": false,
+  "primary_slide": "all candidate slides keep encoding/integrity accounting; choose first QC-passing verified slide sorted by SHA256(patient_id|slide_id), only after all candidate accounting",
+  "scope_tree": {
+    "all_training_scopes": "enumerate finite complete scope tree before formal fits, exact patient-set guards in dictionary and estimator",
+    "child_procedure_seed": "parent fit_seed+100003+1009*child_index",
+    "crossfit": "full selected procedure and separately selected procedure on each tuning-train subset",
+    "fixed_CT_generator_split": "3 event-stratified folds seed=CT fit_seed+7001, as source",
+    "motif_tuning": "repeat crossfit procedures and training-only dictionary/candidate/transform inside each outer inner-training subset; largest paired-one-SE lambda from 3 validation scores",
+    "no_parent_dictionary_reuse": true,
+    "outer": "5 event-stratified patient folds seed 2026103001",
+    "outer_fit_seed": "2026103001+100003+1009*zero_based_outer_index",
+    "procedure_tuning": "3 event-stratified folds seed=procedure fit_seed",
+    "version": "COAD_SCOPE_TREE_V1"
+  },
+  "source": [
+    {
+      "bytes": 12507,
+      "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/EXPERIMENT_PLAN.txt",
+      "sha256": "d12cb20e946ee0180a83832c9a9b8583399c6d98b88f6746c922b40689d4379b"
+    },
+    {
+      "bytes": 34552,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/gdc_annotations.tsv",
+      "sha256": "439ff8983ba964fa0d2be4ae480de4ba09745117004325abe79086b0e4b1209c"
+    },
+    {
+      "bytes": 1609,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/CLINICAL_DEFINITION_EVIDENCE.json",
+      "sha256": "bc7c8316d903da1915326e70639144c0c77ce57f9d2cb4bde38046264ed0eaaf"
+    }
+  ],
+  "source_conflicts": {
+    "adaptation": "Explicit source-identity conflict handling completed locally; original eligibility demands diagnostic primary COAD, but bundle does not give a notification conflict rule",
+    "affected": [
+      {
+        "evidence": "annotation category Case submitted is found to be a recurrence after submission",
+        "patient_id": "TCGA-AA-3525",
+        "reason": "primary_tumor_vs_recurrence_source_conflict"
+      },
+      {
+        "evidence": "BCR was notified case was Rectal",
+        "patient_id": "TCGA-AY-4071",
+        "reason": "colon_vs_rectum_source_conflict"
+      }
+    ],
+    "retained": "Prior malignancy alone and nonspecific pathology outside specification notifications retained with source flags; no test-performance filtering",
+    "rule": "Primary-diagnostic COAD cohort excludes explicit approved redactions, recurrence-after-submission annotation, or explicit current rectal-origin notification; quarantine contradictions, no guessed resolution"
+  },
+  "validation": {
+    "bytes": 635,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/COHORT_SCOPE_VALIDATION.json",
+    "sha256": "4427981382f4ab4ac3d7218b673d64e7bda637a86dc507e4ec395905aacfca1e"
+  },
+  "version": "COAD_COHORT_SCOPE_V1"
+}

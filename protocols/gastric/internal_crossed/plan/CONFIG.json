@@ -1,0 +1,245 @@
+{
+  "plan_id": "ABL266_LOCATION_RECIPIENT_V1",
+  "date": "2026-10-27",
+  "status": "planned_not_executed",
+  "scope": "Internal 30-patient, one frozen CT model, original-budget location-by-recipient crossing.",
+  "historical_run": "/data1/yixuandai/baseline_motif_identification_efficiency_v1_21_20261019_004333",
+  "plan_root": "/data/yixuandai/dyx/ablation_266_plan_20261027",
+  "python": "/data/yixuandai/project/envs/contextmotifsurv-v16-3p-v1/bin/python",
+  "output_pattern": "/data/yixuandai/pure_tissue_ecology_20261008/paper_internal_location_recipient_ABL266_run_<YYYYMMDD_HHMMSS>",
+  "stage_order": [
+    "K0",
+    "K1",
+    "K2",
+    "K3",
+    "K4",
+    "K5"
+  ],
+  "stop_after": "K5",
+  "patients": [
+    "TCGA-FP-7735",
+    "TCGA-FP-7916",
+    "TCGA-FP-7998",
+    "TCGA-FP-8099",
+    "TCGA-FP-8209",
+    "TCGA-FP-8211",
+    "TCGA-FP-8631",
+    "TCGA-HJ-7597",
+    "TCGA-HU-8244",
+    "TCGA-HU-8245",
+    "TCGA-HU-8249",
+    "TCGA-HU-8604",
+    "TCGA-HU-A4G2",
+    "TCGA-HU-A4GC",
+    "TCGA-HU-A4GJ",
+    "TCGA-HU-A4GX",
+    "TCGA-HU-A4H5",
+    "TCGA-HU-A4H6",
+    "TCGA-HU-A4H8",
+    "TCGA-RD-A7BS",
+    "TCGA-RD-A7BT",
+    "TCGA-RD-A7BW",
+    "TCGA-RD-A7C1",
+    "TCGA-RD-A8N0",
+    "TCGA-RD-A8N1",
+    "TCGA-RD-A8N2",
+    "TCGA-RD-A8N4",
+    "TCGA-RD-A8N6",
+    "TCGA-RD-A8N9",
+    "TCGA-RD-A8NB"
+  ],
+  "source_counts": {
+    "FP": 7,
+    "HJ": 1,
+    "HU": 11,
+    "RD": 11
+  },
+  "models": [
+    {
+      "model_identity": "CT/CLOSURE_FULL111/slot25",
+      "analysis_role": "primary",
+      "path": "/data/yixuandai/pure_tissue_ecology_20261008/baseline_motif_triangle_closeout_v1_11_20261017_001411/models/s25_CT_CLOSURE_FULL111_frozen.pkl",
+      "sha256": "a4d6cd32532acff606315bfd88465555fc0afc224872ba26f1522be4ebf02997",
+      "forward": "full_outer_frozen_forward",
+      "new_survival_fit": "False"
+    }
+  ],
+  "seeds": [
+    20261015,
+    20261016,
+    20261017
+  ],
+  "q_budgets": [
+    0.001,
+    0.0025,
+    0.005,
+    0.01,
+    0.025
+  ],
+  "arms": {
+    "M19": {
+      "location": "M",
+      "recipient": "S19",
+      "seeds": [
+        20261015,
+        20261016,
+        20261017
+      ],
+      "new": false
+    },
+    "Mnext": {
+      "location": "M",
+      "recipient": "original_runner_up",
+      "seeds": [
+        20261015,
+        20261016,
+        20261017
+      ],
+      "new_seeds": [
+        20261016,
+        20261017
+      ]
+    },
+    "W": {
+      "location": "W",
+      "recipient": "original_runner_up",
+      "deterministic": true,
+      "new": false
+    },
+    "W19": {
+      "location": "W",
+      "recipient": "S19",
+      "deterministic": true,
+      "new": true,
+      "constructed_ablation": true
+    }
+  },
+  "counts": {
+    "existing_logical_aliases": 750,
+    "new_logical_aliases": 450,
+    "total_logical_aliases": 1200,
+    "new_nonzero_logical_aliases": 346,
+    "history_reuse_logical_aliases": 164,
+    "new_unique_nonzero_states": 266,
+    "W19_new_unique": 106,
+    "Mnext_new_unique": 160,
+    "complete_query_paths": 240,
+    "four_endpoint_path_rows": 960,
+    "patient_arm_endpoint_rows": 480
+  },
+  "endpoints": [
+    {
+      "id": "risk730_abs_0.1pp",
+      "field": "delta_risk730",
+      "threshold": 0.001,
+      "primary": true
+    },
+    {
+      "id": "risk730_abs_0.05pp",
+      "field": "delta_risk730",
+      "threshold": 0.0005,
+      "primary": false
+    },
+    {
+      "id": "risk730_abs_0.2pp",
+      "field": "delta_risk730",
+      "threshold": 0.002,
+      "primary": false
+    },
+    {
+      "id": "eta_abs_0.005",
+      "field": "delta_eta",
+      "threshold": 0.005,
+      "primary": false
+    }
+  ],
+  "score": {
+    "a_star": "minimum_observed_actual_edited_area_div_original_S02_area_among_hit_queries",
+    "max_q": 0.025,
+    "formula": "1-a_star/0.025 if hit else 0",
+    "nonattainment_area": null,
+    "interpolation": false,
+    "technical_failure_score": null,
+    "seed_aggregation": "mean of three scores within patient"
+  },
+  "contrasts": {
+    "co_primary": [
+      "D_location_S19",
+      "D_location_next"
+    ],
+    "definitions": {
+      "D_location_S19": "mean_seed(E_M19)-E_W19",
+      "D_location_next": "mean_seed(E_Mnext)-E_W",
+      "D_recipient_M": "mean_seed(E_M19-E_Mnext)",
+      "D_recipient_W": "E_W19-E_W",
+      "I_location_recipient": "D_location_S19-D_location_next",
+      "D_strategy": "mean_seed(E_M19)-E_W"
+    },
+    "primary_response_endpoint": "risk730_abs_0.1pp",
+    "two_primary_interval_confidence": 0.975,
+    "all_other_intervals_descriptive": true
+  },
+  "statistics": {
+    "unit": "patient",
+    "patient_equal": true,
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 2026101921,
+    "reuse_draws": "/data1/yixuandai/baseline_motif_identification_efficiency_v1_21_20261019_004333/inputs/bootstrap_draws.npz",
+    "confidence": 0.975,
+    "quantiles": [
+      0.0125,
+      0.9875
+    ],
+    "bootstrap_units": [
+      "paired_patient",
+      "paired_source_cluster_patient_weighted"
+    ],
+    "seed_or_budget_rows_are_not_independent_patients": true,
+    "source_leave_one_out": true,
+    "primary_support_rule": "Each target-specific location effect requires patient and source-cluster lower bounds > 0; support across both targets requires all four lower bounds > 0.",
+    "existing_data_previously_seen": true,
+    "new_response_lock_required": true
+  },
+  "area_comparison": {
+    "exact_within_location_across_recipients": true,
+    "exact_between_location_rules": false,
+    "new_equal_area_masks": false,
+    "report_all_same_budget_area_pairs": true,
+    "exact_nonzero_area_overlap_descriptive_only": true,
+    "approximate_matching": false,
+    "interpolation": false
+  },
+  "resources": {
+    "case_workers_initial": 2,
+    "case_workers_ceiling": 8,
+    "numeric_threads": 1,
+    "memory_fraction": 0.8,
+    "minimum_memory_reserve_bytes": 34359738368,
+    "storage_multiplier": 1.2,
+    "minimum_free_reserve_bytes": 20000000000,
+    "production_new_model_forwards_upper_bound": 266,
+    "engineering_and_independent_calls_counted_separately": true,
+    "no_historical_asset_deletion": true
+  },
+  "validation": {
+    "integer_exact": true,
+    "measurement_rtol": 1e-12,
+    "measurement_atol": 1e-10,
+    "prediction_and_ledger_atol": 1e-10,
+    "independent_new_state_audit_all": true,
+    "full_restore_each_patient_new_arm_seed_largest_nonzero": true,
+    "historical_control_reproduction_required": true
+  },
+  "exclusions": [
+    "no additional patients",
+    "no other survival models",
+    "no model or representation fitting",
+    "no new relation editing",
+    "no A-task simulation rerun",
+    "no strict-area mask redesign",
+    "no historical overwrite",
+    "no automatic manuscript modification",
+    "no automatic additional experiments"
+  ],
+  "execution_complete_requires_positive_results": false
+}

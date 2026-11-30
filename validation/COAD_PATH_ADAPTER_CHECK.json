@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "original_functions_classes": 14,
+  "unchanged_function_and_class_ASTs": true,
+  "scope": "Only top-level path/config bindings changed"
+}

@@ -1,0 +1,176 @@
+{
+  "accounting": "full standardized and raw eta coordinate ledgers, target and companion components, symmetric exact quantity/allocation decomposition; total risk recomputed nonlinearly, never sum probability components",
+  "actual_graph_responses": "original PCP/PCC/PPP physical P->0 CT primary and T sensitivity, plus same original PCC X=ab:P->0, Z=bc:C->P four states; original support, labels and total area fixed",
+  "at": "2026-11-02T13:01:10.416525+00:00",
+  "checkpoint": "per-state and per-patient atomic receipts plus full nested checksums; stable semantic model parameters rather than pickle bytes; repeated physical forwards reused after validation",
+  "code": [
+    {
+      "bytes": 8537,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/perturbation_design.py",
+      "sha256": "44a5ef61fd74d6f2a32ceb2052aaf6ffe04dec9a05b58386dc33419306efad4e"
+    },
+    {
+      "bytes": 5510,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/structural_queries.py",
+      "sha256": "9216603728376e41ca057f7e2c9afd28c3f9daf7be06f1e867a71ca940e6c113"
+    },
+    {
+      "bytes": 7184,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/same_permission.py",
+      "sha256": "18395c7c496ff901adb8e92716efa300951e898fc01afae34afd796f7beb9680"
+    },
+    {
+      "bytes": 7289,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/identification_analysis.py",
+      "sha256": "125f9d10f1658bbc51eb443b10e2ac43c1a82bed05e24a0fcb24b846f5898033"
+    },
+    {
+      "bytes": 13138,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/input_probes.py",
+      "sha256": "6a4061a008816b1adb7b954731e23a77af64fff4a5e0a4c23bdc9d60afcdb8a7"
+    },
+    {
+      "bytes": 6632,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/response_accounting.py",
+      "sha256": "4a29b776d1f121544330a3404eac22ecfc739f6010592ec70338b239d3407ad5"
+    },
+    {
+      "bytes": 9404,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/state_store.py",
+      "sha256": "baa1850db83790c7d2f79f2c2313905dad8b3f01033c320412bfb1267d107f2c"
+    },
+    {
+      "bytes": 3933,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/stable_state_store.py",
+      "sha256": "5c5abffee8443965fb65a7c570a7bfd7305db2b3a2a3b1db7fee6045c4351b67"
+    },
+    {
+      "bytes": 1190,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/model_identity.py",
+      "sha256": "9a883d9b07cd88292bc8539827fbfe7e9063f97b192aca754c63bcb3aa3af604"
+    },
+    {
+      "bytes": 16836,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/patient_experiments.py",
+      "sha256": "885389ac033330324d3a94cfb1c8362005735398040376c6fea4b3c129485944"
+    }
+  ],
+  "count_probes": {
+    "AP": "each training-selected type integer quantity; represented same-order one-edge pair transfer/loss/gain and joint exact integer ratio; denominators fixed; no joint ratio across unrelated orders",
+    "budgets": "own donor and same-k min of both holders; repeated-state closed/open triples and two closure squares; P->0 closure common budget from original closed triple, reverse from open triple; distinct-state all-C versus one-edge C/P/0 triplets",
+    "inference": "conditional input controls; no claim that every edited count vector is a realizable physical graph",
+    "integer": "ceil(q*N), exhaustive0..N when N<=20; exact ratio uses gcd steps bracketing nominal q and complete enumeration when gcd<=20",
+    "local_pair_adaptation": "all represented connected canonical one-edge C/P/0 substitutions from frozen training panel; same-state C parent pairs excluded; no heldout-response ranking",
+    "phantom_closure_coordinates": "retain originally registered zero-training-variance closure columns for fit; never activate illegal same-state C via probes",
+    "q_rational": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "triangle": "source Q1 soft proportional, Q1I exact integer ratio, Q3 transfer, Q3L donor loss, Q3G recipient gain, Q3C equal total proportional loss"
+  },
+  "eligibility": {
+    "coverage": "record all included test patients, legal training candidates, role presence, both recipients, qmax action, same-instance availability and inoperable causes; no target replacement from these diagnostics",
+    "four_state": "separate original PCC holder population for the same training-selected composition, independent of PCP tissue operability",
+    "identification": "same original PCP-role population, fixed five logical slots; duplicate physical states reused once and baseline no-action adds no observation",
+    "primary_four_arm": "original training-selected repeated-source PCP role and source state present; zero feasible actions remain observed no_action, not excluded for small response"
+  },
+  "factors": {
+    "A": "original source support fraction",
+    "L": "unique source-source physical P pairs per mm2",
+    "T": "(PCP-PCC)/(1+PCP+PCC+PPP+0CP+0CC+0PP)",
+    "training_scale": "patient-equal IQR, fallback population SD ddof=0; no centering; zero both -> not_estimable"
+  },
+  "formal_models_started": false,
+  "frozen": true,
+  "known_rule": {
+    "M": "fixed-recipient motif q=.005,.025 seed20261015 plus hash-first original PCP/PCC/PPP physical P->0",
+    "R_L": "same first two M tissue queries; 3 physical P->0 controls and 5 registered seeds; empty original M slot does not invalidate L support; all active original slots must match in every seed",
+    "W": "five original global full-plateau runner-up queries",
+    "coefficient_scale": 0.01,
+    "equal_families": 5,
+    "noise": "7 registered sigma, 512 canonical patient/teacher/state/repetition PCG64 draws, master2026101924; shared baseline covariance I+11T; zero-information and technical missing distinguished",
+    "nonlinear": "elementwise tanh of absolute scaled factors, and [A,L,T*(1+.5*tanh(A))], applied before differencing; equal mean of two log-sigma-integrated scores, linear separate",
+    "queries": 5,
+    "teachers": 15
+  },
+  "outer_test_performance_or_response_used": false,
+  "restoration": "actual saved tissue values applied to edited array; actual inverse relation entries applied to edited graph; full measurement and CT/T recovery; actual disjoint X/Z window maps certify commutation with independently tested sequential composition",
+  "scope": "Local completion and wiring of existing A/B/C/D tasks, based on manuscript and packaged source; historical fitted state IDs never copied",
+  "source": [
+    {
+      "bytes": 71791,
+      "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/scientific_reference/MANUSCRIPT.tex",
+      "sha256": "f64290830828fd0811bfacdb09cc168fda36f8835c26cf429d0dc40585fc9e1b"
+    },
+    {
+      "bytes": 5938,
+      "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/triangle_probes/f3_states.py",
+      "sha256": "9fc094fed405aa2043ca39c146589e4522893fd6355dc39a32b0affb0a095401"
+    },
+    {
+      "bytes": 37345,
+      "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/same_permission/stages.py",
+      "sha256": "3114a5bcc16a186d1b89c6cd80512d574a811a6a7777ab89ae2e6a8dd6531569"
+    }
+  ],
+  "statistics": {
+    "CT_two_primary_position_CI": 0.975,
+    "T_and_other_descriptive_CI": 0.95,
+    "bootstrap": 10000,
+    "conditional_area": "both-hit paths weighted M seed1/3, resample patients and recompute numerator/denominator; unmatched no-hit not assigned an area",
+    "seed": 2026103002,
+    "significance_required_for_completion": false,
+    "stratification": "outer fold",
+    "unit": "patient, aggregate rule families and control seeds before bootstrap"
+  },
+  "validations": [
+    {
+      "bytes": 2183,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/INPUT_ACCOUNTING_VALIDATION.json",
+      "sha256": "94e1fecb7e14d5ee502e9ce5ff864204c7c25dbe8e5fc756ebe7d4104c84cd4e"
+    },
+    {
+      "bytes": 1016,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/PATIENT_PIPELINE_VALIDATION.json",
+      "sha256": "d3df7527b21228b676697693739a667d9b1ff3167dd19690dab01a3855e9b052"
+    },
+    {
+      "bytes": 1241,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/IDENTIFICATION_ANALYSIS_VALIDATION.json",
+      "sha256": "e3ecafd0197a4bf64660c51a57e047ce07837d73601d7ba5eb1d96caf34db699"
+    },
+    {
+      "bytes": 859,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/MODEL_IDENTITY_VALIDATION.json",
+      "sha256": "bb27c82c201a79ef336b5694b957f6e5e1a15f230237f4fff280e8751510ebaa"
+    },
+    {
+      "bytes": 3524,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/RELATION_OPERATOR_VALIDATION.json",
+      "sha256": "c03eb5c7f632e15e14bb5dde0cd332f9546b4a4782b5224838950fad387cdba3"
+    }
+  ],
+  "version": "COAD_PERTURBATION_COMPLETION_V1"
+}

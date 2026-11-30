@@ -1,0 +1,9 @@
+{
+  "COAD_code_env_locks_archive_sha256": "da0ecc0565cfc82ec7a4395c5dfe820a6e917094fe45df45b1b256c2f0ac1514",
+  "gastric_source_inventory_sha256": "07682def4f528b9b94630392f98334eeea5f5fedd0ab83ba703b379f1250ddb2",
+  "PAAD_source": "PAAD_v2_20261101",
+  "gastric_additions": [
+    "nonlinear_v1_25",
+    "EXT3 external_runtime"
+  ]
+}

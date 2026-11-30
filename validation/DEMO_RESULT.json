@@ -1,0 +1,60 @@
+{
+  "scope": "Synthetic demonstration only; no clinical data, image encoding or cohort training",
+  "graph": {
+    "patches": 9,
+    "regions": 9,
+    "original_motif_instances": 228
+  },
+  "four_state_design": {
+    "00": "PCC",
+    "10": "0CC",
+    "01": "PCP",
+    "11": "0CP"
+  },
+  "operations": {
+    "X": "same-source proximity relation P to 0",
+    "Z": "one contact relation C to P"
+  },
+  "predictor": "Illustrative fixed linear score on log1p motif counts; not a paper model",
+  "accounting": {
+    "10": {
+      "target_motif_contribution": -0.028298091269085543,
+      "other_input_contribution": -0.02155538311586098,
+      "total_score_change": -0.04985347438494658,
+      "accounting_error": 5.551115123125783e-17,
+      "changed_feature_coordinates": 15,
+      "restored_original_graph": true
+    },
+    "01": {
+      "target_motif_contribution": -0.01808157879376573,
+      "other_input_contribution": -0.03910505215648458,
+      "total_score_change": -0.05718663095025034,
+      "accounting_error": 3.469446951953614e-17,
+      "changed_feature_coordinates": 19,
+      "restored_original_graph": true
+    },
+    "11": {
+      "target_motif_contribution": -0.01846048459031252,
+      "other_input_contribution": -0.05743798612891349,
+      "total_score_change": -0.07589847071922629,
+      "accounting_error": 2.636779683484747e-16,
+      "changed_feature_coordinates": 23,
+      "restored_original_graph": true
+    }
+  },
+  "same_instance_interaction": 0.031141634615970637,
+  "known_rule_recovery": {
+    "coefficients": [
+      0.4,
+      -0.2,
+      0.7
+    ],
+    "recovered": [
+      0.4000000000000003,
+      -0.19999999999999996,
+      0.7000000000000002
+    ]
+  },
+  "all_restorations_passed": true,
+  "note": "The full stored model-input vector is remeasured by the graph engine. This small score reads motif-count coordinates only; use the full-cohort accounting modules for all fitted input blocks."
+}

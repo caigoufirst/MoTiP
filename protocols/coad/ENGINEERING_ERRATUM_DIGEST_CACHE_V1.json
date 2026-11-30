@@ -1,0 +1,84 @@
+{
+  "COAD_outer_test_responses_accessed": false,
+  "GPU_workers_affected": false,
+  "adapter_files": [
+    {
+      "bytes": 4191,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/verified_digest_cache.py",
+      "sha256": "90ac683848c6c6ff0164e24cbd9afd8457f22e3b6df0e5ad5582f6d14915bfc9"
+    },
+    {
+      "bytes": 501,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/runtime_digest_cache/sitecustomize.py",
+      "sha256": "986c66a729ae89dbb368e4a837da18599d11493e5eb9cdfbc7d2954b4260825c"
+    }
+  ],
+  "analysis_lock": {
+    "bytes": 8517924,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ANALYSIS_LOCK.json",
+    "sha256": "f4c92b14a5aebdc409d58b034e56c342db888c03054d513aaeb601f4396d027d"
+  },
+  "at": "2026-11-04T02:06:16.481426+00:00",
+  "cache_policy": {
+    "changed_or_replaced_file": "complete SHA256 recomputed",
+    "checkpoint_reuse": "original receipt checks still required",
+    "deleted_file": "error",
+    "file_changed_during_hash": "retry up to three then error",
+    "first_access": "original complete SHA256",
+    "old_hashes_and_model_cache_keys": "unchanged",
+    "reuse": "identical resolved path, device, inode, size, mtime_ns, ctime_ns"
+  },
+  "evidence": [
+    {
+      "distinct_scopes": 8,
+      "fold": 0,
+      "fully_measured_scopes": 7,
+      "materialized_or_reread_patient_inputs": 8458,
+      "successful_inner_candidates": 16
+    },
+    {
+      "distinct_scopes": 8,
+      "fold": 1,
+      "fully_measured_scopes": 7,
+      "materialized_or_reread_patient_inputs": 8458,
+      "successful_inner_candidates": 16
+    },
+    {
+      "distinct_scopes": 8,
+      "fold": 2,
+      "fully_measured_scopes": 7,
+      "materialized_or_reread_patient_inputs": 8458,
+      "successful_inner_candidates": 16
+    },
+    {
+      "distinct_scopes": 8,
+      "fold": 3,
+      "fully_measured_scopes": 7,
+      "materialized_or_reread_patient_inputs": 8458,
+      "successful_inner_candidates": 16
+    },
+    {
+      "distinct_scopes": 8,
+      "fold": 4,
+      "fully_measured_scopes": 7,
+      "materialized_or_reread_patient_inputs": 8458,
+      "successful_inner_candidates": 16
+    }
+  ],
+  "frozen": true,
+  "launch_environment": {
+    "COAD_VERIFIED_DIGEST_CACHE_POLICY": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_DIGEST_CACHE_V1.json",
+    "PYTHONPATH": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/runtime_digest_cache:/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code"
+  },
+  "max_entries_per_process": 50000,
+  "numerical_changes": false,
+  "original_numerical_sources_remain_unchanged": true,
+  "reason": "Repeated full-file hashing of unchanged large feature assets during training-cache reads caused redundant disk I/O.",
+  "scientific_protocol_changes": false,
+  "validation": {
+    "bytes": 8122,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/digest_cache_validation/68df037b06e6c7c29bde051222fd9e9a0466c00ecac2c959fd030dcf321791a0/COMPLETE.json",
+    "sha256": "0e2db14078056c9198fd94c557f8ac64e23efe325e1773ea816804b2ac366496"
+  },
+  "version": "COAD_VERIFIED_DIGEST_CACHE_V1"
+}

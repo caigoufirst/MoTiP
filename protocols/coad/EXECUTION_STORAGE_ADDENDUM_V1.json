@@ -1,0 +1,274 @@
+{
+  "at": "2026-11-02T14:27:26.141239+00:00",
+  "authorization": "User explicitly requested PAAD-style storage implemented independently on COAD; no import/wait or directory redo",
+  "code": [
+    {
+      "bytes": 14185,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/feature_provider.py",
+      "sha256": "ba6285d7c166846aac2bed12857876504586a356ff711d7348efb56c5c5565de"
+    },
+    {
+      "bytes": 1951,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/compact_cache.py",
+      "sha256": "7309b39c4053e79d49a3a1156b442125187b2497f02912eca11a40a1c8895182"
+    },
+    {
+      "bytes": 1097,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/provider_pool.py",
+      "sha256": "3523d6de5034867ff177532329f745364ea599fe435371cf943f56ada80473aa"
+    },
+    {
+      "bytes": 4809,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/state_archive.py",
+      "sha256": "c594ba173030564b4a85bd784a8700c350603f0ffb034c120b433ac3df925cd1"
+    },
+    {
+      "bytes": 8461,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/formal_pipeline.py",
+      "sha256": "f97427992410270e5ca34fb475f27879f04649807a49b5a8a66ac4890ba59d01"
+    },
+    {
+      "bytes": 7248,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/analysis_seal.py",
+      "sha256": "f12c33cd01e02b8d707a5300b0641db301fe703ef63320def3cf1f5db615d7d1"
+    },
+    {
+      "bytes": 8442,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/fold_design.py",
+      "sha256": "215095b9a1d6e93709f45b7a8083e1abd4eee7894e871600f7c26e187bf3d325"
+    },
+    {
+      "bytes": 12616,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/experiment_statistics.py",
+      "sha256": "864b1a19e4549646438551225b745b7ec5a32e123579fdaa593ddb2a4fe09814"
+    },
+    {
+      "bytes": 15986,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/independent_acceptance.py",
+      "sha256": "3cb25ef10794733138918c04b5fbb4ed4ea1d4a0642dbc5539843dde370aab8e"
+    },
+    {
+      "bytes": 3163,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/independent_inputs.py",
+      "sha256": "a316eef02731432a62d401e005ecb5e0a7302c046330302c4c9c03e1806b1646"
+    },
+    {
+      "bytes": 4689,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/independent_forward.py",
+      "sha256": "0fd3bc2f43f346deb8b48d7395b3ccadde6d1659f3f43884011de27012d2db02"
+    },
+    {
+      "bytes": 12624,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/final_delivery.py",
+      "sha256": "bc747201f7c9b7284429bda91894c80edbfaa26e8783ccae518eb3bbcb54d1a9"
+    },
+    {
+      "bytes": 3861,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/session_close.py",
+      "sha256": "401f23994c8911312e70c2697561651f44a3d26ba56360ed43e4ec4e410a1c55"
+    },
+    {
+      "bytes": 7239,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/model_procedure.py",
+      "sha256": "9b15e1b831f2bf604b5a49294d960e51a823c425d33d3cb5f21d7cc5922e2f27"
+    },
+    {
+      "bytes": 3107,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/runtime.py",
+      "sha256": "a4e5464ad8466284fcdec1a6cdc65c888197829425981f12bbc12f38127f9c3f"
+    }
+  ],
+  "descriptive_statistics_completion": {
+    "conditional_inputs": "q=0.5 registered integer/continuous aliases; exact integer-ratio aliases only when available; average within patient/operation/direction/budget and training-selected main/auxiliary/AP role; 95% descriptive intervals",
+    "known_rules": "5 R/L seeds averaged within patient; equal mean of two prespecified integrated nonlinear maps; linear separate",
+    "local_state_numbers_never_cross_fold_anatomical_roles": true,
+    "predictor_diagnostics": "730-day metrics/calibration require available supported baseline; missing/unsupported counts reported; no posthoc calibration",
+    "primary_threshold_and_intervals_unchanged": true
+  },
+  "engineering_gates": [
+    {
+      "bytes": 8038,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/NUMERIC_VALIDATION.json",
+      "sha256": "77e2a27cac22663af600d48e97048d6ce696320575a9b7ea45ee13c50a59b583"
+    },
+    {
+      "bytes": 1014,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/DICTIONARY_NUMERIC_VALIDATION.json",
+      "sha256": "b64257f566f16d9af96e77ea4cb5b4a5d66729d36eac9d21b5cd464d46bc6a85"
+    },
+    {
+      "bytes": 998,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/CONTACT_VALIDATION.json",
+      "sha256": "60449cc2ae0406d57da265b30af060baca40730f7e4c95fee1c37b329dc88af5"
+    },
+    {
+      "bytes": 17469,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/PIXEL_SUPPORT_VALIDATION.json",
+      "sha256": "0d616122549cec741862fb2ce087e1802255e97c6dacd0c0e28fab52113f028c"
+    },
+    {
+      "bytes": 1245,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/GRAPH_REBUILD_VALIDATION.json",
+      "sha256": "72d6fa66056b787c7acf6c186410019ecbd0955fb16d7f0f19b8b7e73335e055"
+    },
+    {
+      "bytes": 2528,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/FULL_MEASUREMENT_VALIDATION.json",
+      "sha256": "af2366200cad723409260e6ab257c69894051f86cb22e3fd756f758285b6243f"
+    },
+    {
+      "bytes": 28535,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/REUSABLE_GEOMETRY_VALIDATION.json",
+      "sha256": "7e9766d190566aa4034f766576803207a79dc3ad13009c63d40c648cef1c829d"
+    },
+    {
+      "bytes": 1094,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/CANDIDATE_SELECTION_VALIDATION.json",
+      "sha256": "375b2d007274828a99ad5626649b3ac9f473756b807ac2d7ac6932e47058f3f1"
+    },
+    {
+      "bytes": 3165,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/BACKBONE_FIT_VALIDATION.json",
+      "sha256": "f0bec44148a83dcf7ab233fef8029bacf71867b1b47756cb69de81477911b3e5"
+    },
+    {
+      "bytes": 1427,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/MODEL_PROCEDURE_VALIDATION.json",
+      "sha256": "26efdc866b5efc89ab8ce1667a20e64e8df019e040a53877035947c88ba5809a"
+    },
+    {
+      "bytes": 1666,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/MOTIF_FIT_VALIDATION.json",
+      "sha256": "5e2fbf229dac2674d7b00346e72f0af8846fe980d22d3838574f05c8e6312b40"
+    },
+    {
+      "bytes": 658,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/SURVIVAL_METRICS_VALIDATION.json",
+      "sha256": "e2eedc7ac1979cdec7469c628f9040efaecbf84e0bf214ec0f1b434762cb34ff"
+    },
+    {
+      "bytes": 1961,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/COMPLETE_TRAINING_VALIDATION.json",
+      "sha256": "2eeedf38c0eb032cb23a0877e3be12a8ee60fa8c1731e1fb45508baad3f72910"
+    },
+    {
+      "bytes": 8924,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/COMPLETE_FORWARD_VALIDATION.json",
+      "sha256": "c9dda7c3a6a128d822745eb1b4a0ed6f8db8264392350d7038ca52bb5fd6ee62"
+    },
+    {
+      "bytes": 10641,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/INDEPENDENT_FORWARD_VALIDATION.json",
+      "sha256": "74239532e5df075be0ce141f220e8b78fa9452ab48c4d612bf84a47047b1e44b"
+    },
+    {
+      "bytes": 1016,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/PATIENT_PIPELINE_VALIDATION.json",
+      "sha256": "d3df7527b21228b676697693739a667d9b1ff3167dd19690dab01a3855e9b052"
+    },
+    {
+      "bytes": 1241,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/IDENTIFICATION_ANALYSIS_VALIDATION.json",
+      "sha256": "e3ecafd0197a4bf64660c51a57e047ce07837d73601d7ba5eb1d96caf34db699"
+    },
+    {
+      "bytes": 3524,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/RELATION_OPERATOR_VALIDATION.json",
+      "sha256": "c03eb5c7f632e15e14bb5dde0cd332f9546b4a4782b5224838950fad387cdba3"
+    },
+    {
+      "bytes": 2183,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/INPUT_ACCOUNTING_VALIDATION.json",
+      "sha256": "94e1fecb7e14d5ee502e9ce5ff864204c7c25dbe8e5fc756ebe7d4104c84cd4e"
+    },
+    {
+      "bytes": 1488,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/PATIENT_STATISTICS_VALIDATION.json",
+      "sha256": "5e48a3e2811c6dab62131432d4b71d2978363e9daed8bcf38bfbbb4ea68affa4"
+    },
+    {
+      "bytes": 1240,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/PROVIDER_POOL_VALIDATION.json",
+      "sha256": "8c6da5a89318ca633d54019b644bc8e25783bf522a287bf916814ef8bfb01c39"
+    },
+    {
+      "bytes": 5144,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/COMPACT_INPUT_VALIDATION.json",
+      "sha256": "36af1e04224ccf097b5188350903729eac6d1cd4f8f95888710813d4b6bf657c"
+    },
+    {
+      "bytes": 74676,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/FINAL_AGGREGATION_VALIDATION.json",
+      "sha256": "229fb0814083e997413ed4476ee89062778939cd5f8525314b51236e98591bea"
+    },
+    {
+      "bytes": 78386,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/STATE_ARCHIVE_VALIDATION.json",
+      "sha256": "f23046bd9713ff871d28dd8b4f84a0fd403acb301f4b185743197729e06dc60b"
+    },
+    {
+      "bytes": 2497,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/ORCHESTRATION_VALIDATION.json",
+      "sha256": "c7d5ba95dd1a5fb6a0d5fc7e06b24a1baf180111be669480911085f904020af6"
+    }
+  ],
+  "execution": {
+    "BLAS_threads": 1,
+    "completion": "all candidate features and downstream reads, C3-C5, all patient archives, independent C6 and delivery before closing owned sessions",
+    "max_active_CPU": 32,
+    "measurement_processes_per_fold": 4,
+    "missing_or_corrupt_assets": "isolate failures, retain valid receipts, no success claims",
+    "outer_fold_processes": 5,
+    "physical_GPU_indices": [
+      0,
+      1
+    ],
+    "process_isolation": "native motif kernel caches are process-local; no concurrent shared native state",
+    "resource_wait": "ResourceCheckpoint/MemoryError cannot become a tuning score or silently change candidate eligibility"
+  },
+  "formal_models_started": false,
+  "frozen": true,
+  "outer_test_performance_or_response_used": false,
+  "perturbations": {
+    "archival_completion": "CT/T and full contribution ledgers also stored for already-created R/L control states; no new edits or endpoints, these additional archival readouts do not enter primary statistics",
+    "edit_before_after_and_baseline_identity_saved": true,
+    "model_reads": "CT/T separate, existing verified forwards reused",
+    "one_compact_measurement_per_actual_physical_state": true,
+    "original_dense_states": "retained as optional reconstructible audit cache until acceptance; physical base assets never copied",
+    "same_state_aliases": "query/seed/budget references, no duplicate charge",
+    "temporary_CPU_objects": "freed after measurement/patient work; acquired GPU sessions remain resident"
+  },
+  "scope_assets": {
+    "deep_backbone_format": [
+      "features.pkl.gz",
+      "patch_states.npz",
+      "REGENERATION_MANIFEST.json",
+      "COMPLETE.json"
+    ],
+    "deep_graph_cache": "declared transient before creation; complete compact content equality and receipts required before retirement; preexisting non-declared assets never removed",
+    "first_second_patch_state_and_gap_preserved": true,
+    "full_model_and_candidate_statistics_preserved": true,
+    "full_panel_scopes": "20 bounded outer/motif-inner scopes retain complete measurements and inspectable graph cache for candidate/perturbation use",
+    "graph_reconstruction": "same scope dictionary + saved labels/embedding + original support geometry, no GPU encoder call",
+    "pooled_fitted_dictionary_or_label_reuse": false,
+    "training_scopes": "separate train-only dictionary, transformations, model and membership"
+  },
+  "shared_base": {
+    "existing_assets_unchanged": true,
+    "one_copy_per_slide": [
+      "frozen_encoder_features",
+      "patch_coordinates_and_mapping",
+      "packed_support_masks",
+      "unlabelled_geometry"
+    ],
+    "read_only_reuse": true,
+    "support_geometry": "compact arrays/memory mapping",
+    "whole_slide_patch_JPEG_collection": false
+  },
+  "storage_capacity": {
+    "bytes": 3707,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/STORAGE_CAPACITY_V2.json",
+    "sha256": "2e77a2aec4133ddf24be44a98925a4620aedc609cd44ead64ecda5342275da8a"
+  },
+  "version": "COAD_EXECUTION_STORAGE_V1"
+}

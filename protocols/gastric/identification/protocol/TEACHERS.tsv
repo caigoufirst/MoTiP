@@ -1,0 +1,16 @@
+teacher_id	family	bA	bL	bT	amplitude	structure_truth
+A_POS	abundance	1	0	0	0.01	zero
+A_NEG	abundance	-1	0	0	0.01	zero
+L_POS	low_order	0	1	0	0.01	zero
+L_NEG	low_order	0	-1	0	0.01	zero
+T_POS	structure	0	0	1	0.01	positive
+T_NEG	structure	0	0	-1	0.01	negative
+AT_NN	mixed	-1	0	-1	0.01	negative
+AT_NP	mixed	-1	0	1	0.01	positive
+AT_PN	mixed	1	0	-1	0.01	negative
+AT_PP	mixed	1	0	1	0.01	positive
+LT_NN	mixed	0	-1	-1	0.01	negative
+LT_NP	mixed	0	-1	1	0.01	positive
+LT_PN	mixed	0	1	-1	0.01	negative
+LT_PP	mixed	0	1	1	0.01	positive
+NULL	null	0	0	0	0.01	zero

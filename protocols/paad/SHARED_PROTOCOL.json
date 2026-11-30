@@ -1,0 +1,177 @@
+{
+  "protocol_id": "PAAD_source_screened_operable_target_V2_20261101",
+  "created_date": "2026-11-01",
+  "timezone": "Asia/Hong_Kong",
+  "objective": "exploratory_method_transfer_after_source_annotation_screening_and_training_only_operable_target_selection",
+  "pretrained_encoder": {
+    "name": "UNI2-h",
+    "sha256": "6e077eda234bebc595868d918d3458d9dd32a050199b0ff04443b2f46a0a3b1e",
+    "frozen": true
+  },
+  "geometry": {
+    "core_um": 112.0,
+    "target_mpp_um": 0.5,
+    "proximity_um": 112.0,
+    "contact": "positive_length_shared_boundary",
+    "U": "C union P"
+  },
+  "representation": {
+    "local_clusters": 50,
+    "global_states": 20,
+    "pca_dimensions": 32,
+    "global_fit": "training_patients_only",
+    "local_fit": "within_slide_without_survival_labels",
+    "state_ids_not_shared_across_cancers_or_folds": true
+  },
+  "validation": {
+    "mode": "five_outer_folds_three_inner_folds_one_repeat",
+    "split_seed": 2026103001,
+    "group": "patient_id_all_slides_together",
+    "stratify": "event_within_cohort",
+    "model_selection": "inner_training_only",
+    "outer_test_used_for_selection": false,
+    "dictionary_fit_scope": "each_training_scope",
+    "cohort_pooling": false,
+    "fallback": "insufficient_event_counts_require_documented_design_resolution_before_any_fitting",
+    "exploratory_after_V1_inspection": true
+  },
+  "editing": {
+    "q_budgets": [
+      0.001,
+      0.0025,
+      0.005,
+      0.01,
+      0.025
+    ],
+    "q_denominator": "original_source_state_tissue_area",
+    "seeds": [
+      20261015,
+      20261016,
+      20261017
+    ],
+    "recipients": [
+      "training_selected_fixed_recipient_state",
+      "original_patch_runner_up"
+    ],
+    "locations": [
+      "motif_role",
+      "global_channel"
+    ],
+    "exact_same_masks_within_location": true,
+    "strict_equal_actual_area_between_locations": false,
+    "parent_patch_rule": {
+      "motif_role": "at_most_one_patch_per_original_parent",
+      "global_channel": "complete_original_squared_distance_gap_plateau; multiple_patches_per_original_parent_allowed"
+    }
+  },
+  "endpoints": {
+    "primary_risk_time_days": 730,
+    "primary_abs_risk_change": 0.001,
+    "secondary_abs_risk_changes": [
+      0.0005,
+      0.002
+    ],
+    "secondary_abs_eta_change": 0.005,
+    "efficiency": "1 - min_observed_attaining_actual_fraction/0.025; zero if not attained",
+    "technical_failure": "NA_incomplete_not_zero",
+    "primary_location_contrasts": [
+      "motif_fixed-global_fixed",
+      "motif_next-global_next"
+    ]
+  },
+  "inference": {
+    "unit": "patient",
+    "bootstrap": 10000,
+    "seed": 2026103002,
+    "within_cohort_primary_interval": 0.975,
+    "all_four_location_claim_interval": 0.9875,
+    "all_four_explanation": "Four directional claims across two cancers: Bonferroni 98.75% two-sided intervals; also retain per-cohort 97.5% intervals.",
+    "secondary_interval": 0.95,
+    "fold_stratified_resampling": true,
+    "pooled_results": "do_not_pool_cancers",
+    "fitted_model_uncertainty": "conditional_on_saved_outer_fits"
+  },
+  "resources": {
+    "max_gpu_workers": 4,
+    "max_cpu_workers": 32,
+    "blas_threads": 1,
+    "minimum_free_disk_gib": 50,
+    "minimum_available_ram_gib": 32,
+    "pilot_patients": 3,
+    "raw_wsi_read_only": true,
+    "store_all_patch_images": false,
+    "stop_and_checkpoint_below_disk_reserve": true
+  },
+  "stages": [
+    "C0_intake",
+    "C1_shared_adapter_and_design_lock",
+    "C2_features",
+    "C3_training",
+    "C4_perturbations",
+    "C5_statistics",
+    "C6_independent_acceptance"
+  ],
+  "readiness": {
+    "full_cross_cancer_runner_implemented": true,
+    "formal_PAAD_results_complete": false,
+    "status": "V2 engineering validation before formal training",
+    "COAD_existing_design_changed": false
+  },
+  "amendments": [
+    {
+      "at": "2026-10-30T20:55:54.344645+08:00",
+      "source": "explicit_user_message",
+      "text": "可使用最多四个空闲gpu、32个cpuworker",
+      "changes": {
+        "resources.max_gpu_workers": {
+          "old": 2,
+          "new": 4
+        }
+      }
+    },
+    {
+      "at": "2026-10-30T21:36:40.486710+08:00",
+      "source": "explicit_user_clarification",
+      "text": "沿用原算法：motif 每父区域最多 1 个，global 保留完整平台（推荐）",
+      "resolves": "EXPERIMENT_PLAN general one-patch wording versus original design.py complete global plateau",
+      "changes": {
+        "editing.parent_patch_rule": {
+          "motif_role": "at_most_one_patch_per_original_parent",
+          "global_channel": "complete_original_squared_distance_gap_plateau; multiple_patches_per_original_parent_allowed"
+        }
+      }
+    }
+  ],
+  "cohort_screening": {
+    "primary": "exclude source-protocol failures, unresolved diagnosis/origin observations, and source-flagged prior-treatment cases; retain original annotations",
+    "n_primary": 156,
+    "primary_events": 90,
+    "n_lenient_candidate": 161,
+    "pathology_adjudicated_pure_ductal_claim": false,
+    "selection_uses_outcomes_or_model_responses": false
+  },
+  "authorization_20261101": {
+    "target_coverage_first": true,
+    "model_tuning_second": true,
+    "source_screened_primary": true,
+    "preserve_original_182_results": true,
+    "note": "Explicit user answers to two preference/scope questions; conservative unresolved-annotation handling is documented separately."
+  },
+  "target_selection": {
+    "primary_seats": 1,
+    "secondary_seats": 4,
+    "pool": "full training repeated-state PCP families with original coarse support and nonzero gross contribution",
+    "minimum_training_patients": 20,
+    "minimum_training_TSS": 3,
+    "budget_sufficient_bound_pixels": 2007040,
+    "top_contribution_pool": 20,
+    "ranking": [
+      "budget_guaranteed_PCP_holders",
+      "all_three_background_holders",
+      "gross_contribution",
+      "canonical_order"
+    ],
+    "all_factor_scales_positive": true,
+    "heldout_or_response_based_target_selection": false
+  }
+}

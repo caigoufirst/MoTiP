@@ -1,0 +1,283 @@
+{
+  "version": "EXT_ABL239_LOCATION_RECIPIENT_V1",
+  "created_at": "2026-10-27T15:36:31.993872+08:00",
+  "status": "plan_only",
+  "continuous_execution_when_user_supplies_prompt": true,
+  "stages": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5"
+  ],
+  "plan_root": "/data/yixuandai/dyx/external_ablation_239_plan_20261027",
+  "scientific_python": "/data/yixuandai/project/envs/contextmotifsurv-v16-3p-v1/bin/python",
+  "source_EXT3": "/data/yixuandai/pure_tissue_ecology_20261008/paper_external_validation_EXT3_300_run_20261026_010900",
+  "source_EXT5": "/data/yixuandai/pure_tissue_ecology_20261008/paper_external_table_based_EXT5_run_20261026_145605",
+  "new_run_prefix": "/data/yixuandai/pure_tissue_ecology_20261008/paper_external_location_recipient_ABL239_run_",
+  "required_runtime_entry": "code/run_ext_abl239.py",
+  "runtime_driver_implemented": false,
+  "patients": 239,
+  "original_cohort": 300,
+  "model_identity": "CT/CLOSURE_FULL111/slot25",
+  "model_file_sha256": "a4d6cd32532acff606315bfd88465555fc0afc224872ba26f1522be4ebf02997",
+  "case_order": "lexicographic_patient_id_exactly_as_frozen_EXT5_bootstrap",
+  "q_budgets": [
+    0.001,
+    0.0025,
+    0.005,
+    0.01,
+    0.025
+  ],
+  "area_denominator": "original_S02_pixels",
+  "q_max": 0.025,
+  "seeds": [
+    20261015,
+    20261016,
+    20261017
+  ],
+  "deterministic_arm_seed": -1,
+  "deterministic_seed_serialization": {
+    "plan_TSV": "empty_string",
+    "runtime_recommended": -1
+  },
+  "arms": {
+    "M19": {
+      "location": "locked_M19",
+      "recipient": "S19",
+      "seeds": [
+        20261015,
+        20261016,
+        20261017
+      ],
+      "reuse": true
+    },
+    "Mnext": {
+      "location": "locked_M19",
+      "recipient": "original_patch_runner_up",
+      "seeds": [
+        20261015,
+        20261016,
+        20261017
+      ],
+      "reuse": "exact_label_states_only"
+    },
+    "W": {
+      "location": "locked_W_complete_plateau",
+      "recipient": "original_patch_runner_up",
+      "seeds": [
+        -1
+      ],
+      "reuse": true
+    },
+    "W19": {
+      "location": "locked_W_complete_plateau",
+      "recipient": "S19",
+      "seeds": [
+        -1
+      ],
+      "reuse": "exact_label_states_only"
+    }
+  },
+  "cohort_requires_complete_all_239": true,
+  "counts": {
+    "existing_queries": 4780,
+    "planned_queries": 4780,
+    "final_queries": 9560,
+    "final_paths": 1912,
+    "path_endpoint_rows": 7648,
+    "patient_arm_endpoint_rows": 3824,
+    "contrast_estimates": 24,
+    "bootstrap_interval_rows": 24,
+    "new_unique_states": 3044,
+    "patient_contrast_rows": 5736
+  },
+  "counts_by_arm": {
+    "W19": {
+      "logical_queries": 1195,
+      "nonzero_queries": 1008,
+      "reuse_queries": 237,
+      "zero_queries": 187,
+      "historical_nonzero_queries": 50,
+      "new_aliases": 958,
+      "new_unique_states": 957
+    },
+    "Mnext": {
+      "logical_queries": 3585,
+      "nonzero_queries": 3016,
+      "reuse_queries": 1067,
+      "zero_queries": 569,
+      "historical_nonzero_queries": 498,
+      "new_aliases": 2518,
+      "new_unique_states": 2087
+    }
+  },
+  "same_masks_and_actual_area_within_location": true,
+  "strict_equal_area_across_locations": false,
+  "next_recipient_composition_equal_across_locations": false,
+  "evidence_identity": "table_mapped_CT",
+  "source_semantics_confirmed": false,
+  "clinical_mapping_sha256": "0da21ae931cb833d5d5c7c6a772c5385eac80ba71eeb729baebc1445bf4c7f60",
+  "hospital_ids_confirmed": false,
+  "hospital_cluster_bootstrap": false,
+  "prior_results_seen": [
+    "external_M19_W_CT",
+    "internal_crossed_ablation"
+  ],
+  "design_status": "followup_analysis_locked_before_new_external_crossed_responses",
+  "new_response_computed_during_planning": false,
+  "endpoints": [
+    {
+      "id": "risk730_abs_0.1pp",
+      "field": "delta_risk730",
+      "threshold": 0.001,
+      "primary": true
+    },
+    {
+      "id": "risk730_abs_0.05pp",
+      "field": "delta_risk730",
+      "threshold": 0.0005,
+      "primary": false
+    },
+    {
+      "id": "risk730_abs_0.2pp",
+      "field": "delta_risk730",
+      "threshold": 0.002,
+      "primary": false
+    },
+    {
+      "id": "eta_abs_0.005",
+      "field": "delta_eta",
+      "threshold": 0.005,
+      "primary": false
+    }
+  ],
+  "scoring": {
+    "threshold_comparison": ">=",
+    "first": "score_each_seed_path",
+    "a_star": "minimum_actual_area_among_all_observed_attaining_points",
+    "efficiency": "1 - a_star/0.025 if hit else 0",
+    "missing_technical": "NA_incomplete",
+    "tie_order": [
+      "actual_fraction_S02",
+      "q",
+      "state_id"
+    ],
+    "aggregation": "mean_of_3_M_seed_scores_then_equal_patient_weight",
+    "interpolate": false
+  },
+  "contrasts": {
+    "D_location_S19": "mean_seed(E_M19) - E_W19",
+    "D_location_next": "mean_seed(E_Mnext) - E_W",
+    "D_recipient_M": "mean_seed(E_M19 - E_Mnext)",
+    "D_recipient_W": "E_W19 - E_W",
+    "I_location_recipient": "D_location_S19 - D_location_next",
+    "D_strategy": "mean_seed(E_M19) - E_W"
+  },
+  "co_primary": {
+    "endpoint": "risk730_abs_0.1pp",
+    "contrasts": [
+      "D_location_S19",
+      "D_location_next"
+    ],
+    "family_size": 2,
+    "family_scope": "this_followup_two_comparisons_only",
+    "confidence_each": 0.975,
+    "support_each": "lower > 0",
+    "support_across_both": "both_lower_bounds > 0",
+    "other_22_intervals": "descriptive_same_nominal_confidence"
+  },
+  "bootstrap": {
+    "kind": "paired_patient",
+    "replicates": 10000,
+    "seed": 2026102202,
+    "frozen_file": "/data/yixuandai/pure_tissue_ecology_20261008/paper_external_table_based_EXT5_run_20261026_145605/datasets/CT_BOOTSTRAP_D_B_CT_table.npz",
+    "sha256": "cf2f2d4df5290f8927c056defdcd3625349217e11afa8c5830ca0b0ca305e913",
+    "reuse_fields": [
+      "patient_ids",
+      "indices"
+    ],
+    "quantiles": [
+      0.0125,
+      0.9875
+    ],
+    "quantile_method": "linear",
+    "sampling_unit": "patient",
+    "same_draws_for_all_contrasts_and_endpoints": true
+  },
+  "historical_primary": {
+    "estimate": 0.38865212765496787,
+    "lower": 0.3329407772142384,
+    "upper": 0.4444068023081921,
+    "patient_count": 239,
+    "path_count": 956,
+    "draws": 10000
+  },
+  "validation": {
+    "independent_masks": "all_4780_new_aliases",
+    "independent_new_inputs": "all_3044_new_states",
+    "independent_new_forwards": "all_3044_new_states",
+    "independent_original_CT_forwards": 239,
+    "zero_and_sham_patients": 239,
+    "historical_calibration": "first_three_cases_with_nonzero_M19_and_W_first_seed_max_q",
+    "full_restore": "largest_nonzero_q_per_patient_W19_and_each_Mnext_seed_deduplicate_states",
+    "full_restore_path_upper_bound": 956,
+    "exact_integer_identity": true,
+    "continuous_rtol": 1e-12,
+    "continuous_atol": 1e-10,
+    "prediction_and_ledger_atol": 1e-10,
+    "statistics_atol": 1e-12,
+    "AP_key_check": "first_3_instances_per_order_per_state_and_all_saved_counts_with_locked_native_kernel"
+  },
+  "budgets": {
+    "namespace": "EXT_ABL239_new_independent_of_EXT5",
+    "new_unique_states": 3044,
+    "production_CT_forward_upper_bound": 3044,
+    "validation_CT_forward_upper_bound": 5924,
+    "validation_allocation": {
+      "independent_new_states": 3044,
+      "original_production_and_independent": 478,
+      "zero_and_sham": 478,
+      "historical_six_states_two_implementations": 12,
+      "restore_production_and_independent_max": 1912
+    },
+    "technical_retry_total_upper_bound": 256,
+    "retries_per_work_item_upper_bound": 2,
+    "new_patients": 0,
+    "new_WSI_encodings": 0,
+    "new_fits": 0,
+    "new_OS_analyses": 0,
+    "old_budget_modifications": 0
+  },
+  "resources": {
+    "initial_workers": 2,
+    "max_workers": 8,
+    "numerical_threads_per_worker": 1,
+    "GPU_workers": 0,
+    "memory_available_fraction_max": 0.8,
+    "memory_reserve_GiB": 32,
+    "disk_estimate_multiplier": 1.2,
+    "disk_reserve_GB": 20,
+    "snapshot_free_bytes": 140474507264,
+    "estimated_new_state_bytes": 70460575398,
+    "resource_gate_required_at": [
+      "E0",
+      "E2",
+      "during_execution"
+    ],
+    "deduplicate_original_zero_sham_restore_storage_after_full_execution": true
+  },
+  "protected": {
+    "all_historical_runs": true,
+    "models": true,
+    "clinical_source": true,
+    "paper": true,
+    "existing_findings_five_set": true
+  },
+  "automatic_subagents_authorized": false,
+  "paper_modified": false,
+  "scientific_supplement_generated": false,
+  "stop_after": "E5",
+  "scientific_support_required_for_execution_acceptance": false
+}

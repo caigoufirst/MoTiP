@@ -1,0 +1,127 @@
+{
+  "at": "2026-11-30T23:47:34.909198+08:00",
+  "passed": true,
+  "checks": [
+    {
+      "name": "physical_0.25",
+      "passed": true
+    },
+    {
+      "name": "physical_0.2527",
+      "passed": true
+    },
+    {
+      "name": "physical_0.5",
+      "passed": true
+    },
+    {
+      "name": "physical_1.0",
+      "passed": true
+    },
+    {
+      "name": "missing_MPP_rejected",
+      "passed": true
+    },
+    {
+      "name": "support_roundtrip_exact",
+      "passed": true
+    },
+    {
+      "name": "support_area_exact",
+      "passed": true
+    },
+    {
+      "name": "white_excluded",
+      "passed": true
+    },
+    {
+      "name": "corner_only_not_contact",
+      "passed": true
+    },
+    {
+      "name": "positive_boundary_contact",
+      "passed": true
+    },
+    {
+      "name": "rectangle_area_exact",
+      "passed": true
+    },
+    {
+      "name": "proximity_exact_112um",
+      "passed": true
+    },
+    {
+      "name": "canonical_induced_counts_independent",
+      "passed": true
+    },
+    {
+      "name": "relation_restore_exact",
+      "passed": true
+    },
+    {
+      "name": "Breslow_independent",
+      "passed": true
+    },
+    {
+      "name": "Cox_eta_contribution_sum",
+      "passed": true
+    },
+    {
+      "name": "Cox_restore_exact",
+      "passed": true
+    },
+    {
+      "name": "Cox_gradient_independent",
+      "passed": true
+    },
+    {
+      "name": "threshold_inclusive_minimum_observed",
+      "passed": true
+    },
+    {
+      "name": "incomplete_not_zero",
+      "passed": true
+    },
+    {
+      "name": "rational_area_boundary",
+      "passed": true
+    },
+    {
+      "name": "bootstrap_fold_strata",
+      "passed": true
+    },
+    {
+      "name": "bootstrap_independent",
+      "passed": true
+    },
+    {
+      "name": "blind_decoder_full_rank",
+      "passed": true
+    },
+    {
+      "name": "nonidentifiable_abstention",
+      "passed": true
+    }
+  ],
+  "scope": "reviewed primitives and synthetic numerical fixtures; full graph reconstruction and full model pipeline fixtures pending",
+  "code": {
+    "algorithms/nearest_primitives.py": "eff963e262d71781553e880bbbe92a4cfd80ca215cf50114aa7030894d02a54b",
+    "algorithms/noise_decoder.py": "63a76e360d3817c8dae39858d0ad0059b4a250211178196b7c7ca6043cc97ace",
+    "algorithms/triangle_primitives.py": "b3b2aadf00f069ad8e1f54ba44300787e24958378192f5e283e055d437368cd1",
+    "algorithms/geometry_primitives.py": "858c25ccd2311e9b7511844584ba022f37846f0a0228e92aca8596a0078a6fee",
+    "algorithms/noise_primitives.py": "39d9182aa71070ceef1ccee2e0d36dbd281b3f41ef5cc070cb7b4f226fa86765",
+    "algorithms/encoder_primitives.py": "dd719a9107c1df1effcee2cf5d7cde7f88308062114d44bf60015ced0a2b07c0",
+    "algorithms/decoder_primitives.py": "5047c4617aad946d08a2f01eeebb177f5b948a9ab1888c11ea28e88a587db5e8",
+    "algorithms/__init__.py": "959b0a557cea30a1262a09da4bec4fbbc85034dd3414ce67c8c6ec4e04372b3e",
+    "algorithms/pca_primitives.py": "b09e694d6c21a283d80f89a92f75e8d95adab63be9b9724d6faade3853040955",
+    "algorithms/ap_discovery_primitives.py": "67a232f3c950eee8514e35f414fafec74d316114082db4a5398434667816db1b",
+    "algorithms/graph_primitives.py": "14d039e9ba2abe29c8cda3d5cb0c5c38da1a1d1cf08da24689594bf00e37abe0",
+    "algorithms/global_primitives.py": "07095b30c77826026867c0ca505ebdd702a388eec371f8a08017f948d03add0f",
+    "algorithms/baseline_primitives.py": "2f7f7127373b42de925e4a11cdd47344e91e396f0e29112b5a60abdcc58deca6",
+    "algorithms/motif_primitives.py": "9fe215fdfe05b3f2e052c3fbbfa87ed229a975f58899724b99684b5fc40eeece",
+    "algorithms/svd_primitives.py": "ad76f526b601f2927ecc38d043edeed887d52c8304ebf6b224aaf5150f0b3f13",
+    "algorithms/cox_primitives.py": "0833c17ead030c521192a5e17b18c9038bc24a2364f6f80e4336646719318ca9",
+    "algorithms/model_primitives.py": "f163f6040a883dc68a748a8b683f98ce04510aaf68772048e74031b2a3039745",
+    "algorithms/rank_primitives.py": "728c1e050451593b5845238605efc1fa9c6822cbf7a3cbdb3aa09ee212713c19"
+  }
+}

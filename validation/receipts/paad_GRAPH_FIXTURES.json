@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-30T23:47:58.856467+08:00",
+  "passed": true,
+  "checks": [
+    "all_window_pairs_against_whole_window_raster",
+    "locus_components_sparse_vs_graph_traversal",
+    "locus_footprint_union_area_and_moments_against_pixel_sets",
+    "zero_graph_and_features_exact",
+    "label_replacement_merges_parents_and_rebuilds_all_pairs",
+    "actual_restore_from_edited_labels_exact",
+    "zero_locus_means_zero_not_failure",
+    "native_4to6_graphlets_exact_vs_python_permutations"
+  ],
+  "number": 8,
+  "full_training_and_perturbation_fixtures_pending": true,
+  "sources": {
+    "graph_fixtures.py": "31d21f5e920c0be2c5e727b36e4e02dc86cd2b40bd823d4df4060e0d5c60e974",
+    "graph_primitives.py": "14d039e9ba2abe29c8cda3d5cb0c5c38da1a1d1cf08da24689594bf00e37abe0"
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "ANALYSIS_LOCK_created": false,
+  "COAD_test_responses_accessed": false,
+  "at": "2026-10-30T14:25:26.787811+00:00",
+  "frozen_for_formal_fitting": false,
+  "reason": "Do not represent partial source extraction as a complete analysis lock",
+  "reviewed_rules": {
+    "acquisition": {
+      "MPP_from_original_metadata_only": true,
+      "QC": {
+        "max_dark_fraction": 0.05,
+        "max_extreme_chroma_fraction": 0.05,
+        "min_laplacian_variance": 100,
+        "min_p95_p05": 30,
+        "min_tissue_fraction": 0.65
+      },
+      "physical_core_um": 112,
+      "resize": "PIL_BILINEAR",
+      "target_pixels": 224,
+      "tissue_mask": "brightness<242 & (saturation>.045 | brightness<205) & brightness>15"
+    },
+    "backbone": {
+      "AP_ridge": [
+        10.0,
+        1.0,
+        0.1,
+        0.01
+      ],
+      "AP_selection": "paired one-standard-error rule; choose largest eligible ridge",
+      "CT": "M1_AREA_LOCAL_ON",
+      "CT_candidates": 16,
+      "CT_generator_ridge": [
+        0.1,
+        0.01
+      ],
+      "CT_local_penalty": [
+        4.0,
+        16.0
+      ],
+      "CT_rank": 4,
+      "CT_ridge": [
+        10.0,
+        1.0,
+        0.1,
+        0.01
+      ],
+      "T": "M0_REG_ON",
+      "T_area_rank": [
+        2,
+        4
+      ],
+      "T_candidates": 2,
+      "T_ridge": 0.003,
+      "clinical_imputation": "training median age; per-training column scaling and constant filtering",
+      "clinical_variables": [
+        "age",
+        "male",
+        "stage_II",
+        "stage_III",
+        "stage_IV",
+        "stage_unknown",
+        "age_missing"
+      ],
+      "coarse_support": "at least max(10,ceil(.1*n_training)) patients",
+      "cox_objective": "event-normalized Breslow negative log likelihood plus .5*lambda*weighted L2",
+      "cox_optimizer": {
+        "ftol": 1e-12,
+        "gtol": 1e-07,
+        "maxiter": 2000,
+        "maxls": 50,
+        "method": "L-BFGS-B"
+      }
+    },
+    "dictionaries": {
+      "Kmeans_max_iter": 300,
+      "Kmeans_n_init": 20,
+      "Kmeans_tol": 0.0001,
+      "PCA": "weighted within-WSI residuals",
+      "PCA_dimensions": 32,
+      "global_K": 20,
+      "local_K": 50,
+      "local_descriptor": "all-member effective-area weighted mean and SD; global fit uses mean half",
+      "local_fit_cap": 20000,
+      "nested_scope": "fit a distinct dictionary in every outer and inner training population",
+      "projection": "absolute global-standardized projection; no within-WSI recentering at assignment",
+      "random_state": 11,
+      "weighted_global_scaler": "patient-equal, within-patient area weights"
+    },
+    "identification": {
+      "coefficients": "six signed singles A/L/T; eight signed AT/LT pairs; null; coefficient magnitude .01",
+      "coordinate_tolerance": 1e-08,
+      "cutoff_relative": 1e-08,
+      "factors": {
+        "A": "source-state area / total valid area",
+        "L": "unique source-source physical P pairs / total area mm2",
+        "T": "(PCP loci-PCC loci)/(1+sum of PCP,PCC,PPP,0CP,0CC,0PP loci)"
+      },
+      "family_aggregation": "abundance,low_order,structure,mixed,null equally weighted",
+      "noise_master_seed": 2026101924,
+      "noise_replicates": 512,
+      "nonbaseline_difference_covariance": "sigma^2*(I+ones); duplicate physical observations reused",
+      "nonlinear_maps": [
+        "tanh(A),tanh(L),tanh(T)",
+        "A,L,T*(1+.5*tanh(A))"
+      ],
+      "physical_state_noise_shared": true,
+      "query_budget": 5,
+      "relation_queries": [
+        "PCP source-source P->0",
+        "PCC source-source P->0",
+        "PPP source-source P->0"
+      ],
+      "sigma": [
+        1e-06,
+        3e-06,
+        1e-05,
+        3e-05,
+        0.0001,
+        0.0003,
+        0.001
+      ],
+      "sign_threshold": 0.001,
+      "teachers": 15,
+      "tissue_query_budgets": [
+        0.005,
+        0.025
+      ]
+    },
+    "latest_user_override": {
+      "global_complete_threshold_plateau": true,
+      "global_parent_cap": null,
+      "independent_COAD_execution": true,
+      "motif_max_patches_per_original_parent": 1,
+      "shared_release_required": false
+    },
+    "protocol": {
+      "created_date": "2026-10-30",
+      "editing": {
+        "exact_same_masks_within_location": true,
+        "locations": [
+          "motif_role",
+          "global_channel"
+        ],
+        "q_budgets": [
+          0.001,
+          0.0025,
+          0.005,
+          0.01,
+          0.025
+        ],
+        "q_denominator": "original_source_state_tissue_area",
+        "recipients": [
+          "training_selected_fixed_recipient_state",
+          "original_patch_runner_up"
+        ],
+        "seeds": [
+          20261015,
+          20261016,
+          20261017
+        ],
+        "strict_equal_actual_area_between_locations": false
+      },
+      "endpoints": {
+        "efficiency": "1 - min_observed_attaining_actual_fraction/0.025; zero if not attained",
+        "primary_abs_risk_change": 0.001,
+        "primary_location_contrasts": [
+          "motif_fixed-global_fixed",
+          "motif_next-global_next"
+        ],
+        "primary_risk_time_days": 730,
+        "secondary_abs_eta_change": 0.005,
+        "secondary_abs_risk_changes": [
+          0.0005,
+          0.002
+        ],
+        "technical_failure": "NA_incomplete_not_zero"
+      },
+      "geometry": {
+        "U": "C union P",
+        "contact": "positive_length_shared_boundary",
+        "core_um": 112.0,
+        "proximity_um": 112.0,
+        "target_mpp_um": 0.5
+      },
+      "inference": {
+        "all_four_explanation": "Four directional claims across two cancers: Bonferroni 98.75% two-sided intervals; also retain per-cohort 97.5% intervals.",
+        "all_four_location_claim_interval": 0.9875,
+        "bootstrap": 10000,
+        "fitted_model_uncertainty": "conditional_on_saved_outer_fits",
+        "fold_stratified_resampling": true,
+        "pooled_results": "do_not_pool_cancers",
+        "secondary_interval": 0.95,
+        "seed": 2026103002,
+        "unit": "patient",
+        "within_cohort_primary_interval": 0.975
+      },
+      "objective": "method_transfer_with_separate_training_and_patient_heldout_evaluation",
+      "pretrained_encoder": {
+        "frozen": true,
+        "name": "UNI2-h",
+        "sha256": "6e077eda234bebc595868d918d3458d9dd32a050199b0ff04443b2f46a0a3b1e"
+      },
+      "protocol_id": "MOTIF_CROSS_CANCER_V1",
+      "readiness": {
+        "COAD_formal_fit_requires_same_shared_release": true,
+        "COAD_may_prepare_in_parallel": true,
+        "full_cross_cancer_runner_implemented": false,
+        "implementation_owner": "PAAD_local_execution_window",
+        "included_tools": [
+          "bundle_integrity",
+          "preflight_inventory",
+          "clinical_table_audit",
+          "source_audit"
+        ],
+        "required_execution_work": "Adapt historical functions into one shared cohort-independent driver; verify it before new fits."
+      },
+      "representation": {
+        "global_fit": "training_patients_only",
+        "global_states": 20,
+        "local_clusters": 50,
+        "local_fit": "within_slide_without_survival_labels",
+        "pca_dimensions": 32,
+        "state_ids_not_shared_across_cancers_or_folds": true
+      },
+      "resources": {
+        "blas_threads": 1,
+        "max_cpu_workers": 32,
+        "max_gpu_workers": 2,
+        "minimum_available_ram_gib": 32,
+        "minimum_free_disk_gib": 50,
+        "pilot_patients": 3,
+        "raw_wsi_read_only": true,
+        "stop_and_checkpoint_below_disk_reserve": true,
+        "store_all_patch_images": false
+      },
+      "stages": [
+        "C0_intake",
+        "C1_shared_adapter_and_design_lock",
+        "C2_features",
+        "C3_training",
+        "C4_perturbations",
+        "C5_statistics",
+        "C6_independent_acceptance"
+      ],
+      "timezone": "Asia/Hong_Kong",
+      "validation": {
+        "cohort_pooling": false,
+        "dictionary_fit_scope": "each_training_scope",
+        "fallback": "insufficient_event_counts_require_documented_design_resolution_before_any_fitting",
+        "group": "patient_id_all_slides_together",
+        "mode": "five_outer_folds_three_inner_folds_one_repeat",
+        "model_selection": "inner_training_only",
+        "outer_test_used_for_selection": false,
+        "split_seed": 2026103001,
+        "stratify": "event_within_cohort"
+      }
+    },
+    "source_provenance": {
+      "AP_penalty_grid": {
+        "bytes": 7035,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/conditional_probes/common.py",
+        "sha256": "c8d41aafd83a92d22ed9f437b328304dc25a9c4425bc45cfde58a3a1244c0554"
+      },
+      "Cox_objective": {
+        "bytes": 16243,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/training_core/methods.py",
+        "sha256": "5d692a901226436aa9cf0fa834eb38bfc085275633f927f3e78c0a4c27ee8009"
+      },
+      "area_endpoint_statistics": {
+        "bytes": 11822,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/external_crossed/statistics_e4.py",
+        "sha256": "f0e2961f408d5e59760370b2e712e854f30c720714216683f6d63766d7062eca"
+      },
+      "backbone_candidate_pool": {
+        "bytes": 5312,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/ecology/backbone.py",
+        "sha256": "711b7d3e67c08165650cfb4faf5b780ed62046b2929f4e698355446a2a24513c"
+      },
+      "known_rule_decoder": {
+        "bytes": 1321,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/identification_efficiency/recover_only.py",
+        "sha256": "2769f1966c901b7ca69b4091d91c130658f2ea7a9e6a40ab15c772f582a2128b"
+      },
+      "known_rule_response_factors": {
+        "bytes": 17732,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/identification_efficiency/engine.py",
+        "sha256": "11db728e141c6f13f1f5336879b0ee988f2538d56c45ae6765621301fd1ad06b"
+      },
+      "noise_GLS": {
+        "bytes": 1850,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/query_noise/decoder.py",
+        "sha256": "eedc9a338e966b9a67c6f7b8176418cbe2e51ba626b3aaf1044c9600c8fd1c22"
+      },
+      "parent_window_geometry": {
+        "bytes": 16621,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/route_src/contextmotifsurv_v16/tissue_full/inputs.py",
+        "sha256": "17d041b52d4ef3513c9f2941c813d8b49c1b56a0f916856ef4b7f606287eed27"
+      },
+      "pixel_QC_UNI_K50": {
+        "bytes": 74486,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+        "sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5"
+      },
+      "query_masks_and_edges": {
+        "bytes": 13194,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/identification_efficiency/design.py",
+        "sha256": "ad18fa0614128da4341a7cd30dd65f22c7fe6a35e69cf4615b1326e0cd751dd7"
+      },
+      "same_permission_seed_consumer": {
+        "bytes": 4714,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/same_permission/core.py",
+        "sha256": "acae214f60213b15d96b5d81ffd1012b459f5b51159fed735a91882d7ea17030"
+      },
+      "shared_state_noise": {
+        "bytes": 979,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/query_noise/noise.py",
+        "sha256": "2d4b5fc623921f0d19431b5d5b98f43a58f234954dc67c71b295adfc63ddcfd8"
+      },
+      "triangle_closure": {
+        "bytes": 6704,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/triangle_probes/representation.py",
+        "sha256": "78baae6cea0e40298d74158b0f899b38ba21da19d3798e8f351ec0b75e2defa1"
+      },
+      "unresolved_triangle_shortlist_consumer": {
+        "bytes": 9399,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/triangle_probes/f0_setup.py",
+        "sha256": "c411fce261e60be39358d6209308137713aea89a725341064b8ce80d1ed6667e"
+      },
+      "weighted_global_scaler": {
+        "bytes": 39830,
+        "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/route_src/contextmotifsurv_v16/v16_3/global_validation.py",
+        "sha256": "f1363e17a6733583dbfa9e02274b916165c579699d4e1a81ad270be8e7bc94ef"
+      }
+    },
+    "statistics": {
+      "all_four_cross_cancer_claim_interval": 0.9875,
+      "bootstrap_replicates": 10000,
+      "conditional_area": "original both-hit seed paths with motif weight 1/3; patients resampled together",
+      "outer_fold_stratified": true,
+      "patient_equal": true,
+      "primary_interval": 0.975,
+      "secondary_interval": 0.95,
+      "seed": 2026103002,
+      "shared_indices": true,
+      "unmeasured_or_failed_paths": "NA, never nonattainment"
+    }
+  },
+  "unresolved": [
+    {
+      "affected": "candidate selection, model closure coordinates and final analysis lock",
+      "evidence": "triangle_probes/f0_setup.py reads TRI/locks/fitXX.json shortlist; generator and locks absent from snapshot",
+      "id": "triangle_candidate_screening",
+      "never_substitute": "historic S02/S19 or a COAD response-selected candidate",
+      "required": "ranking of net/component response, shared-state grouping priorities, support threshold, tie rule and main tissue-role selection",
+      "status": "missing_reference_rule"
+    },
+    {
+      "affected": "exact historical random and spatially matched control streams",
+      "evidence": "same_permission/core.py reads CFG[seeds] from external configuration; source preserves five-seed design but not concrete values",
+      "id": "same_permission_five_seeds",
+      "status": "missing_config_values"
+    },
+    {
+      "affected": "full model measurement and C3-C6 orchestration",
+      "id": "full_adapter",
+      "status": "implementation_in_progress"
+    },
+    {
+      "affected": "scaling beyond three patients",
+      "id": "full_engineering_pilot",
+      "status": "in_progress"
+    }
+  ]
+}

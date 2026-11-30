@@ -1,0 +1,103 @@
+{
+  "definitions": [
+    {
+      "source": "reference_code/external_crossed/measurement.py",
+      "source_sha256": "258ae7a92eb7c2cf098c3e66fd6f962395eba80d54604e4f0c42bdd00118eace",
+      "definition": "numeric_key",
+      "methods": null,
+      "extracted_sha256": "645ebc7648c6a29f95640b40b040b46c4ec2591f9d05d610fd8f9c66f546e69e"
+    },
+    {
+      "source": "reference_code/external_crossed/measurement.py",
+      "source_sha256": "258ae7a92eb7c2cf098c3e66fd6f962395eba80d54604e4f0c42bdd00118eace",
+      "definition": "APKernal",
+      "methods": null,
+      "extracted_sha256": "a58a12c2042e69a9171397873a38c7d7e7422bc9780bd979f0688ffe856f0eed"
+    },
+    {
+      "source": "reference_code/external_crossed/measurement.py",
+      "source_sha256": "258ae7a92eb7c2cf098c3e66fd6f962395eba80d54604e4f0c42bdd00118eace",
+      "definition": "PatientGraph",
+      "methods": [
+        "enumerate23",
+        "ap",
+        "groups",
+        "components",
+        "support",
+        "loci",
+        "reference_loci",
+        "summarize"
+      ],
+      "extracted_sha256": "1990e10e7795894c0fb9d94068426bea8e163c536378cae312c247a9c5d1d99c"
+    },
+    {
+      "source": "reference_code/external_crossed/tissue_engine.py",
+      "source_sha256": "d2f7e789278617c6d903d292ae7183e30f2f476880379f92df8878628d5e8844",
+      "definition": "partition",
+      "methods": null,
+      "extracted_sha256": "6de66782aea69e5ec487558107a672c9a8cfab20bee2595c0ad930a3ca726968"
+    },
+    {
+      "source": "reference_code/external_crossed/tissue_engine.py",
+      "source_sha256": "d2f7e789278617c6d903d292ae7183e30f2f476880379f92df8878628d5e8844",
+      "definition": "feature_hash",
+      "methods": null,
+      "extracted_sha256": "af456063450f27b514d284967b3fe142ba0c34e306d5e7444d5038b0b0877b24"
+    },
+    {
+      "source": "reference_code/external_crossed/tissue_engine.py",
+      "source_sha256": "d2f7e789278617c6d903d292ae7183e30f2f476880379f92df8878628d5e8844",
+      "definition": "coalesced_union_rectangles",
+      "methods": null,
+      "extracted_sha256": "610376b68252edce0fdb0bd92c5ce84e9b8c14ba8b3b16376deb09a0d9a189a4"
+    },
+    {
+      "source": "reference_code/external_crossed/tissue_engine.py",
+      "source_sha256": "d2f7e789278617c6d903d292ae7183e30f2f476880379f92df8878628d5e8844",
+      "definition": "equal_features",
+      "methods": null,
+      "extracted_sha256": "75587277413df6a91da9c678fde037bf3c6a0012937f8fe959edc1db32bf9e06"
+    },
+    {
+      "source": "reference_code/external_crossed/tissue_engine.py",
+      "source_sha256": "d2f7e789278617c6d903d292ae7183e30f2f476880379f92df8878628d5e8844",
+      "definition": "Source",
+      "methods": [
+        "support_bbox",
+        "original_threshold_decision",
+        "rebuild"
+      ],
+      "extracted_sha256": "99354e09abe8cbcfac01e8969ae2e3b0ea1edf93b27eaf4a45b1d3cd057f1f42"
+    },
+    {
+      "source": "reference_code/external_crossed/tissue_engine.py",
+      "source_sha256": "d2f7e789278617c6d903d292ae7183e30f2f476880379f92df8878628d5e8844",
+      "definition": "RebuiltGraph",
+      "methods": [
+        "__init__",
+        "canonical_graph_hash",
+        "canonical_loci",
+        "unit_support"
+      ],
+      "extracted_sha256": "6c805073797885da6419a0ceedb037b0d4c9145a98ab3615dabe1cce403171af"
+    },
+    {
+      "source": "reference_code/external_crossed/measurement.py",
+      "source_sha256": "258ae7a92eb7c2cf098c3e66fd6f962395eba80d54604e4f0c42bdd00118eace",
+      "definition": "compare_features",
+      "methods": null,
+      "extracted_sha256": "2a53f3efb4393362d21a05bda42bdf0591145aade8a822789319ffe02b2fa876"
+    }
+  ],
+  "changes": [
+    "APKernal shared-library path provided by new build stage; no old binary or runner",
+    "PatientGraph: omit historical I/O constructor; export enumerators/summary only",
+    "AP_counts length derives from training-owned keypos instead of historical fixed 16",
+    "summarize: define zero-locus case (zero arrays); nonempty arithmetic unchanged",
+    "Source: omit historical constructor/cache I/O; export geometry-boundary and rebuild methods",
+    "RebuiltGraph: omit persist_state historical storage helper; scientific constructor unchanged",
+    "hash/log/ratio utilities are local equivalents; all historical paths/subjects excluded"
+  ],
+  "output_sha256": "14d039e9ba2abe29c8cda3d5cb0c5c38da1a1d1cf08da24689594bf00e37abe0",
+  "native_source_sha256": "239bf882f6497c095580bf4abac9f4f8babd3925a965061308ffebbacf8ead68"
+}

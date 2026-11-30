@@ -1,0 +1,27 @@
+{
+  "at": "2026-11-30T23:48:40.777405+08:00",
+  "passed": true,
+  "checks": [
+    {
+      "name": "1000_fragmented_full_empty_multi_patch_masks_and_part_order",
+      "passed": true
+    },
+    {
+      "name": "empty_support",
+      "passed": true
+    },
+    {
+      "name": "signed_int64_coordinates_and_split_merge_order",
+      "passed": true
+    },
+    {
+      "name": "same_duplicate_interval_failure_as_reference",
+      "passed": true
+    }
+  ],
+  "synthetic_masks": 1000,
+  "source_sha256": "d6059c82062c03f89fdc0841c5b82b05687efb5d34c86b49a78b29839faf8028",
+  "reference_source_sha256": "14d039e9ba2abe29c8cda3d5cb0c5c38da1a1d1cf08da24689594bf00e37abe0",
+  "integer_values_and_output_order_bitwise_exact": true,
+  "spatial_threshold_and_GEOS_gate_unchanged": true
+}

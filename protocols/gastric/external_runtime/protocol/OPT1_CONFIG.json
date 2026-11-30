@@ -1,0 +1,291 @@
+{
+  "protocol_id": "OPT1",
+  "date": "2026-10-21",
+  "timezone": "Asia/Hong_Kong",
+  "status": "planned_not_executed",
+  "master_plan_replaced": false,
+  "stages": [
+    "OPT0",
+    "OPT1",
+    "OPT2a",
+    "OPT2b",
+    "OPT3",
+    "OPT4",
+    "OPT5",
+    "OPT6"
+  ],
+  "stop_after": "OPT6",
+  "project_root": "/data/yixuandai/pure_tissue_ecology_20261008",
+  "plan_root": "/data/yixuandai/pure_tissue_ecology_20261008/motif_optimization_supplement_OPT1_20261021",
+  "python": "/data/yixuandai/project/envs/contextmotifsurv-v16-3p-v1/bin/python",
+  "new_output_pattern": "/data/yixuandai/pure_tissue_ecology_20261008/motif_optimization_supplement_OPT1_run_<timestamp>",
+  "source_paths": {
+    "assessment": "/data/yixuandai/pure_tissue_ecology_20261008/paper_supplement_assessment_20261021",
+    "external_plan": "/data/yixuandai/pure_tissue_ecology_20261008/paper_polish_external_plan_20261021/EXTERNAL_VALIDATION_PLAN.txt",
+    "ab_v121": "/data1/yixuandai/baseline_motif_identification_efficiency_v1_21_20261019_004333",
+    "same_permission_v123": "/data/yixuandai/baseline_motif_same_permission_v1_23_20261019_170231",
+    "graph_v113": "/data/yixuandai/pure_tissue_ecology_20261008/baseline_motif_graph_validation_v1_13_20261017_114452",
+    "development_manifest": "/data1/yixuandai/baseline_motif_identification_efficiency_v1_21_20261019_004333/protocol/CASES_DEVELOPMENT.tsv",
+    "historical_evaluation_lock": "/data1/yixuandai/baseline_motif_identification_efficiency_v1_21_20261019_004333/results/EVALUATION_LOCK.json",
+    "actual_cases": "/data1/yixuandai/baseline_motif_identification_efficiency_v1_21_20261019_004333/results/actual_cases.tsv",
+    "model_manifest": "/data/yixuandai/pure_tissue_ecology_20261008/baseline_motif_graph_validation_v1_13_20261017_114452/protocol/GRAPH_VALIDATION_MODELS.tsv"
+  },
+  "historical_and_plan_read_only": true,
+  "historical_code_import_requires_redirected_outputs": true,
+  "cohorts": {
+    "development_max_pool": 48,
+    "historical_evaluation_optimization_pool": 30,
+    "no_external_patients": true,
+    "no_new_independent_validation_claim": true,
+    "post_lock_replace_failed_cases": false,
+    "response_based_selection": false
+  },
+  "models": {
+    "slot": 25,
+    "c02": [
+      "CT/EXT16",
+      "T/EXT16"
+    ],
+    "triangle_and_tissue": [
+      "CT/CLOSURE_FULL111",
+      "T/CLOSURE_FULL111"
+    ],
+    "primary_background": "CT",
+    "sensitivity_background": "T",
+    "native_S02": 2,
+    "native_S19": 19,
+    "frozen_clinical_inputs": true,
+    "frozen_baseline_survival": true
+  },
+  "engineering": {
+    "patient_cap": 6,
+    "historical_mask_replay_cap": 6,
+    "independent_restore_cap": 6,
+    "raw_patch_reencode_cap": 32,
+    "new_full_wsi_feature_extraction": false,
+    "alias_test_is_external_validation": false,
+    "separate_flags": [
+      "raw_image_to_feature_verified",
+      "feature_to_risk_verified"
+    ],
+    "allowed_optimizations": [
+      "explicit_new_patient_manifest",
+      "immutable_cache_reuse",
+      "full_state_hash_dedup",
+      "frozen_batch_forward"
+    ],
+    "generic_tissue_incremental_rebuild": false,
+    "cold_warm_conditions_separate": true,
+    "engineer_replays_count_separately": true
+  },
+  "budget_optimization": {
+    "id": "M_pack_v1",
+    "patients": 30,
+    "seeds": [
+      20261015,
+      20261016,
+      20261017
+    ],
+    "q": [
+      0.001,
+      0.0025,
+      0.005,
+      0.01,
+      0.025
+    ],
+    "metadata_settings": 450,
+    "candidate_pool": "exact_original_M19_one_patch_per_original_parent_sequence",
+    "recipient": 19,
+    "algorithm": "ascending_budget_carry_lower_selection_rescan_original_order_skip_nonfitting_candidates",
+    "integer_rational_area_checks": true,
+    "requires_nested_masks": true,
+    "uses_risk_eta_or_postedit_structure": false,
+    "validation_gate": [
+      "all_legality_checks",
+      "patient_equal_mean_budget_utilization_not_lower",
+      "no_action_rate_not_higher",
+      "at_least_one_strict_improvement",
+      "changed_mask_exists_at_q0.005_seed20261015"
+    ],
+    "response_validation": {
+      "conditional": true,
+      "patient_cap": 10,
+      "q": 0.005,
+      "seed": 20261015,
+      "selector": "fixed_hash_among_original_30_changed_masks_at_locked_setting",
+      "new_masks_cap": 10,
+      "new_model_states_cap": 20,
+      "old_mask_replay_cap": 10,
+      "old_model_replay_cap": 20,
+      "recompute_five_dose_B_efficiency": false
+    }
+  },
+  "matching_feasibility": {
+    "id": "L_balance_candidate",
+    "task": "V123_A_relation_L_edge_not_tissue_L",
+    "fixed_complete_patients": 25,
+    "seeds": [
+      2026102301,
+      2026102302,
+      2026102303,
+      2026102304,
+      2026102305
+    ],
+    "keep_covariates_scales_calipers_missingness_and_operators": true,
+    "allow_all_original_caliper_candidates": true,
+    "drop_patients_to_pass": false,
+    "max_abs_patient_equal_standardized_difference": 0.2,
+    "solver_lexicographic_stages_cap": 2,
+    "solver_total_seconds_cap": 1200,
+    "unknown_timeout_not_infeasible": true,
+    "new_edits": 0,
+    "new_risk_forwards": 0,
+    "new_rule_decoding": 0,
+    "automatic_replace_external_L": false
+  },
+  "measurement_sensitivity": {
+    "id": "ASSIGN_SENS",
+    "task_caps": {
+      "C02_bc_C_to_P": 10,
+      "PCP_role_S02_to_S19_k1": 10
+    },
+    "patient_task_unit_cap": 20,
+    "unique_patient_cap": 20,
+    "source_pool": "development48",
+    "epsilon_area_budgets": [
+      0,
+      0.005,
+      0.01
+    ],
+    "area_denominator": "all_original_valid_tissue_support",
+    "state_change": "original_runner_up_of_lowest_normalized_squared_distance_margin_prefix",
+    "margin": "(d2-d1)/(d2+d1); zero_denominator_returns_zero",
+    "tie_break": "original_frozen_assignment_then_patch_id",
+    "fixed_target_footprint": true,
+    "target_parent_tracking": "unique_max_intersection_one_to_one",
+    "minimum_overlap_fraction_each_direction": 0.9,
+    "target_state_and_relations_must_remain_valid": true,
+    "pcp_k": 1,
+    "pcp_area_cap_of_each_variant_S02": 0.025,
+    "reselect_target_if_lost": false,
+    "calibrated_error_distribution_claim": false,
+    "per_unit_states_including_original_cap": 6,
+    "nonoriginal_states_cap": 100,
+    "new_model_states_cap": 200,
+    "response": "eta(edited_variant)-eta(unedited_variant)",
+    "baseline_drift_separate": true,
+    "eta_direction_zero_band": 0.001,
+    "unavailable_not_zero": true,
+    "measurement_no_action_not_stability_evidence": true
+  },
+  "factorial": {
+    "id": "SAME_INSTANCE_2X2",
+    "source_pool": "development48",
+    "patient_cap": 20,
+    "instances_per_patient": 1,
+    "nodes": {
+      "a": 2,
+      "b": 2,
+      "c": 19
+    },
+    "edge_order": [
+      "ab",
+      "ac",
+      "bc"
+    ],
+    "original": "PCC",
+    "X": "original_ab_P_to_0",
+    "Z": "original_bc_C_to_P",
+    "states": {
+      "00": "PCC",
+      "10": "0CC",
+      "01": "PCP",
+      "11": "0CP"
+    },
+    "window_semantics": "conditional_override_of_same_physical_edges_in_all_original_windows",
+    "all_states_from_original": true,
+    "order_equivalence_required": true,
+    "full_input_remeasurement": true,
+    "main_endpoint": "I_eta=(eta_11-eta_01)-(eta_10-eta_00)",
+    "nonoriginal_states_cap": 60,
+    "new_model_states_cap": 120,
+    "one_motif_exclusive_causation_claim": false,
+    "geometrically_realized_tissue_edit_claim": false
+  },
+  "statistics": {
+    "unit": "patient",
+    "patient_equal": true,
+    "bootstrap_replicates": 10000,
+    "seed": 2026102101,
+    "confidence": 0.95,
+    "inference": "descriptive_retrospective_not_new_registered_superiority",
+    "source_cluster_sensitivity_minimum_observed_sources": 3,
+    "source_code_is_hospital": false,
+    "separate_CT_T_and_tasks": true,
+    "no_significance_based_extension": true
+  },
+  "input_support": {
+    "frozen_historical_ranges": true,
+    "baseline_and_new_ood_separate": true,
+    "measurement_shift_and_additional_edit_shift_separate": true,
+    "empty_common_support": "NA",
+    "clipping_or_relaxing_range": false
+  },
+  "validation": {
+    "discrete_exact": true,
+    "measurement_rtol": 1e-12,
+    "measurement_atol": 1e-10,
+    "forward_ledger_restore_atol": 1e-10,
+    "prior_stricter_tolerance_wins": true,
+    "raw_encoder_replay_uses_original_encoder_protocol": true,
+    "independent_saved_asset_validator": true,
+    "zero_restore_reference_must_be_real": true
+  },
+  "resources": {
+    "workers_max_initial": 2,
+    "numeric_threads": 1,
+    "free_reserve_gb": 20,
+    "storage_margin": 1.2,
+    "capacity_gate_before_expansion": true,
+    "critical_outputs_tmp_only": false
+  },
+  "budget_totals": {
+    "new_scientific_nonoriginal_states_cap": 170,
+    "new_CT_T_model_states_cap": 340,
+    "historical_engineering_nonzero_replay_masks_cap": 6,
+    "historical_engineering_model_states_cap": 24,
+    "old_M_replay_masks_cap": 10,
+    "old_M_replay_model_states_cap": 20,
+    "original_zero_restore_failed_repeated_calls_count_separately": true
+  },
+  "forbidden_counts": {
+    "survival_fits": 0,
+    "representation_fits": 0,
+    "auxiliary_predictor_fits": 0,
+    "external_patients": 0,
+    "new_full_WSI_encoder_runs": 0,
+    "new_L_nonzero_queries": 0
+  },
+  "optional_modules_enabled": {
+    "BRIDGE1": false,
+    "structure_objective_new_selector": false,
+    "generic_tissue_incremental_engine": false,
+    "unknown_teacher_benchmark": false
+  },
+  "deliverables": [
+    "RESULTS.html",
+    "RESULTS.txt",
+    "EXPOSURE_AUDIT.tsv",
+    "STATE_COUNTS.json",
+    "VALIDATION_COMPLETE.json",
+    "DATASET_MANIFEST.json",
+    "PAPER_UPDATE_PROPOSAL.tsv",
+    "EXTERNAL_HANDOFF.txt",
+    "code",
+    "per_patient_responses",
+    "full_input_and_motif_transition_ledgers",
+    "figures_and_source_data"
+  ],
+  "update_master_external_or_final_figures_automatically": false,
+  "automatic_next_experiment": false
+}

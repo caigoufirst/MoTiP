@@ -1,0 +1,372 @@
+[
+  {
+    "output": "encoder_primitives.py",
+    "name": "ReadBox",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 93,
+    "last_line": 103,
+    "definition_sha256": "636fa3f5528d5d4c5d0713987741d4bc1426f4a4be6009acd0054e496920ceac",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "physical_read_box",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 106,
+    "last_line": 140,
+    "definition_sha256": "a958bf0a2dc0b98d2a31c996f2e3cf67273d85ad5f1f37ec2de89aa85e9b9dbe",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "grid_shape",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 143,
+    "last_line": 152,
+    "definition_sha256": "8c52ad8439e4cec440fbf6d1cd607f926b3cf8d0d47b10c82b3e6a977b2c1ef4",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "QcMetrics",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 169,
+    "last_line": 175,
+    "definition_sha256": "7c6a7ef3b3888da38a2f6efbe36bd30e1538a089077083d5b130cbc7a66dad5c",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "tissue_mask",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 187,
+    "last_line": 201,
+    "definition_sha256": "3bfc003112b5f19b5aee83d9baf55c04704e78dbf89a6c27eb4a195d6fa85f9c",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "_laplacian",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 204,
+    "last_line": 213,
+    "definition_sha256": "91023fd0f85462e094ba7df9ce6a4d5cf7c47396ecc77407579e98093e96d0a4",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "measure_image_qc",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 216,
+    "last_line": 247,
+    "definition_sha256": "7347baa2d9b89e362ffa29b1fd1e790b4e03d921f48087783a29e0950f108dce",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "core_qc_reasons",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 250,
+    "last_line": 276,
+    "definition_sha256": "c3f1fbd75105f00374fbee1c42fed73523e305107136af8edc13a53515de71ab",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "pack_support",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 279,
+    "last_line": 283,
+    "definition_sha256": "80052eafcdd7535d9f31efcdeadb2ef97757b60d527bb21a5ddebbef8439a05c",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "unpack_support",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 286,
+    "last_line": 290,
+    "definition_sha256": "8641548c80692a715bcb9e6312ec887109b5e488beed9c4ff94b899d3d785644",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "normalize_core",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 293,
+    "last_line": 305,
+    "definition_sha256": "4ebab2366c77ced17649aad8a61fa7595c9e6503ccbf8e0e52a59fd6ae3e77d8",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "exact_distinct_rows",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 308,
+    "last_line": 315,
+    "definition_sha256": "4f74b133b45260872454d1dea5dc1b92f037bb121668362c4b4b6cf2e049e491",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "canonical_sample_indices",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 318,
+    "last_line": 324,
+    "definition_sha256": "7409b9f30ee90d656c14967bb1c0077eaefa183a154478da26a95e4b37b92d12",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "nearest_centers",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 327,
+    "last_line": 356,
+    "definition_sha256": "f3287e77f4e0a67c8573193566312091f945dad4789a8324852e52cc4172098f",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "all_member_descriptors",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 359,
+    "last_line": 393,
+    "definition_sha256": "5f8e7091c49a9a6825d8c0550a9e64eaf8f4c62958d2a812d40844b43eb82405",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "slide_header",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 651,
+    "last_line": 693,
+    "definition_sha256": "59a2477085f8dc50472a004e6123c3a0159dddf6362772f42a463772432dc8dc",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "_read_box_rgb",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 984,
+    "last_line": 994,
+    "definition_sha256": "560fe42e7af056a299c0f08e922efcfcf0f9cf3ee3e0813b4c531f947f45ca52",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "build_uni2",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 997,
+    "last_line": 1022,
+    "definition_sha256": "d9b82ea3d6c068f1b8cb8decd5ffcdc33d4e12c8dbb2ccf50c2e28fa1e5722dc",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "_image_transform",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 1080,
+    "last_line": 1088,
+    "definition_sha256": "db282ecbf110264181588f41f2ad5b3a86b83935d847a10d7c7baefbb7a7b312",
+    "modification": "none"
+  },
+  {
+    "output": "encoder_primitives.py",
+    "name": "infer_rgb_batch",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+    "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+    "first_line": 1091,
+    "last_line": 1103,
+    "definition_sha256": "d5c79d9391ec506a9128f42eb522a07b10b5c9059ee98dd86766b39d5a9b068b",
+    "modification": "none"
+  },
+  {
+    "output": "global_primitives.py",
+    "name": "scaler_and_within_residual",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_3/global_validation.py",
+    "source_sha256": "f1363e17a6733583dbfa9e02274b916165c579699d4e1a81ad270be8e7bc94ef",
+    "first_line": 120,
+    "last_line": 146,
+    "definition_sha256": "797fcdcccebda26bb636d5ab7bd29b094056dc1118bf4b2e2197f7fcd6795f7f",
+    "modification": "none"
+  },
+  {
+    "output": "global_primitives.py",
+    "name": "project",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_3/global_validation.py",
+    "source_sha256": "f1363e17a6733583dbfa9e02274b916165c579699d4e1a81ad270be8e7bc94ef",
+    "first_line": 149,
+    "last_line": 151,
+    "definition_sha256": "25ecb25281f719eb34e1a5943e56ea2f41eb5047f69701a51b7e6aa4cce04d5b",
+    "modification": "none"
+  },
+  {
+    "output": "svd_primitives.py",
+    "name": "_canonicalize_svd_rows",
+    "source": "reference_code/route_src/contextmotifsurv_v16/v16_2/pipeline.py",
+    "source_sha256": "38bd1ba6b5b693bcee59a245caf7d3da22d2204e3bdda4255f809572b5b13c05",
+    "first_line": 622,
+    "last_line": 655,
+    "definition_sha256": "1cb448cb9e73e530116bdbad683ccfaa94d9f4fc57a775bce7d02859727569e8",
+    "modification": "none"
+  },
+  {
+    "output": "motif_primitives.py",
+    "name": "canonical_lookup",
+    "source": "reference_code/external_crossed/original_numeric.py",
+    "source_sha256": "b77cb3128d59c212d9703a2988162138e8cba5d9b014027c4e09fdb0edd81ba7",
+    "first_line": 4,
+    "last_line": 18,
+    "definition_sha256": "71e88aacd39112b5b311584ad15b0ec0c8f20c9ccd4c42c4cc9c963d1d156dba",
+    "modification": "none"
+  },
+  {
+    "output": "motif_primitives.py",
+    "name": "decode_type",
+    "source": "reference_code/external_crossed/original_numeric.py",
+    "source_sha256": "b77cb3128d59c212d9703a2988162138e8cba5d9b014027c4e09fdb0edd81ba7",
+    "first_line": 21,
+    "last_line": 34,
+    "definition_sha256": "bd9e0a960cf5b3e4166871521292277a10f63dadf62eb2c78d9e03290c909d6d",
+    "modification": "none"
+  },
+  {
+    "output": "motif_primitives.py",
+    "name": "iter_numeric_window",
+    "source": "reference_code/external_crossed/original_numeric.py",
+    "source_sha256": "b77cb3128d59c212d9703a2988162138e8cba5d9b014027c4e09fdb0edd81ba7",
+    "first_line": 37,
+    "last_line": 88,
+    "definition_sha256": "0ee474eadff3f38f83521d9f57b13e080cc8959216aa3c5f04d3aced7506f0e0",
+    "modification": "none"
+  },
+  {
+    "output": "motif_primitives.py",
+    "name": "_window_locus_components",
+    "source": "reference_code/external_crossed/original_numeric.py",
+    "source_sha256": "b77cb3128d59c212d9703a2988162138e8cba5d9b014027c4e09fdb0edd81ba7",
+    "first_line": 91,
+    "last_line": 129,
+    "definition_sha256": "ebae3e3f708135c8fe4d38ea6ee784caf544d48232c6936eaf5e62537900988f",
+    "modification": "none"
+  },
+  {
+    "output": "geometry_primitives.py",
+    "name": "rectangles_by_region",
+    "source": "reference_code/external_crossed/original_geometry_functions.py",
+    "source_sha256": "772f961188850c79100b00b3d80e99a0875cfcc783221d1b89e4936f9f11140c",
+    "first_line": 2,
+    "last_line": 17,
+    "definition_sha256": "23290cad3fb5ce9ab8be01feaf93d334af4685a60cd7168b190e9aff5ade5e58",
+    "modification": "none"
+  },
+  {
+    "output": "geometry_primitives.py",
+    "name": "contact_segments",
+    "source": "reference_code/external_crossed/original_geometry_functions.py",
+    "source_sha256": "772f961188850c79100b00b3d80e99a0875cfcc783221d1b89e4936f9f11140c",
+    "first_line": 19,
+    "last_line": 38,
+    "definition_sha256": "1cc0d0d8b078635b09b0afef1731ca4803e94fbc0d29149aac4cc7ba9394a91f",
+    "modification": "none"
+  },
+  {
+    "output": "geometry_primitives.py",
+    "name": "rect_witness",
+    "source": "reference_code/external_crossed/original_geometry_functions.py",
+    "source_sha256": "772f961188850c79100b00b3d80e99a0875cfcc783221d1b89e4936f9f11140c",
+    "first_line": 40,
+    "last_line": 50,
+    "definition_sha256": "4299637e04542c29a1cda1b4c6725059a5a52dea92076394afe017432664bf60",
+    "modification": "none"
+  },
+  {
+    "output": "nearest_primitives.py",
+    "name": "nearest_minimum",
+    "source": "reference_code/external_crossed/exact_geometry.py",
+    "source_sha256": "4804eb4ed9661f7e9e5292c8c2650c31aeccb48ef7e8a42e039b6aa05273f035",
+    "first_line": 6,
+    "last_line": 26,
+    "definition_sha256": "b7996791a338956308d6adbb6592ec7d592d75e38caf058249bdd73738e4bf7f",
+    "modification": "none"
+  },
+  {
+    "output": "nearest_primitives.py",
+    "name": "_nearest_complete_families",
+    "source": "reference_code/external_crossed/exact_geometry.py",
+    "source_sha256": "4804eb4ed9661f7e9e5292c8c2650c31aeccb48ef7e8a42e039b6aa05273f035",
+    "first_line": 27,
+    "last_line": 69,
+    "definition_sha256": "d525f76d87ccc4346a7d5b462b717a1f6a5027dd410486c87f0bea8b5102a9a0",
+    "modification": "none"
+  },
+  {
+    "output": "decoder_primitives.py",
+    "name": "recover",
+    "source": "reference_code/identification_efficiency/recover_only.py",
+    "source_sha256": "2769f1966c901b7ca69b4091d91c130658f2ea7a9e6a40ab15c772f582a2128b",
+    "first_line": 4,
+    "last_line": 23,
+    "definition_sha256": "acdb9f02bf3ad54bb5c0ecd01be66a1196f918d41d7256819645dcebc7c46fcd",
+    "modification": "none"
+  },
+  {
+    "output": "cox_primitives.py",
+    "name": "CoxObjective",
+    "source": "reference_code/training_core/methods.py",
+    "source_sha256": "5d692a901226436aa9cf0fa834eb38bfc085275633f927f3e78c0a4c27ee8009",
+    "first_line": 223,
+    "last_line": 239,
+    "definition_sha256": "b4678fc80af5a19823b658f0d18897ddbbe665cb7fba43698285c46b4da3b9c6",
+    "modification": "none"
+  },
+  {
+    "output": "cox_primitives.py",
+    "name": "RidgeCox",
+    "source": "reference_code/training_core/methods.py",
+    "source_sha256": "5d692a901226436aa9cf0fa834eb38bfc085275633f927f3e78c0a4c27ee8009",
+    "first_line": 241,
+    "last_line": 279,
+    "definition_sha256": "66125c9e407aac6badc26c9b4d78047fe6403903bbfc5fce1391f57d307bef49",
+    "modification": "none"
+  },
+  {
+    "output": "cox_primitives.py",
+    "name": "standardizer",
+    "source": "reference_code/training_core/methods.py",
+    "source_sha256": "5d692a901226436aa9cf0fa834eb38bfc085275633f927f3e78c0a4c27ee8009",
+    "first_line": 61,
+    "last_line": 70,
+    "definition_sha256": "ce0f921964e0023bbb6ea0c902c6dd3574413fe24f05e2fee1b64ffc252c9714",
+    "modification": "none"
+  },
+  {
+    "output": "baseline_primitives.py",
+    "name": "LogBreslow",
+    "source": "reference_code/training_core/stable_baseline.py",
+    "source_sha256": "bf58573e4d2c7f36f0fb80699cd0c82c1d636266885a44c8b2feab0d074da567",
+    "first_line": 5,
+    "last_line": 35,
+    "definition_sha256": "8d38c78f607328273e296252d48e7c51ca8325aafaa8bef477cfefdecf82306a",
+    "modification": "none"
+  }
+]

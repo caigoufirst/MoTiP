@@ -1,0 +1,16 @@
+{
+  "implementation": "Exact integer native translation of the original run union sweep",
+  "reference_function": "algorithms.graph_primitives.coalesced_union_rectangles",
+  "reference_source_sha256": "14d039e9ba2abe29c8cda3d5cb0c5c38da1a1d1cf08da24689594bf00e37abe0",
+  "new_source": "algorithms/native/union_runs.cpp",
+  "new_source_sha256": "1a481a6993adc1135ef3b5a3d3a4d54c1edd45c9c768f35d406eb72449b6645d",
+  "wrapper": "union_geometry.py",
+  "scope": "performance only; rectangle values and ordering exact; GEOS nearest query and threshold unchanged",
+  "tests": [
+    "union-fixtures",
+    "graph-fixtures",
+    "cache-equivalence",
+    "actual predecessor graph/input hash comparison"
+  ],
+  "scientific_settings_changed": false
+}

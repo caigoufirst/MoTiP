@@ -1,0 +1,29 @@
+{
+  "cohort": "PAAD",
+  "raw_wsi_root": "REQUIRED_RAW_WSI_ROOT",
+  "output_root": "REQUIRED_OUTPUT_ROOT",
+  "work_root": "REQUIRED_WORK_ROOT",
+  "clinical_table": "REQUIRED_CLINICAL_TABLE",
+  "clinical_format": "tsv",
+  "shared_protocol": "protocols/paad/SHARED_PROTOCOL.json",
+  "encoder_checkpoint": "REQUIRED_ENCODER_CHECKPOINT",
+  "original_table_columns": {
+    "patient_id": "Id",
+    "time": "futime",
+    "event": "fustat",
+    "age": "Age",
+    "sex": "Gender",
+    "stage": "Stage"
+  },
+  "clinical_units": {
+    "time": "days",
+    "event_one": "death",
+    "event_zero": "censored"
+  },
+  "bundle_root": "REQUIRED_BUNDLE_ROOT",
+  "runtime_python": "python",
+  "metadata_json": "REQUIRED_METADATA_JSON",
+  "sample_sheet": "REQUIRED_SAMPLE_SHEET",
+  "gdc_clinical_json": "REQUIRED_GDC_CLINICAL_JSON",
+  "biospecimen_json": "REQUIRED_BIOSPECIMEN_JSON"
+}

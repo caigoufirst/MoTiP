@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "at": "2026-10-18T19:08:47.917546+08:00",
+  "tau": 141.39334986992986,
+  "tau_patient_medians": {
+    "TCGA-3M-AB46": 140.5010579104321,
+    "TCGA-BR-8382": 142.28564182942762,
+    "TCGA-CD-8536": 57.66460095268582,
+    "TCGA-D7-8578": 155.7389824850203,
+    "TCGA-BR-A452": 157.53329344924998,
+    "TCGA-CD-8532": 90.71635890493522
+  },
+  "operator": "global prototype-affinity S02 contraction to each own runner-up",
+  "target_state": 2,
+  "states": 20,
+  "assignment_patches": 88780,
+  "all20_oracle_rows": 36,
+  "all20_oracle_exact": true,
+  "rounding_from_display_alpha": false
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "reference": "/data/yixuandai/dyx/cross_cancer_transfer_20261030/MOTIF_CROSS_CANCER_V1/reference_code/query_noise/decoder.py",
+    "source_sha256": "eedc9a338e966b9a67c6f7b8176418cbe2e51ba626b3aaf1044c9600c8fd1c22",
+    "functions": [
+      "prepare",
+      "classify",
+      "apply"
+    ],
+    "output": "noise_decoder.py",
+    "output_sha256": "63a76e360d3817c8dae39858d0ad0059b4a250211178196b7c7ca6043cc97ace",
+    "body_changes": []
+  },
+  {
+    "reference": "/data/yixuandai/dyx/cross_cancer_transfer_20261030/MOTIF_CROSS_CANCER_V1/reference_code/query_noise/noise.py",
+    "source_sha256": "2d4b5fc623921f0d19431b5d5b98f43a58f234954dc67c71b295adfc63ddcfd8",
+    "functions": [
+      "key",
+      "draw",
+      "generate"
+    ],
+    "output": "noise_primitives.py",
+    "output_sha256": "39d9182aa71070ceef1ccee2e0d36dbd281b3f41ef5cc070cb7b4f226fa86765",
+    "body_changes": []
+  }
+]

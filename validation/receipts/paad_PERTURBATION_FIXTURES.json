@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-30T23:48:31.602355+08:00",
+  "passed": true,
+  "checks": [
+    "four_states_same_original_instance_all_window_edits_and_real_restore",
+    "independent_color_preserving_isomorphism_AP_counts_and_six_context_loci",
+    "same_permission_control_budget_without_replacement_and_missingness",
+    "global_complete_platform_vs_independent_all20_argmin",
+    "global_tie_and_nextafter_threshold_boundary",
+    "blind_SVD_GLS_exact_truth_and_coordinate_nonidentifiability",
+    "canonical_noise_reuse_and_shared_baseline_covariance",
+    "registered_conditional_probes_fixed_total_and_non_target_inputs",
+    "nonattainment_not_operable_and_technical_incomplete_are_distinct"
+  ],
+  "number": 9,
+  "source_sha256": "5b91f07736882332d1c054ab24d65d88bf548abba327e3b67c8f56046b6b04fc"
+}

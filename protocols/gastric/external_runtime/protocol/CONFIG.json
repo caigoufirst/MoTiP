@@ -1,0 +1,207 @@
+{
+  "version": "1.21",
+  "date": "2026-10-19",
+  "status": "planned_not_executed",
+  "stage_order": [
+    "P0",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+  ],
+  "stop_after": "P5",
+  "project_root": "/data/yixuandai/pure_tissue_ecology_20261008",
+  "python": "/data/yixuandai/project/envs/contextmotifsurv-v16-3p-v1/bin/python",
+  "historical_v120": "/data1/yixuandai/baseline_motif_three_evidence_v1_20_20261018_211500",
+  "historical_v113": "/data/yixuandai/pure_tissue_ecology_20261008/baseline_motif_graph_validation_v1_13_20261017_114452",
+  "new_output_pattern": "/data1/yixuandai/baseline_motif_identification_efficiency_v1_21_<timestamp>",
+  "require_new_persistent_directory_and_normal_tool_permissions": true,
+  "cohort": {
+    "development_original_manifest": "CASES_DEVELOPMENT.tsv",
+    "evaluation_manifest": "CASES_EVALUATION.tsv",
+    "development_original_count": 48,
+    "development_nonzero": "all_six_anchor_v119_true_rows_only",
+    "development_nonzero_cap": 6,
+    "evaluation_candidate_count": 59,
+    "evaluation_all_original_eligible_no_response_selection": true,
+    "primary_original_eligibility": "valid_original_S02_area_positive_and_actual_PCPC_target_footprint_exists",
+    "require_L_R_or_exact_W_area_matching": false,
+    "prior_response_exposure_must_be_audited": true,
+    "independent_external_cohort_claim": false,
+    "replace_cases": false
+  },
+  "models": {
+    "manifest": "MODELS.tsv",
+    "primary": "CT/CLOSURE_FULL111/slot25",
+    "count": 4,
+    "same_complete_frozen_predictor_all_arms": true,
+    "clinical_and_baseline_survival_fixed": true,
+    "survival_fits": 0,
+    "representation_fits": 0,
+    "G_or_R_auxiliary_refits": 0
+  },
+  "organ_operator": {
+    "source_state": "S02",
+    "target_role": "PCP_C_S02",
+    "role": "a,b=S02;c=S19;ab=P;ac=C;bc=P;edit_original_actual_a_footprint",
+    "q_budgets_original_S02_area": [
+      0.001,
+      0.0025,
+      0.005,
+      0.01,
+      0.025
+    ],
+    "seeds": [
+      20261015,
+      20261016,
+      20261017
+    ],
+    "M19_recipient": "S19",
+    "M19_selection": "stable_original_parent_and_patch_hash_order;one_patch_per_parent;longest_nested_prefix_within_actual_area_budget",
+    "M19_uses_response_or_L_matching": false,
+    "W_recipient": "original_runner_up_state_per_patch",
+    "W_selection": "largest_complete_full20_channel_platform_with_actual_area_leq_budget;smaller_canonical_h_on_ties",
+    "W_all_original_included_WSI_same_h": true,
+    "W_trim_patch_mask": false,
+    "W_budget_no_nonzero_platform": "h0_no_action_within_budget_not_technical_failure",
+    "Mnext_seeds": [
+      20261015
+    ],
+    "Mnext_same_physical_mask": true,
+    "Mnext_role": "first_seed_recipient_bridge_only_not_full_three_seed_attribution",
+    "query_paths_locked_before_new_response": true,
+    "geometry_clinical_observed_support_fixed": true
+  },
+  "efficiency": {
+    "task": "locate_model_risk_dependence_with_minimum_observed_actual_tissue_edit_area",
+    "primary_risk730_threshold_pp": 0.1,
+    "primary_risk730_threshold_probability": 0.001,
+    "direction": "absolute_change;report_signed_results_separately",
+    "clinical_benefit_claim": false,
+    "sensitivity_thresholds_pp": [
+      0.05,
+      0.2
+    ],
+    "sensitivity_eta_threshold": 0.005,
+    "a_star": "minimum_measured_edited_area_div_original_S02_area_among_five_locked_queries_meeting_threshold",
+    "max_q": 0.025,
+    "score": "1-a_star/0.025_if_hit_else_0",
+    "primary_contrast": "patient_equal_mean(seed_mean_score_M19_minus_score_W)",
+    "no_hit": "budget_limited_nonattainment_not_known_infinite_minimum",
+    "max_budget_success_rate_mandatory": true,
+    "four_paired_hit_categories_mandatory": true,
+    "choose_best_seed": false,
+    "interpolate_risk_or_counterfactual_graph": false,
+    "edge_operations_in_area_ranking": false,
+    "failure_imputation": "no_technical_failure_as_zero;resolve_or_report_incomplete_and_bounds",
+    "primary_denominator_requires_both_methods_hit": false,
+    "Q_role": "manipulation_audit_only"
+  },
+  "identification": {
+    "task": "known_response_rule_recovery_from_equal_budget_perturbation_queries_on_real_graphs",
+    "factors": [
+      "S02_area_fraction",
+      "physical_S02_S02_P_dyad_density_per_mm2",
+      "six_type_PCP_minus_PCC_balance"
+    ],
+    "T_formula": "(N_PCP-N_PCC)/(1+N_PCP+N_PCC+N_PPP+N_0CP+N_0CC+N_0PP)",
+    "scale": "development48_original_patient_equal_IQR;fallback_SD;if_both_zero_not_estimable_no_variable_swap",
+    "all_methods_same_factors_and_solver": true,
+    "teachers": "TEACHERS.tsv",
+    "teacher_count": 15,
+    "family_weighting": "equal_five_families_then_equal_recipes_within_family",
+    "amplitude": 0.01,
+    "primary_noise": 0,
+    "posthoc_noise_or_algorithm_search": false,
+    "budget_per_design_per_patient": 5,
+    "M_queries": [
+      "M19_seed20261015_q0.005",
+      "M19_seed20261015_q0.025",
+      "PCP_P_to_none_k1",
+      "PCC_P_to_none_k1",
+      "PPP_P_to_none_k1"
+    ],
+    "W_queries": "all_five_W_curve_budget_states",
+    "edge_preferred_reuse": {
+      "run": "/data/yixuandai/pure_tissue_ecology_20261008/baseline_motif_graph_validation_v1_13_20261017_114452",
+      "experiment": "T",
+      "tier": "all_target",
+      "k": 1,
+      "seed": 2026101701,
+      "operations": [
+        "G_TRI_PCP_OPEN",
+        "G_TRI_PCC_OPEN",
+        "G_TRI_PPP_OPEN"
+      ],
+      "fallback_when_original_target_exists_but_no_historical_state": "fixed_hash_first_legal_original_physical_edge;no_response_selection"
+    },
+    "missing_target_probe": "unavailable_slot_no_response_selected_replacement",
+    "edges_are_relation_overrides_not_geometrically_validated_tissue_edits": true,
+    "solver": "same_no_intercept_SVD_pseudoinverse_on_actual_standardized_feature_differences",
+    "rank_relative_singular_cutoff": 1e-08,
+    "coordinate_rowspace_residual_tolerance": 1e-08,
+    "estimated_zero_coefficient_band": 0.001,
+    "nonidentifiable_output": "abstain_not_zero_effect",
+    "primary_score": "family_balanced_structure_sign_or_zero_correct_rate;abstention_uncorrected_score0_and_report_coverage",
+    "primary_contrast": "patient_equal_mean(score_M_ID_minus_score_W_ID)",
+    "nonstructural_false_positive_guard_margin": 0.05,
+    "real_frozen_risk_witness_separate_from_known_truth_accuracy": true,
+    "solver_may_read_teacher_ID_or_true_coefficients": false,
+    "max_SVD_systems": 130,
+    "max_rule_recoveries": 1950
+  },
+  "statistics": {
+    "co_primary_count": 2,
+    "primary_endpoints": [
+      "D_A",
+      "D_B"
+    ],
+    "unit": "patient",
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 2026101921,
+    "interval_confidence_each_primary": 0.975,
+    "bootstrap_units": [
+      "paired_patient",
+      "paired_source_cluster_with_patient_weights"
+    ],
+    "minimum_patients_support_check": 20,
+    "minimum_sources_support_check": 3,
+    "minimum_support_is_power_guarantee": false,
+    "few_source_caveat_and_leave_one_source_out": true,
+    "claims_are_conditional_not_new_external_confirmation": true,
+    "A_advantage_rule": "support_gate_and_both_DA_CI_lower_gt0_and_both_FPR_difference_CI_upper_le0.05",
+    "B_advantage_rule": "support_gate_and_both_DB_CI_lower_gt0",
+    "both_CI_means": "patient_and_source_cluster_97.5_percent",
+    "OOD_scope_must_accompany_any_real_model_efficiency_claim": true
+  },
+  "execution": {
+    "full_graph_and_all_model_inputs_remeasured": true,
+    "select_by_edited_outcome_or_range": false,
+    "all_historical_assets_read_only": true,
+    "update_master_or_historical_findings": false,
+    "new_L_R_batches": false,
+    "new_nonzero_physical_candidates_cap": 1820,
+    "nonzero_graph_model_forward_cap": 7280,
+    "zero_sham_restore_counts_separate": true,
+    "workers_max": 2,
+    "numeric_threads": 1,
+    "storage_margin": 1.2,
+    "minimum_free_reserve_GB": 20,
+    "resource_gate_required_before_large_run": true,
+    "no_delete_or_move_historical_assets": true,
+    "no_tmp_only_delivery": true,
+    "measurement_rtol": 1e-12,
+    "measurement_atol": 1e-10,
+    "forward_ledger_restore_tolerance": 1e-10,
+    "independent_full_restore_each_patient_each_arm_first_seed_largest_nonzero": true,
+    "historical_six_not_verified_preserved": true
+  },
+  "completion": {
+    "identification_benchmark_complete": false,
+    "risk_efficiency_complete": false,
+    "identification_advantage_supported": false,
+    "risk_efficiency_advantage_supported": false,
+    "automatic_extra_experiments": false
+  }
+}

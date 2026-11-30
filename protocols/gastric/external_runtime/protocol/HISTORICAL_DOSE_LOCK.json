@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "at": "2026-10-18T19:08:47.918087+08:00",
+  "doses": [
+    {
+      "dose_id": "q0000",
+      "q_ref": 0.0,
+      "h": 0.0,
+      "log_alpha": 0.0,
+      "alpha": 1.0,
+      "threshold_degenerate": false
+    },
+    {
+      "dose_id": "q0050",
+      "q_ref": 0.005,
+      "h": 1.0323213468950598,
+      "h_hex": "0x1.08463637e0800p+0",
+      "log_alpha": -0.00730106011240776,
+      "alpha": 0.9927255278807794,
+      "crossed_gap": 0.9852227456506171,
+      "next_distinct_gap": 1.0794199481395026,
+      "threshold_degenerate": false,
+      "cumulative_at_v": 0.005024888732792876,
+      "quantile_arithmetic": "exact rational patient-equal support"
+    },
+    {
+      "dose_id": "q0100",
+      "q_ref": 0.01,
+      "h": 1.7886924237017183,
+      "h_hex": "0x1.c9e7bf2666e00p+0",
+      "log_alpha": -0.012650470657546247,
+      "alpha": 0.9874292101923836,
+      "crossed_gap": 1.7810391731475193,
+      "next_distinct_gap": 1.7963456742559174,
+      "threshold_degenerate": false,
+      "cumulative_at_v": 0.010061431111823992,
+      "quantile_arithmetic": "exact rational patient-equal support"
+    },
+    {
+      "dose_id": "q0250",
+      "q_ref": 0.025,
+      "h": 4.064733845054263,
+      "h_hex": "0x1.0424996cdcf40p+2",
+      "log_alpha": -0.02874770170445414,
+      "alpha": 0.9716615821049359,
+      "crossed_gap": 4.035100154870747,
+      "next_distinct_gap": 4.0943675352377795,
+      "threshold_degenerate": false,
+      "cumulative_at_v": 0.02510828217115265,
+      "quantile_arithmetic": "exact rational patient-equal support"
+    },
+    {
+      "dose_id": "q0500",
+      "q_ref": 0.05,
+      "h": 9.168975827772783,
+      "h_hex": "0x1.25683ffec3280p+3",
+      "log_alpha": -0.06484729187198322,
+      "alpha": 0.9372105721222174,
+      "crossed_gap": 9.151004953066945,
+      "next_distinct_gap": 9.186946702478622,
+      "threshold_degenerate": false,
+      "cumulative_at_v": 0.05004618714365466,
+      "quantile_arithmetic": "exact rational patient-equal support"
+    },
+    {
+      "dose_id": "q1000",
+      "q_ref": 0.1,
+      "h": 18.48773051816491,
+      "h_hex": "0x1.27cdbe840c788p+4",
+      "log_alpha": -0.13075389001796822,
+      "alpha": 0.8774336930105108,
+      "crossed_gap": 18.485636770849226,
+      "next_distinct_gap": 18.489824265480593,
+      "threshold_degenerate": false,
+      "cumulative_at_v": 0.10004579579269991,
+      "quantile_arithmetic": "exact rational patient-equal support"
+    }
+  ],
+  "source": "original gaps and exact support only",
+  "uses_risk_outcome_or_motif_response": false
+}

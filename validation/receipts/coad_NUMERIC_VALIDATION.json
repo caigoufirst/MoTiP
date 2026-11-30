@@ -1,0 +1,304 @@
+{
+  "all_patient_graph_prediction_acceptance_complete": false,
+  "checks": [
+    {
+      "name": "physical_scale_0.2325",
+      "passed": true,
+      "width_px": 482,
+      "width_um": 112.06500000000001
+    },
+    {
+      "name": "physical_scale_0.2468",
+      "passed": true,
+      "width_px": 454,
+      "width_um": 112.04719999999999
+    },
+    {
+      "name": "physical_scale_0.252",
+      "passed": true,
+      "width_px": 444,
+      "width_um": 111.888
+    },
+    {
+      "name": "physical_scale_0.5",
+      "passed": true,
+      "width_px": 224,
+      "width_um": 112.0
+    },
+    {
+      "name": "physical_scale_1.0",
+      "passed": true,
+      "width_px": 112,
+      "width_um": 112.0
+    },
+    {
+      "name": "support_pack_roundtrip",
+      "passed": true
+    },
+    {
+      "name": "blank_background_rejected",
+      "passed": true
+    },
+    {
+      "name": "QC_inclusive_boundaries",
+      "passed": true
+    },
+    {
+      "name": "QC_nonfinite_rejected",
+      "passed": true
+    },
+    {
+      "expected": "C",
+      "name": "geometry_contact",
+      "observed": "C",
+      "passed": true
+    },
+    {
+      "expected": "P",
+      "name": "geometry_corner",
+      "observed": "P",
+      "passed": true
+    },
+    {
+      "expected": "P",
+      "name": "geometry_threshold",
+      "observed": "P",
+      "passed": true
+    },
+    {
+      "expected": null,
+      "name": "geometry_beyond",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "name": "induced_all_views_enumeration",
+      "observations": 8,
+      "passed": true
+    },
+    {
+      "binary_sha256": "31bf0d96c175707f9d128413bf2d5a6412a344edd7190aa9e55c0501b64ba587",
+      "cases": 60,
+      "compile_command": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-shared",
+        "-fPIC",
+        "/data/yixuandai/dyx/.paper_work/reviews/motip_code_release_20261130/detached_checks/coad/code/local_method/native/graph_kernel.cpp",
+        "-o",
+        "/data/yixuandai/dyx/.paper_work/reviews/motip_code_release_20261130/detached_checks/coad/code/local_method/native/graph_kernel.so"
+      ],
+      "name": "locally_compiled_canonical_kernel_vs_all_permutations",
+      "passed": true,
+      "source_sha256": "239bf882f6497c095580bf4abac9f4f8babd3925a965061308ffebbacf8ead68"
+    },
+    {
+      "cases": 12,
+      "name": "native_AP_4_5_6_all_connected_induced_sets_vs_Python",
+      "passed": true
+    },
+    {
+      "gradient_error": 4.0332515105490074e-11,
+      "name": "Cox_objective_and_gradient_independent",
+      "objective_error": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Breslow_against_independent_risk_sets",
+      "passed": true
+    },
+    {
+      "name": "full_eta_ledger",
+      "passed": true
+    },
+    {
+      "name": "zero_sham_restore_forward",
+      "passed": true
+    },
+    {
+      "name": "fifteen_teacher_definition",
+      "passed": true
+    },
+    {
+      "name": "decoder_full",
+      "passed": true
+    },
+    {
+      "name": "decoder_all_rules",
+      "passed": true
+    },
+    {
+      "name": "decoder_AL",
+      "passed": true
+    },
+    {
+      "name": "decoder_abstention_AL",
+      "passed": true
+    },
+    {
+      "name": "decoder_zero",
+      "passed": true
+    },
+    {
+      "name": "decoder_abstention_zero",
+      "passed": true
+    },
+    {
+      "name": "motif_one_patch_per_parent",
+      "passed": true
+    },
+    {
+      "name": "global_complete_plateau_no_parent_cap",
+      "passed": true
+    },
+    {
+      "name": "minimum_observed_actual_area_inclusive_threshold",
+      "passed": true
+    },
+    {
+      "name": "technical_missing_is_not_nonattainment",
+      "passed": true
+    },
+    {
+      "name": "absent_structure_not_labeled_technical_failure",
+      "passed": true
+    },
+    {
+      "name": "unsupported_risk_endpoint_separate_from_eta",
+      "passed": true
+    },
+    {
+      "name": "valid_no_action_is_observed_nonattainment",
+      "passed": true
+    },
+    {
+      "name": "closure_amount_allocation_exact_ledger",
+      "passed": true
+    },
+    {
+      "name": "label_replacement_rebuilds_complete_parent_partition",
+      "passed": true
+    },
+    {
+      "name": "actual_parent_restoration",
+      "passed": true
+    },
+    {
+      "cases": 27,
+      "name": "all_three_node_relation_maps_vs_independent_enumeration",
+      "passed": true
+    },
+    {
+      "name": "locus_four_neighbor_not_diagonal_connectivity",
+      "passed": true
+    },
+    {
+      "name": "training_scope_dictionary_scaler_invariant_to_heldout_values",
+      "passed": true
+    },
+    {
+      "name": "patient_equal_area_weights",
+      "passed": true
+    },
+    {
+      "name": "clinical_age_imputation_training_only_and_stage_categorical",
+      "passed": true
+    },
+    {
+      "max_error": 6.661338147750939e-16,
+      "name": "GLS_vs_80_digit_reference",
+      "passed": true
+    },
+    {
+      "name": "duplicate_physical_state_reuses_identical_noise",
+      "passed": true
+    },
+    {
+      "name": "bootstrap_preserves_fold_sizes",
+      "passed": true
+    },
+    {
+      "name": "bootstrap_independent_patient_loop",
+      "passed": true
+    },
+    {
+      "name": "four_arm_patient_aggregation_and_prespecified_intervals",
+      "passed": true
+    }
+  ],
+  "code_sha256": "a8c36813d5afa859f0d36243574457eb6deb11852c7d5ef7f4334b28b4c08720",
+  "elapsed_seconds": 1.2749502640217543,
+  "encoder_numeric_validation_complete": false,
+  "implementation_hashes": {
+    "__init__.py": "5f9aca8b0844ec6bce3a86198f69540df21632d8ff56298d62d1cc41c14e1e50",
+    "acquisition.py": "e78119c703eca3bd2e4c0bcf4a6032c5779b4d71ad841a52fc55efae6fd4b23a",
+    "analysis_seal.py": "f12c33cd01e02b8d707a5300b0641db301fe703ef63320def3cf1f5db615d7d1",
+    "ap_kernel.py": "f3a94508cc5a463e8af633b291ac4a016c8ba2f4be6c7d14715503a7e7d8eed8",
+    "backbone_fit.py": "1e35ee2f9ba86bdea78c3aac9a371ddfced3668e66d272a6a3edd05c76a7765c",
+    "backbone_ledger.py": "0a45f87259538e70a5f856869f6af3ce8991db57d13000f73567004d0e652951",
+    "baseline.py": "bf58573e4d2c7f36f0fb80699cd0c82c1d636266885a44c8b2feab0d074da567",
+    "candidate_selection.py": "9c926bca6757dd804ad298540e8e8259753d8af1c022b19f5d7533121abdc4d8",
+    "clinical_preparation.py": "2f9538c9ab537bdc677f4ca3abf167cb186b019fff71ee540d1ee499f22225af",
+    "closure_core.py": "a25ded53b14de70c73182f82236fd9d403bfc92160d3ad1046bb2616e824c21d",
+    "cohort_scopes.py": "ebd18250373827b7a29a35a676c9aee96254df4f520003c2334bbd5d63eed123",
+    "compact_cache.py": "7309b39c4053e79d49a3a1156b442125187b2497f02912eca11a40a1c8895182",
+    "complete_model.py": "5de8c8ede2b3a8dc8a27c993e17a3a78979084b53aa80e19a957e8067a3efa2f",
+    "cox_core.py": "a8a454f1ef6554b960a867d7650c560869838aa3a523f1e96ee481d47b05226b",
+    "dictionary.py": "0d6488dca350bbd8c14a4dbec5a7446ead0314715dc5f3bceecf56fcaa239739",
+    "encoder.py": "6ff065ad47819a9be26c2e8d79d378805f836b64f23140f678b1898763fd8800",
+    "experiment_statistics.py": "864b1a19e4549646438551225b745b7ec5a32e123579fdaa593ddb2a4fe09814",
+    "feature_pca.py": "2618445df8dde796fd3651a343c5db84014d0e4542bd4726e572488519fbd16c",
+    "feature_provider.py": "ba6285d7c166846aac2bed12857876504586a356ff711d7348efb56c5c5565de",
+    "final_delivery.py": "bc747201f7c9b7284429bda91894c80edbfaa26e8783ccae518eb3bbcb54d1a9",
+    "fold_design.py": "215095b9a1d6e93709f45b7a8083e1abd4eee7894e871600f7c26e187bf3d325",
+    "formal_pipeline.py": "f97427992410270e5ca34fb475f27879f04649807a49b5a8a66ac4890ba59d01",
+    "full_measurement.py": "9c85cc0fa9836d192de74852bf530d6bb62ebdef73ae9327d2612527eb06fb00",
+    "geometry.py": "47bdb0a1271038b650fd90f04b3597bbfaff7dd1c99a745839ca8dab377b1afe",
+    "geometry_exact.py": "7727ca05c6a9da3420ecf10923dba8a855800fd1b40e200f599d7a64abced985",
+    "global_core.py": "58a44d583aa2b29c2aa3b14b21827776166de8ea10032afbf83834d4d8c9a466",
+    "graph_build.py": "821e36a31c9879fb88e9e9fbbee21d482deed768ed9aa21daa82f5fa176469bb",
+    "graph_core.py": "c9d93db8ebd8053f0b70bf2bf5e207454154f83e9d8195141efb56ebd32ff485",
+    "identification_analysis.py": "125f9d10f1658bbc51eb443b10e2ac43c1a82bed05e24a0fcb24b846f5898033",
+    "image_core.py": "2853801271659c00cd555edec5d7b86583555d966ebc1ee5216668d931cdc516",
+    "independent_acceptance.py": "3cb25ef10794733138918c04b5fbb4ed4ea1d4a0642dbc5539843dde370aab8e",
+    "independent_forward.py": "0fd3bc2f43f346deb8b48d7395b3ccadde6d1659f3f43884011de27012d2db02",
+    "independent_inputs.py": "a316eef02731432a62d401e005ecb5e0a7302c046330302c4c9c03e1806b1646",
+    "input_probes.py": "6a4061a008816b1adb7b954731e23a77af64fff4a5e0a4c23bdc9d60afcdb8a7",
+    "measurement_binding.py": "d2a2fb0117f3dec338ba54f31a9af56d13cfce5069ad618d21155e4272733127",
+    "model_identity.py": "9a883d9b07cd88292bc8539827fbfe7e9063f97b192aca754c63bcb3aa3af604",
+    "model_procedure.py": "9b15e1b831f2bf604b5a49294d960e51a823c425d33d3cb5f21d7cc5922e2f27",
+    "motif_core.py": "338a8135d5aa08d4497ad76b2aefe62076723e81bd9b50d1de68663e1783e8cb",
+    "motif_fit.py": "1459ccb32dddbb69c06517aac059e29b45658cb26caa04b000b5f221d126f40f",
+    "noise.py": "2d4b5fc623921f0d19431b5d5b98f43a58f234954dc67c71b295adfc63ddcfd8",
+    "noise_decoder.py": "eedc9a338e966b9a67c6f7b8176418cbe2e51ba626b3aaf1044c9600c8fd1c22",
+    "oracle_interface.py": "6770cbecb7a85028f5f609dfe7b7d4718ceba1cabaa9d178e176e947c053cbc8",
+    "parent_core.py": "83567d5ff2c27cdb33913a8ffc9ee9d529fc7e6a4b089c9ba32339d99e8a7656",
+    "patient_experiments.py": "885389ac033330324d3a94cfb1c8362005735398040376c6fea4b3c129485944",
+    "perturbation_design.py": "44a5ef61fd74d6f2a32ceb2052aaf6ffe04dec9a05b58386dc33419306efad4e",
+    "pilot_acceptance.py": "37555f2c34adc40a6184800b5a0a02feeb2d708ca7acb59c648fd1709e712c36",
+    "predictor_diagnostics.py": "84bb0df4ca9c35bd16ef1e7739b80ecc63d20edd60ecbd419020b9bfc54f765f",
+    "provider_pool.py": "3523d6de5034867ff177532329f745364ea599fe435371cf943f56ada80473aa",
+    "query_design.py": "037e7c78679a3893fd070c3b4cc4d6ce748d85ca20933ab620f60dc8eb97266c",
+    "recover_only.py": "2769f1966c901b7ca69b4091d91c130658f2ea7a9e6a40ab15c772f582a2128b",
+    "relation_measurement.py": "e606d27d6ed2f212dcf5aeec2077c95d86704ba7b76719419f3e5ebadc3aa3f7",
+    "response_accounting.py": "4a29b776d1f121544330a3404eac22ecfc739f6010592ec70338b239d3407ad5",
+    "reusable_geometry.py": "9ac1270b50f16926652980028ce3f4b23403e71d57a16c26728fa23d4dac5acb",
+    "runtime.py": "07386e1390ae0c94066f626aa3ab2f3039ccb94548929eca6bc210d3de733ffd",
+    "same_permission.py": "18395c7c496ff901adb8e92716efa300951e898fc01afae34afd796f7beb9680",
+    "selection_core.py": "39fa6b400d6012e201e578faa99e713755dd5e59b8f21f9d83d78d6e78aa55c1",
+    "session_close.py": "401f23994c8911312e70c2697561651f44a3d26ba56360ed43e4ec4e410a1c55",
+    "spatial.py": "07a6ac132befc34cbebd0d808182f934884d50473079e55c7dd15da67bec2258",
+    "stable_state_store.py": "5c5abffee8443965fb65a7c570a7bfd7305db2b3a2a3b1db7fee6045c4351b67",
+    "state_archive.py": "c594ba173030564b4a85bd784a8700c350603f0ffb034c120b433ac3df925cd1",
+    "state_store.py": "baa1850db83790c7d2f79f2c2313905dad8b3f01033c320412bfb1267d107f2c",
+    "statistics.py": "0b621e677fcb552bed2dbdd6dc756b5a3a39e23ecde15861496149428e61afb6",
+    "structural_queries.py": "9216603728376e41ca057f7e2c9afd28c3f9daf7be06f1e867a71ca940e6c113",
+    "support_guard.py": "b445b31f529c4bb9ee65a6d962c8dac2b698752bae03617ef7e863f1d260edc6",
+    "svd_core.py": "2385a33c36f7b8d2ca29b1d768d2895d9dbba2d99e3793095ed3d08cb701fcb9",
+    "training_panel.py": "8c883371b81cccad3986264b569d0101f7ba9ee63ed0b86118b502ef7d7025cc"
+  },
+  "passed": true,
+  "reference_manifest_sha256": "606c6fb60b99a75b0309be0bb2deee12bd6b7df35817cb5f4c70c6e6991e2200",
+  "scope": "synthetic_reference_core_checks_not_full_C6"
+}

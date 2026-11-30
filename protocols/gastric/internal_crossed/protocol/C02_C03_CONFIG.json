@@ -1,0 +1,368 @@
+{
+  "schema_version": "1.6",
+  "status": "ready_for_C02_C03_execution_not_run_by_this_revision",
+  "document": "C02_C03_FOCUSED_PLAN.md",
+  "operation_table": "C02_C03_OPERATIONS.tsv",
+  "global_configuration": "CONFIG.json",
+  "date": "2026-10-16",
+  "research_order": [
+    "C02_C03_input_interpretation",
+    "triangle_input_interpretation",
+    "parent_graph_and_tissue_validation"
+  ],
+  "allowed_experiments": [
+    "E00",
+    "AP02_DIAG",
+    "EXT01",
+    "AP01",
+    "AP02",
+    "AP03",
+    "AP03_SUPP",
+    "AP04_COMPARE"
+  ],
+  "deferred_experiments": [
+    "TRI00",
+    "TRI01",
+    "TRI02",
+    "TRI03",
+    "LOCAL01",
+    "GRAPH01",
+    "SEM01",
+    "MOTIF01",
+    "SEM02",
+    "EXT02"
+  ],
+  "authorization": {
+    "necessary_EXTENSION_and_matched_control_training": true,
+    "routine_implementation_without_repeat_confirmation": true,
+    "current_window_stops_after": "C5_report_and_validation"
+  },
+  "run_root_parent": "/data/yixuandai/pure_tissue_ecology_20261008",
+  "run_directory_prefix": "baseline_motif_c02_c03_v1_6_",
+  "prior_run_read_only": "/data/yixuandai/pure_tissue_ecology_20261008/baseline_motif_perturbation_v1_5_P0_P1_20261016_140048",
+  "historical_protocol_snapshot": "/data/yixuandai/pure_tissue_ecology_20261008/baseline_motif_perturbation_plan_20261015/protocol/archive/v1.5_before_c02_focus",
+  "data": {
+    "original_measurements": "/data/yixuandai/pure_tissue_ecology_20261008/motif_extent_optimization_20261009/results/measurements.pkl",
+    "complete_combination_bank": "/data/yixuandai/pure_tissue_ecology_20261008/motif_combinations_20261009/results/combination_bank.pkl",
+    "scope_index": "/data/yixuandai/pure_tissue_ecology_20261008/inputs/scope_index.json",
+    "edge_catalog": "/data/yixuandai/pure_tissue_ecology_20261008/baseline_motif_perturbation_plan_20261015/results/edge_variant_catalog.tsv",
+    "full_bank_counts_required": true,
+    "apply_original_discovery_filter_to_variants": false
+  },
+  "phases": [
+    {
+      "id": "C0",
+      "tasks": [
+        "E00",
+        "AP02_DIAG"
+      ],
+      "goal": "replay_and_existing_dose_shape_accounting"
+    },
+    {
+      "id": "C1",
+      "tasks": [
+        "EXT01"
+      ],
+      "goal": "MATCH9_EXT16_training_A_evaluation_and_model_freeze"
+    },
+    {
+      "id": "C2",
+      "tasks": [
+        "AP01",
+        "AP02"
+      ],
+      "goal": "bridge_original_abundance_and_pair_results_under_new_fits"
+    },
+    {
+      "id": "C3",
+      "tasks": [
+        "AP03"
+      ],
+      "goal": "seven_primary_CP_transfers"
+    },
+    {
+      "id": "C4",
+      "tasks": [
+        "AP03_SUPP"
+      ],
+      "goal": "four_supplementary_transfers_no_extra_types"
+    },
+    {
+      "id": "C5",
+      "tasks": [
+        "AP04_COMPARE",
+        "AP02_DIAG"
+      ],
+      "goal": "paired_contrasts_diagnostics_validation_report"
+    }
+  ],
+  "structure": {
+    "states": {
+      "a": "S01",
+      "b": "S15",
+      "c": "S01",
+      "d": "S15"
+    },
+    "shared_C": [
+      "ab",
+      "bc",
+      "cd"
+    ],
+    "shared_P": [
+      "ac",
+      "bd"
+    ],
+    "ad": {
+      "C02": "none",
+      "C03": "P"
+    },
+    "same_state_P_to_C": "excluded_parent_merge",
+    "all_current_operations": "L1_exact_type_count_transfer"
+  },
+  "representation": {
+    "old_types": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C21",
+      "C22"
+    ],
+    "new_types": [
+      "EDGE_10",
+      "EDGE_08",
+      "EDGE_09",
+      "EDGE_14",
+      "EDGE_16",
+      "EDGE_15",
+      "EDGE_11"
+    ],
+    "new_exact_keys": [
+      "4611686018567829654",
+      "4611686018567829594",
+      "4611686018567829606",
+      "4611686018567829866",
+      "4611686018567829926",
+      "4611686018567829914",
+      "4611686018567829846"
+    ],
+    "total_types": 16,
+    "raw_columns": 32,
+    "AP_PCA": false,
+    "zero_variance_or_duplicate_columns": "record_projection_and_identifiability_not_biological_null"
+  },
+  "models": {
+    "primary_background": "CT_PEAK_PLUS_AP_ON",
+    "sensitivity_background": "T_EXT_AP_ON",
+    "variants": [
+      "OLD9",
+      "MATCH9",
+      "EXT16"
+    ],
+    "patient_outer_splits": 25,
+    "source_outer_splits": 5,
+    "final_model_count_per_background_and_representation": 30,
+    "new_final_AP_fits_planned": 120,
+    "inner_fit_count_is_additional": true,
+    "interpretation_of_fit_count": "2_backgrounds_x_2_new_representations_x_30_outer_scopes",
+    "refit_per_operation_or_dose": false,
+    "frozen_backbone_method": true,
+    "inner_offset_policy": "reuse_only_scope_valid_cache_else_rebuild_only_required_original_backbone_scopes",
+    "inner_preprocessing_and_selection_must_exclude_inner_validation": true,
+    "inner_folds": 3,
+    "patient_inner_split": "event_stratified",
+    "source_inner_split": "source_grouped",
+    "ridge_candidates": [
+      10,
+      1,
+      0.1,
+      0.01
+    ],
+    "selection_metric": "mean_inner_Uno_C730",
+    "one_SE": {
+      "best": "highest_mean_score_tie_prefer_largest_ridge",
+      "paired_difference": "best_inner_fold_score-candidate_inner_fold_score",
+      "SE": "sample_std_of_paired_differences/sqrt(3)",
+      "eligible": "mean_paired_difference<=SE+1e-12",
+      "choose": "largest_ridge_among_eligible",
+      "statistical_test": false
+    },
+    "failing_inner_fold": "diagnose_no_silent_fold_or_candidate_deletion",
+    "A_evaluation": [
+      "Uno_C730",
+      "IPCW_Brier730",
+      "calibration730",
+      "paired_model_comparison",
+      "prediction_replay"
+    ],
+    "superiority_required": false,
+    "noninferiority_margin": null,
+    "heldout_or_B_based_tuning": false,
+    "required_before_B": [
+      "scope_audit",
+      "representation_audit",
+      "replay",
+      "MODEL_FREEZE.json"
+    ]
+  },
+  "operation_ids": {
+    "existing_pair": [
+      "PAIR02_03",
+      "PAIR03_02"
+    ],
+    "primary": [
+      "CP02_AB",
+      "CP02_BC",
+      "CP02_CD",
+      "CP03_AB",
+      "CP03_BC",
+      "CP03_CD",
+      "CP03_AD"
+    ],
+    "supplementary_required": [
+      "EX02_AD",
+      "DEL03_AB",
+      "DEL03_BC",
+      "DEL03_CD"
+    ]
+  },
+  "dose": {
+    "q": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "primary_q": 0.5,
+    "extreme_q": 1,
+    "k_rule": "N_donor-floor((1-q)*N_donor)",
+    "all_integer_k_if_N_le": 20,
+    "deduplicate": true,
+    "retain_nominal_q_aliases": true,
+    "N_zero": "no_donor_not_negative_evidence",
+    "fixed": [
+      "S_multiset",
+      "N_donor+N_recipient",
+      "D",
+      "O4",
+      "all_non_target_raw_inputs"
+    ],
+    "update": [
+      "donor_A",
+      "donor_P_num",
+      "recipient_A",
+      "recipient_P_num"
+    ],
+    "recipient_existing_count": "retain_and_add_k",
+    "A": "log1p(N/D)",
+    "P_num": "sqrt(N/O_n)",
+    "joint_abundance": "exact_gcd_grid_only"
+  },
+  "paired_comparisons": {
+    "C02_ad_states": [
+      "original_C02",
+      "PAIR02_03",
+      "EX02_AD"
+    ],
+    "C03_ad_states": [
+      "original_C03",
+      "PAIR03_02",
+      "CP03_AD"
+    ],
+    "C03_C_P_none_each_position": {
+      "AB": [
+        "original_C03",
+        "CP03_AB",
+        "DEL03_AB"
+      ],
+      "BC": [
+        "original_C03",
+        "CP03_BC",
+        "DEL03_BC"
+      ],
+      "CD": [
+        "original_C03",
+        "CP03_CD",
+        "DEL03_CD"
+      ]
+    },
+    "C02_CP_positions": [
+      "CP02_AB",
+      "CP02_BC",
+      "CP02_CD"
+    ],
+    "C03_CP_positions": [
+      "CP03_AB",
+      "CP03_BC",
+      "CP03_CD"
+    ],
+    "C03_deletion_positions": [
+      "DEL03_AB",
+      "DEL03_BC",
+      "DEL03_CD"
+    ],
+    "cross_background_pairs": [
+      [
+        "CP02_AB",
+        "CP03_AB"
+      ],
+      [
+        "CP02_BC",
+        "CP03_BC"
+      ],
+      [
+        "CP02_CD",
+        "CP03_CD"
+      ]
+    ],
+    "cross_background_population": "N02>0_and_N03>0",
+    "expected_overlap_descriptive": 76,
+    "cross_background_budget": "B=min(N02,N03);k=B-floor((1-q)*B)",
+    "same_patient_same_fit_same_k": true,
+    "each_arm_starts_from_original": true,
+    "recipient_zero_sensitivity": "prespecified_common_subset_no_response_based_relaxation",
+    "interpret_as_biological_interaction": false
+  },
+  "uncertainty": {
+    "primary_evaluation": "source_group_heldout_CT",
+    "development_repeats_aggregate_within_patient": true,
+    "bootstrap_replicates": 2000,
+    "patient_and_source_cluster": true,
+    "all_arms_doses_repeats_paired": true,
+    "conditional_on_frozen_models": true,
+    "primary_pvalue_screening": false,
+    "formal_test_requires_later_prespecified_family": true
+  },
+  "validation": {
+    "zero_atol": 1e-12,
+    "prediction_and_accounting_atol": 1e-10,
+    "monotonic_step_eta_tolerance": 1e-10,
+    "integer_and_canonical_identity_exact": true,
+    "non_target_raw_inputs_exact": true,
+    "full_pipeline_all_intervention_states": true,
+    "zero_and_restore": true,
+    "model_hashes_fixed_during_B": true,
+    "range_and_joint_feasibility_separate": true,
+    "unsupported_is_not_zero_effect": true
+  },
+  "seeds": {
+    "base": 20261015,
+    "bootstrap": 20261215,
+    "inner_split": 20261016
+  },
+  "second_batch_not_enabled": [
+    "EDGE_01",
+    "EDGE_02",
+    "EDGE_03",
+    "EDGE_04",
+    "EDGE_05",
+    "EDGE_06",
+    "EDGE_12"
+  ],
+  "no_new_experiment_performed_by_document_revision": true
+}

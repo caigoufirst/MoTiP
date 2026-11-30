@@ -1,0 +1,14 @@
+{
+  "excluded": [
+    "raw WSI and image crops",
+    "individual clinical tables",
+    "IHGC private patient assets and per-patient query plans",
+    "UNI2-h and fitted model weights",
+    "bulk features, support masks and graph caches",
+    "installed virtual environments and compiled binaries",
+    "GPU session/process-control state",
+    "manuscript and Overleaf packages"
+  ],
+  "public_TCGA_cohort_scope_identifiers_in_original_locks": true,
+  "source_snapshot_preserved": true
+}

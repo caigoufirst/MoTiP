@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-30T23:48:27.558634+08:00",
+  "passed": true,
+  "checks": [
+    "oneSE_explicit_extended_grid_last_candidate_ties_and_mismatch",
+    "PCA_and_Cox_forward_equal_independent_flattened_raw_ledger",
+    "heldout_tissue_outliers_cannot_change_any_fitted_preprocessing_or_Cox_coefficient",
+    "clinical_imputation_categories_and_coefficients_training_only_unseen_category_defined",
+    "registered_six_type_repertoire_fixed_total_allocation_and_exact_raw_contribution",
+    "restored_count_inputs_raw_features_and_risk_exact",
+    "independent_scalar_CT_AP_forward_risk_and_complete_feature_ledger"
+  ],
+  "number": 7,
+  "full_nested_control_and_actual_WSI_validation_pending": true,
+  "source_sha256": "0b838c53dde0e63edfe076d1db7fee5336e27e2b48f28b282a9a4f75516c7002"
+}

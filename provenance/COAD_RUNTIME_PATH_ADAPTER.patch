@@ -1,0 +1,19 @@
+--- original/runtime.py
++++ release/runtime.py
+@@ -7,9 +7,13 @@
+ from pathlib import Path
+ import shutil
+ 
+-WORK = Path(__file__).resolve().parents[2]
+-BUNDLE = Path('/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1')
+-CONFIG = json.loads((BUNDLE/'config/COAD.json').read_text())
++# Release adapter: configure paths explicitly instead of using the original host.
++WORK = Path(os.environ.get('MOTIP_COAD_WORK_ROOT', Path(__file__).resolve().parents[2])).resolve()
++_config_path = os.environ.get('MOTIP_COAD_CONFIG')
++if not _config_path:
++    raise RuntimeError('Set MOTIP_COAD_CONFIG to a configured COAD.json; see docs/REPRODUCING.md')
++CONFIG = json.loads(Path(_config_path).read_text())
++BUNDLE = Path(CONFIG['bundle_root']).resolve()
+ 
+ 
+ def now():

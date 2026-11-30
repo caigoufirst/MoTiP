@@ -1,0 +1,65 @@
+{
+  "version": "COAD_RESOURCE_RECOVERY_V1",
+  "frozen": true,
+  "at": "2026-11-06T17:00:39.634266+00:00",
+  "coordinator": {
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/recover_resource_patients.py",
+    "bytes": 20876,
+    "sha256": "d135a2e79a77ca9a8b82229696f551baa3aa1baef2ce773a3e54693891f0eb04"
+  },
+  "validation": {
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/RESOURCE_RECOVERY_VALIDATION.json",
+    "bytes": 1209,
+    "sha256": "c8f682e9a0e303032384b3df27b95fdbe508d0c4a3f93fb569feea12500679ae"
+  },
+  "analysis_lock": {
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ANALYSIS_LOCK.json",
+    "bytes": 8517924,
+    "sha256": "f4c92b14a5aebdc409d58b034e56c342db888c03054d513aaeb601f4396d027d"
+  },
+  "patients": [
+    {
+      "fold": 1,
+      "patient_id": "TCGA-SS-A7HO"
+    },
+    {
+      "fold": 4,
+      "patient_id": "TCGA-G4-6317"
+    }
+  ],
+  "authority": "User authorizes routine engineering recovery, preserving completed assets and original GPU sessions; no scientific changes from heldout results",
+  "root_cause": "ResourceCheckpoint inside a patient task was recorded as technical missing; the original controller isolates failed folds instead of retrying them",
+  "scope": [
+    "Wait and retry the existing 32 GiB RAM / 50 GiB disk room guard inside this new recovery process",
+    "Preserve incomplete patient top-level outputs and version their missing-input identification summaries",
+    "Reuse immutable physical, forward, input-probe and ledger receipts; verify they remain unchanged",
+    "Execute original frozen patient and archival algorithms using original models and response-free plans",
+    "Reconcile only stopped folds after checking patient/archive bindings; continue original C5/C6 controller without terminating active work"
+  ],
+  "resource_limits": {
+    "CPU_affinity": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "measurement_subworkers": 0,
+    "BLAS_threads": 1,
+    "original_RAM_reserve_GiB": 32,
+    "original_disk_reserve_GiB": 50
+  },
+  "GPU_used": false,
+  "process_signals_sent": false,
+  "scientific_algorithms_changed": false,
+  "training_scope_or_target_changes": false,
+  "uses_test_effects_for_method_selection": false,
+  "launch_environment": {
+    "COAD_AP_EXECUTION_POLICY": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_AP_EXECUTION_V1.json",
+    "COAD_IO_EXECUTION_POLICY": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_IO_EXECUTION_V1.json",
+    "COAD_MEASUREMENT_DEMAND_POLICY": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_MEASUREMENT_DEMAND_V1.json",
+    "COAD_VERIFIED_DIGEST_CACHE_POLICY": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_DIGEST_CACHE_V1.json",
+    "PYTHONPATH": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/runtime_ap:/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code"
+  }
+}

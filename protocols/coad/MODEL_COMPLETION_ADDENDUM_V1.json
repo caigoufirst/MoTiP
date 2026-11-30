@@ -1,0 +1,103 @@
+{
+  "at": "2026-11-02T11:03:33.624371+00:00",
+  "authority": "latest user authorization to complete undefined rules locally before test performance/response access",
+  "complete_analysis_lock": false,
+  "formal_fits_started": false,
+  "frozen": true,
+  "implementations": [
+    {
+      "bytes": 16110,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/full_measurement.py",
+      "sha256": "9c85cc0fa9836d192de74852bf530d6bb62ebdef73ae9327d2612527eb06fb00"
+    },
+    {
+      "bytes": 11705,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/backbone_fit.py",
+      "sha256": "1e35ee2f9ba86bdea78c3aac9a371ddfced3668e66d272a6a3edd05c76a7765c"
+    },
+    {
+      "bytes": 2348,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/backbone_ledger.py",
+      "sha256": "0a45f87259538e70a5f856869f6af3ce8991db57d13000f73567004d0e652951"
+    },
+    {
+      "bytes": 8686,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/motif_fit.py",
+      "sha256": "1459ccb32dddbb69c06517aac059e29b45658cb26caa04b000b5f221d126f40f"
+    }
+  ],
+  "outer_test_performance_or_response_used": false,
+  "parent_design_lock": {
+    "bytes": 20706,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ANALYSIS_DESIGN_LOCK_V1.json",
+    "sha256": "f855e505d3ce8879bc1b917377ab986cca95d36febbc6894f30e506f7210e278"
+  },
+  "pending": [
+    "final cohort/primary slides and patient scope seal",
+    "complete orchestration and full real-input/model/perturbation pilot acceptance"
+  ],
+  "preserved_estimation": {
+    "CT_candidates": 16,
+    "CT_primary": true,
+    "CT_tissue_risk": "original three-fold crossfit generator logH730, training crossfit mean/scale, clinical crossfit offset, original full-fit Breslow baseline",
+    "T_candidates": 2,
+    "T_sensitivity": true,
+    "clinical": "source train-median age plus age-missing indicator, male and categorical Stage; unpenalized Breslow objective with same-objective numerical fallback",
+    "coarse_tissue_PCA": "source patient-training standardized group PCA, area rank up to 6 with registered rank truncation; area-local rank 2",
+    "grid_days": "linspace(730/12,730,12)",
+    "motif_increment": "original event-normalized ridge Cox with paired one-SE lambda selection",
+    "response": "backbone survival raised by exp(complete motif increment); full additive eta ledger, never sum risk components"
+  },
+  "prior_frozen_triangle_rules_unchanged": true,
+  "scientific_direction_not_a_completion_criterion": true,
+  "source_gap_completions": {
+    "AP_panel_discovery": {
+      "backgrounds": "same CT-training-discovered panel for CT primary and T sensitivity",
+      "features": "log1p(count/effective_area_mm2) and sqrt(count/complete_connected_order_opportunities)",
+      "gap": "Snapshots consume a fixed historical nine-type 4..6-node panel; its transferable discovery generator is absent. Historical tissue-labelled keys cannot be transplanted.",
+      "heldout_only_keys": "never eligible; no score, prevalence or response computed outside allowed training rows",
+      "interpretation": "new explicit COAD adaptation, not a verbatim recovered historical selector",
+      "maximum_selected": 9,
+      "pool": "all connected induced canonical 4..6-node keys observed in this dictionary training population on the disjoint original AP grid",
+      "ranking": "descending paired score, descending training patient support, ascending uint64 canonical key",
+      "score": "L2 norm of the two absolute standardized univariate Breslow score statistics, conditional on training crossfit coarse CT logH730",
+      "support": "at least max(10,ceil(0.10*n_training)) training patients with nonzero count",
+      "version": "COAD_AP_DISCOVERY_V1"
+    },
+    "AP_window_guard": {
+      "no_sampling_or_dropped_windows": true,
+      "old_consumer_maximum_parents": 16,
+      "physical_geometry_maximum_parents": 25,
+      "rule": "same included C++ exact enumerator, uint64 masks and 4..6-node canonicalization; extend Python admission guard to 25, with independent complete-subset tests"
+    },
+    "coarse_candidate_score_binding": "Original U-triangle block (block 8); include its centered/scaled area, local-coverage and local-concentration raw-coordinate contributions after exactly expanding PCA and the CT generator coefficient. Root-wide flags and clinical offsets remain companion inputs rather than being arbitrarily attributed to a composition.",
+    "coarse_schema": "Canonical rooted families observed in the allowed training population only; all 180 (view/shape/state) denominator groups are explicit. Heldout-only family area still enters its registered physical denominator, with no fitted new column.",
+    "engineering_graph_labels": "K50 integer IDs modulo 20 are used only for <=3 fixed whole-slide engineering tests. These assets are prohibited from training, target selection and scientific results.",
+    "recursive_training_dictionary": "Every tissue generator crossfit requests and verifies its own exact dictionary-training population, including subfolds inside CT score construction. Reuse of parent-fitted representations is rejected.",
+    "triangle_closure_coordinates": {
+      "difference": "historical literal 18/23/111 column offsets replaced by dimensions determined from the training-selected local panel",
+      "dimensions": "variable-size prefix of 2*number_selected_AP, then one amount coordinate per composition, then all K-1 Helmert allocation coordinates",
+      "rule": "for each preselected composition, pre-register all canonically distinct connected three-node C/P/0 assignments (two or three nonzero edges)",
+      "source": "triangle_probes/representation.py canonical, Helmert, encode_group and fit_state",
+      "zero_training_variance": "retain all registered amount/allocation columns; source projection forces zero fitted design for individually constant columns"
+    }
+  },
+  "validations": [
+    {
+      "bytes": 2528,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/FULL_MEASUREMENT_VALIDATION.json",
+      "sha256": "af2366200cad723409260e6ab257c69894051f86cb22e3fd756f758285b6243f"
+    },
+    {
+      "bytes": 3165,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/BACKBONE_FIT_VALIDATION.json",
+      "sha256": "f0bec44148a83dcf7ab233fef8029bacf71867b1b47756cb69de81477911b3e5"
+    },
+    {
+      "bytes": 1666,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/MOTIF_FIT_VALIDATION.json",
+      "sha256": "5e2fbf229dac2674d7b00346e72f0af8846fe980d22d3838574f05c8e6312b40"
+    }
+  ],
+  "version": "COAD_MODEL_COMPLETION_V1"
+}

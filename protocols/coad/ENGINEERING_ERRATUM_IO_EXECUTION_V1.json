@@ -1,0 +1,87 @@
+{
+  "BLAS_threads": 1,
+  "adapter_files": [
+    {
+      "bytes": 4026,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/shared_source_attestation.py",
+      "sha256": "bab1264224821a543d89ea299c69660ebd7b5aa77da333263e1c0da921b81a14"
+    },
+    {
+      "bytes": 8229,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/inmemory_coarse.py",
+      "sha256": "7e4ccfa16ffe68ebe1ff1604d43fff113548f480b79a2e48ba8b500d0ae1fcfb"
+    },
+    {
+      "bytes": 10759,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/io_execution.py",
+      "sha256": "089e7f132ac6eabba5539be88663ac2c83f5fefb865a542edbe821adf197e0f1"
+    },
+    {
+      "bytes": 3831,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/dictionary_io.py",
+      "sha256": "8ebe90ce2539e61b1b81ea06ab52dd47dcfc94eba725c5da80e36a17d05693b2"
+    },
+    {
+      "bytes": 1030,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/runtime_io/sitecustomize.py",
+      "sha256": "bb5b609e47ae303d7a0a5898abc2268dcd20046a04f31318bf3a18898a59e5d4"
+    },
+    {
+      "bytes": 2653,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/delivery_execution_records.py",
+      "sha256": "908520940b3469dff751ec6148f35f49bff1c51f6a20599789961066840f5717"
+    }
+  ],
+  "analysis_lock": {
+    "bytes": 8517924,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ANALYSIS_LOCK.json",
+    "sha256": "f4c92b14a5aebdc409d58b034e56c342db888c03054d513aaeb601f4396d027d"
+  },
+  "at": "2026-11-04T05:25:35.075357+00:00",
+  "dictionary_reuse": "Full K50 source attestation shared; committed scope dictionaries reused without cohort matrices; new scopes use the unchanged original fitter",
+  "frozen": true,
+  "full_AP_and_perturbations": "Original computation and full graph verification retained",
+  "incomplete_old_states": "Continue original per-chunk checkpoint path; never discard existing progress",
+  "launch_environment": {
+    "COAD_IO_EXECUTION_POLICY": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_IO_EXECUTION_V1.json",
+    "COAD_MEASUREMENT_DEMAND_POLICY": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_MEASUREMENT_DEMAND_V1.json",
+    "COAD_VERIFIED_DIGEST_CACHE_POLICY": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_DIGEST_CACHE_V1.json",
+    "PYTHONPATH": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/runtime_io:/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code"
+  },
+  "model_input_reuse": "Consumed compact vectors and assignments checksum verified; original provenance linked; graph payload revalidation deferred until actual graph use",
+  "new_deep_measurements": "Identical original numerical functions in memory; save compact features/patch states/reconstruction fingerprints; no temporary graphs written",
+  "numerical_gate": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/IO_EXECUTION_VALIDATION.json",
+  "previous_policies": [
+    {
+      "bytes": 3123,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_DIGEST_CACHE_V1.json",
+      "sha256": "07b351763942b987b67246839b9c5a7862d2eeb5c6660ac7765a6cafb654f5ce"
+    },
+    {
+      "bytes": 6216,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_MEASUREMENT_DEMAND_V1.json",
+      "sha256": "4538b62bf24a08deb6067d6763a975a6f013ae4c0986c06682846696f727a7a1"
+    }
+  ],
+  "scientific_changes": false,
+  "source_reuse": "Full checksum once per patient/code version; every source receipt/payload identity checked on reuse, including ctime and symlink target; any change rejects",
+  "total_measurement_workers": 30,
+  "validations": [
+    {
+      "bytes": 23255,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/IO_EXECUTION_VALIDATION.json",
+      "sha256": "0466f9f2ec96b77c81d63cfa2676a7db3037a64d9b8523a5612c65f25d7cb09f"
+    },
+    {
+      "bytes": 1446,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/DICTIONARY_IO_VALIDATION.json",
+      "sha256": "fd8c15b8745f8c0cc3aa5eb90f395188a37321850415e01dc521afa6dbe4e8ed"
+    },
+    {
+      "bytes": 1791,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/IO_COMPACT_COMMIT_VALIDATION.json",
+      "sha256": "605679e1efbf4612209ecb01575e3361ed215658b6c1bbb76fe00d79975f0dda"
+    }
+  ],
+  "workers_per_fold": 6
+}

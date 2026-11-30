@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "source_files": 1201,
+  "python_files": 1131,
+  "source_modifications": [
+    "workflows/coad/code/local_method/runtime.py"
+  ],
+  "historical_path_bound_files": 119,
+  "historical_path_note": "Expected in preserved research scripts; not promised portable full-cohort launchers.",
+  "errors": [],
+  "scope": "Source and package audit; numerical execution is reported separately. Pattern scanning is not a license or comprehensive privacy audit."
+}

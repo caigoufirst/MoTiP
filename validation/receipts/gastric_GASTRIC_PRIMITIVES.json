@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "full_rank_known_coefficients_and_signs",
+      "passed": true
+    },
+    {
+      "name": "missing_coordinate_abstains",
+      "passed": true
+    },
+    {
+      "name": "zero_design_abstains_for_every_coordinate",
+      "passed": true
+    },
+    {
+      "name": "GLS_matches_independent_normal_equations",
+      "passed": true
+    },
+    {
+      "name": "zero_noise_recovers_signs_without_truth_argument",
+      "passed": true
+    },
+    {
+      "name": "nonlinear_study_uses_same_blind_numeric_decoder",
+      "passed": true
+    },
+    {
+      "name": "same_physical_state_reuses_noise",
+      "passed": true
+    },
+    {
+      "name": "state_order_does_not_change_baseline_noise",
+      "passed": true
+    }
+  ],
+  "scope": "Synthetic checks of archived gastric decoder/noise primitives; no patient replay"
+}

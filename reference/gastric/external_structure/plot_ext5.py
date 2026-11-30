@@ -1,0 +1,59 @@
+"""Four scientific figure groups with saved panel data and explicit evidence labels."""
+from common4 import *
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.ticker import MaxNLocator
+MODELS=['CT/CLOSURE_FULL111/slot25','CT/EXT16/slot25','T/CLOSURE_FULL111/slot25','T/EXT16/slot25']
+LABELS=['CT / FULL','CT / EXT16','T / FULL','T / EXT16']
+COLORS=['#116b89','#1aa6b7','#95754e','#dbad62']
+GROUPS=['F1_CT_STRUCTURE','F2_CT_AREA_EFFICIENCY','F3_RECORDED_SURVIVAL','F4_TABLE_SENSITIVITY']
+sources={}
+def src(group,panel,d,evidence,denominator):
+    name=group+'_'+panel+'_SOURCE.tsv';table(RUN/'figures'/name,d);sources.setdefault(group,[]).append(dict(path=name,sha256=sha(RUN/'figures'/name),evidence_identity=evidence,denominator=denominator))
+def finish(fig,name,subtitle):
+    fig.suptitle(subtitle,fontsize=12,color='#365d6a',y=1.02);fig.tight_layout()
+    for ext in ['png','svg','pdf']:fig.savefig(RUN/'figures'/(name+'.'+ext),bbox_inches='tight',dpi=180)
+    plt.close(fig)
+def metric_point(d,model,metric):return d[d.model_identity.eq(model)&d.metric.eq(metric)].iloc[0]
+def main():
+    plt.rcParams.update({'font.size':10,'axes.spines.top':False,'axes.spines.right':False,'axes.titleweight':'medium'})
+    summary=read(RUN/'results/REPORTED_SUMMARIES.json');ep=frame(RUN/'results/CT_ENDPOINT_ESTIMATES.tsv');four=frame(RUN/'CT_FOUR_STATE.tsv');b=frame(RUN/'PATIENT_B_CT_TABLE.tsv');paths=frame(RUN/'results/CT_EFFICIENCY_PATHS.tsv');orig=frame(RUN/'ORIGINAL_PREDICTIONS_CT_TABLE.tsv');om=frame(RUN/'OS_METRICS_O0.tsv');cal=frame(RUN/'OS_CALIBRATION_O0.tsv');sens=pd.concat([om,frame(RUN/'OS_SENSITIVITY_O1_O2_O3.tsv')],ignore_index=True)
+    group=GROUPS[0];fig,axes=plt.subplots(2,2,figsize=(12,8));tasks=['CP02_BC','CP03_BC','G_C02_BC_CP/target','G_TRI_PCC_OPEN','G_TRI_PCP_OPEN','G_TRI_PPP_OPEN'];labels=['C02 input transfer','C03 input transfer','C02 parent graph','PCC opening','PCP opening','PPP opening'];d=ep[ep.endpoint.isin([t+'_delta_eta' for t in tasks])].set_index('endpoint').loc[[t+'_delta_eta' for t in tasks]].reset_index();src(group,'A',d,'clinical_offset_invariant','registered holder pools: 65,65,75,230,239,208')
+    for i,r in enumerate(d.itertuples()):axes[0,0].errorbar(r.estimate,i,xerr=[[r.estimate-r.lower],[r.upper-r.estimate]],fmt='o',color='#116b89',capsize=3)
+    axes[0,0].set_yticks(range(len(labels)),[f'{label} (n={int(n)})' for label,n in zip(labels,d.n)]);axes[0,0].axvline(0,c='#aaa',lw=1);axes[0,0].set(title='A  Registered CT structural responses',xlabel='Mean delta eta and descriptive 95% patient CI')
+    src(group,'B',four,'clinical_offset_invariant','same-instance four-state pool n=243');axes[0,1].scatter(four.E_CC,four.E_CP,s=10,alpha=.55,color='#116b89');lo=min(four[['E_CC','E_CP']].min());hi=max(four[['E_CC','E_CP']].max());axes[0,1].plot([lo,hi],[lo,hi],':',c='#777');axes[0,1].axhline(0,c='#ddd');axes[0,1].axvline(0,c='#ddd');axes[0,1].set(title='B  Same-instance context dependence (n=243)',xlabel='E_CC = eta10 - eta00',ylabel='E_CP = eta11 - eta01');axes[0,1].text(.03,.96,f'Mean I_eta = {four.I_eta.mean():.6f}\nNegative I_eta: {(four.I_eta<0).sum()}/243',transform=axes[0,1].transAxes,va='top',fontsize=9)
+    mechanism=summary['M1']['mean_mechanism_I'];classes=['a','b','c','d'];md=pd.DataFrame([dict(class_code=k,mean_I_eta=mechanism.get(k,0),n=243) for k in classes]);src(group,'C',md,'clinical_offset_invariant','M1 243 patients; all consumed CT coordinates');axes[1,0].barh(['Structure','Denominator','Transform','Mixed'],md.mean_I_eta,color=['#116b89','#2f8e94','#9ba752','#c88a46']);axes[1,0].axvline(0,c='#999',lw=1);axes[1,0].set(title='C  M1 ordered accounting of I_eta',xlabel='Mean component contribution to I_eta')
+    m2=pd.DataFrame([dict(task=k,**v) for k,v in summary['M2'].items()]);src(group,'D',m2,'clinical_offset_invariant','patient-level cancellation after logical seed aggregation');axes[1,1].bar(range(len(m2)),m2.mean_K,color='#2c8296');axes[1,1].set_xticks(range(len(m2)),[r.task.replace('G_TRI_','').replace('_OPEN','').replace('G_C02_BC_CP/target','C02')+'\n(n='+str(r.n)+')' for r in m2.itertuples()]);axes[1,1].set(ylim=(0,1),title='D  M2 target/accompanying cancellation',ylabel='Mean K; fixed denominator rule')
+    axes[1,0].xaxis.set_major_locator(MaxNLocator(4));axes[1,0].ticklabel_format(axis='x',style='sci',scilimits=(-3,3))
+    finish(fig,group,'Clinical-offset-invariant CT structure; frozen models and saved inputs')
+    group=GROUPS[1];fig,axes=plt.subplots(2,2,figsize=(12,8));src(group,'A',b,'table_mapped_CT','239 registered applicable patients; independent of OS exclusions');axes[0,0].scatter(b.E_W,b.E_M_seed_mean,s=14,alpha=.5,color='#116b89');axes[0,0].plot([0,1],[0,1],':',c='#888');axes[0,0].set(xlim=(-.03,1.03),ylim=(-.03,1.03),xlabel='W efficiency',ylabel='M19 efficiency (mean of 3 seeds)',title='A  Fixed risk threshold and five area budgets')
+    dd=b.sort_values('D_B_CT_table');src(group,'B',dd,'table_mapped_CT','239 paired patient differences');axes[0,1].scatter(np.arange(len(dd)),dd.D_B_CT_table,s=10,color='#116b89');axes[0,1].axhline(0,c='#777',lw=1);bb=summary['B'];axes[0,1].set(xlabel='Patients sorted for display',ylabel='E_M - E_W',title='B  CT M19 versus W: paired primary endpoint');axes[0,1].text(.03,.95,f'Mean {bb["estimate"]:.4f}\n97.5% CI [{bb["lower"]:.4f}, {bb["upper"]:.4f}]',transform=axes[0,1].transAxes,va='top')
+    hit=pd.DataFrame([dict(method=k,**v) for k,v in summary['B_paths'].items()]);src(group,'C',hit,'table_mapped_CT','M19 first averages its 3 patient seeds; W has one path');axes[1,0].bar(hit.method,hit.patient_mean_hit_rate,color=['#116b89','#c88a46']);axes[1,0].set(ylim=(0,1.1),ylabel='Patient mean attainment fraction',title='C  Absolute risk change >= 0.1 percentage point')
+    for i,x in enumerate(hit.patient_mean_hit_rate):axes[1,0].text(i,x+.02,f'{100*x:.1f}%',ha='center')
+    full=orig[orig.model_identity.eq(MODELS[0])];src(group,'D',full,'table_mapped_CT','300 original CT/FULL predictions');axes[1,1].hist(full.risk730,bins=np.linspace(0,1,21),color='#2c8296');axes[1,1].set(xlabel='Original predicted 730-day risk',ylabel='Patients',title='D  Original risk and applicability');axes[1,1].text(.96,.95,f'Original: 300\nB applicable: 239\nAll-query marginal-range subset: {summary["B_patient_means"]["common_marginal_range_n"]}',ha='right',va='top',transform=axes[1,1].transAxes,fontsize=9)
+    finish(fig,group,'CT table mapping: age in years, recorded sex and collapsed stage; metadata remain unconfirmed')
+    group=GROUPS[2];fig,axes=plt.subplots(2,2,figsize=(12,8))
+    for ax,metric,title,panel in [(axes[0,0],'Uno_C730','A  730-day IPCW concordance','A'),(axes[0,1],'Brier730','B  730-day IPCW Brier','B')]:
+        d=om[om.metric.eq(metric)].set_index('model_identity').loc[MODELS].reset_index();src(group,panel,d,'table_recorded_survival','O0: n=295, recorded deaths=127 for each model')
+        for i,r in enumerate(d.itertuples()):ax.errorbar(r.value,i,xerr=[[r.value-r.lower],[r.upper-r.value]],fmt='o',color=COLORS[i],capsize=3)
+        ax.set_yticks(range(4),LABELS);ax.set(xlabel='Estimate and 95% patient bootstrap CI',title=title)
+    src(group,'C',cal,'table_recorded_survival','O0 fixed original-risk quantile groups; ties preserved')
+    for model,label,color in zip(MODELS,LABELS,COLORS):
+        d=cal[cal.model_identity.eq(model)&cal.KM_risk730.notna()];axes[1,0].errorbar(d.mean_predicted_risk,d.KM_risk730,yerr=np.vstack([d.KM_risk730-d.lower,d.upper-d.KM_risk730]),fmt='o-',color=color,label=label,capsize=2,ms=4,lw=1)
+    axes[1,0].plot([0,1],[0,1],':',c='#777');axes[1,0].set(xlim=(0,1),ylim=(0,1),xlabel='Mean original predicted risk',ylabel='Group 1 - KM(730)',title='C  Fixed-bin calibration; no recalibration');axes[1,0].legend(fontsize=8)
+    cd=om[om.metric.isin(['mean_predicted_risk','KM_risk730','calibration_difference'])];src(group,'D',cd,'table_recorded_survival','O0: identical 295 patients across models');means=[metric_point(om,m,'mean_predicted_risk').value for m in MODELS];observed=metric_point(om,MODELS[0],'KM_risk730');axes[1,1].bar(range(4),means,color=COLORS);axes[1,1].axhline(observed.value,c='#333',label='Recorded 1 - KM(730)');axes[1,1].axhspan(observed.lower,observed.upper,color='#555',alpha=.1,label='95% patient CI');axes[1,1].set_xticks(range(4),LABELS);axes[1,1].set(ylim=(0,max(means)*1.25),ylabel='730-day risk',title='D  Overall prediction and observed recorded risk');axes[1,1].legend(fontsize=8)
+    finish(fig,group,'O0 recorded endpoint: 295 patients / 127 recorded deaths; months x 30.4375; all-cause definition unconfirmed')
+    group=GROUPS[3];fig,axes=plt.subplots(2,2,figsize=(12,8));cohort=pd.DataFrame([dict(scenario='CT source',n=300,recorded_deaths=127),dict(scenario='O0',n=295,recorded_deaths=127),dict(scenario='O1',n=297,recorded_deaths=127),dict(scenario='O2',n=295,recorded_deaths=127),dict(scenario='O3',n=295,recorded_deaths=127)]);src(group,'A',cohort,'table_mapping_and_recorded_endpoint','all 300 original patients retained in flow');positions=np.arange(len(cohort));axes[0,0].bar(positions-.18,cohort.n,width=.36,color='#2c8296',label='Total patients');axes[0,0].bar(positions+.18,cohort.recorded_deaths,width=.36,color='#c88a46',label='Recorded deaths');axes[0,0].set_xticks(positions,cohort.scenario);axes[0,0].set(title='A  Fixed analysis populations',ylabel='Patients',ylim=(0,330));axes[0,0].legend(fontsize=8)
+    conflict=pd.DataFrame([dict(category='Time-column conflict',n=3,consequence='excluded O0/O1; recorded alive'),dict(category='Late date disagreement',n=2,consequence='excluded O0; included O1 at recorded duration'),dict(category='Substage text discrepancy',n=3,consequence='coarse CT input unchanged')]);src(group,'B',conflict,'table_mapping','fixed conflict list; five O0 exclusions all recorded alive');axes[0,1].barh(['Time-column conflict\n(O0/O1 excluded)','Late date disagreement\n(O0 excluded only)','Substage discrepancy\n(CT coarse input unchanged)'],conflict.n,color=['#c88a46','#95754e','#2c8296']);axes[0,1].set(xlabel='Patients',title='B  Prespecified anomalies; no outcome-based selection',xlim=(0,4))
+    d=sens[sens.metric.eq('Uno_C730')];src(group,'C',d,'table_recorded_survival','all 16 fixed model/scenario groups saved; displayed FULL models selected by protocol')
+    for model,label,color in [(MODELS[0],LABELS[0],COLORS[0]),(MODELS[2],LABELS[2],COLORS[2])]:
+        a=d[d.model_identity.eq(model)].set_index('scenario').loc[['O0','O1','O2','O3']];axes[1,0].errorbar(range(4),a.value,yerr=np.vstack([a.value-a.lower,a.upper-a.value]),fmt='o-',color=color,label=label,capsize=3)
+    axes[1,0].set_xticks(range(4),['O0','O1','O2 (+0.5 mo)','O3 (+1 mo)']);axes[1,0].set(title='C  Fixed monthly-time sensitivity',ylabel='Uno C730 and 95% patient CI');axes[1,0].legend(fontsize=8)
+    d=sens[sens.metric.eq('calibration_difference')];src(group,'D',d,'table_recorded_survival','O0/O2/O3 same 295 patients and resample indices; O1 n=297')
+    for model,label,color in [(MODELS[0],LABELS[0],COLORS[0]),(MODELS[2],LABELS[2],COLORS[2])]:
+        a=d[d.model_identity.eq(model)].set_index('scenario').loc[['O0','O1','O2','O3']];axes[1,1].errorbar(range(4),a.value,yerr=np.vstack([a.value-a.lower,a.upper-a.value]),fmt='o-',color=color,label=label,capsize=3)
+    axes[1,1].set_xticks(range(4),['O0','O1','O2','O3']);axes[1,1].axhline(0,c='#777',lw=1);axes[1,1].set(title='D  Overall calibration difference',ylabel='Mean predicted risk minus recorded KM risk');axes[1,1].legend(fontsize=8)
+    finish(fig,group,'Prespecified table conventions and sensitivity analyses; no source confirmation or true-date imputation')
+    js(RUN/'figures/FIGURE_SOURCE_MANIFEST.json',dict(at=now(),groups=sources,source_semantics_confirmed=False,all_cause_definition_confirmed=False,figures_are_four_groups=True,curves_not_fitted_or_recalibrated=True))
+if __name__=='__main__':main()

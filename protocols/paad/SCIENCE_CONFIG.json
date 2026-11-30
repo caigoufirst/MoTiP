@@ -1,0 +1,485 @@
+{
+  "protocol_science": {
+    "pretrained_encoder": {
+      "name": "UNI2-h",
+      "sha256": "6e077eda234bebc595868d918d3458d9dd32a050199b0ff04443b2f46a0a3b1e",
+      "frozen": true
+    },
+    "geometry": {
+      "core_um": 112.0,
+      "target_mpp_um": 0.5,
+      "proximity_um": 112.0,
+      "contact": "positive_length_shared_boundary",
+      "U": "C union P"
+    },
+    "representation": {
+      "local_clusters": 50,
+      "global_states": 20,
+      "pca_dimensions": 32,
+      "global_fit": "training_patients_only",
+      "local_fit": "within_slide_without_survival_labels",
+      "state_ids_not_shared_across_cancers_or_folds": true
+    },
+    "validation": {
+      "mode": "five_outer_folds_three_inner_folds_one_repeat",
+      "split_seed": 2026103001,
+      "group": "patient_id_all_slides_together",
+      "stratify": "event_within_cohort",
+      "model_selection": "inner_training_only",
+      "outer_test_used_for_selection": false,
+      "dictionary_fit_scope": "each_training_scope",
+      "cohort_pooling": false,
+      "fallback": "insufficient_event_counts_require_documented_design_resolution_before_any_fitting",
+      "exploratory_after_V1_inspection": true
+    },
+    "editing": {
+      "q_budgets": [
+        0.001,
+        0.0025,
+        0.005,
+        0.01,
+        0.025
+      ],
+      "q_denominator": "original_source_state_tissue_area",
+      "seeds": [
+        20261015,
+        20261016,
+        20261017
+      ],
+      "recipients": [
+        "training_selected_fixed_recipient_state",
+        "original_patch_runner_up"
+      ],
+      "locations": [
+        "motif_role",
+        "global_channel"
+      ],
+      "exact_same_masks_within_location": true,
+      "strict_equal_actual_area_between_locations": false,
+      "parent_patch_rule": {
+        "motif_role": "at_most_one_patch_per_original_parent",
+        "global_channel": "complete_original_squared_distance_gap_plateau; multiple_patches_per_original_parent_allowed"
+      }
+    },
+    "endpoints": {
+      "primary_risk_time_days": 730,
+      "primary_abs_risk_change": 0.001,
+      "secondary_abs_risk_changes": [
+        0.0005,
+        0.002
+      ],
+      "secondary_abs_eta_change": 0.005,
+      "efficiency": "1 - min_observed_attaining_actual_fraction/0.025; zero if not attained",
+      "technical_failure": "NA_incomplete_not_zero",
+      "primary_location_contrasts": [
+        "motif_fixed-global_fixed",
+        "motif_next-global_next"
+      ]
+    },
+    "inference": {
+      "unit": "patient",
+      "bootstrap": 10000,
+      "seed": 2026103002,
+      "within_cohort_primary_interval": 0.975,
+      "all_four_location_claim_interval": 0.9875,
+      "all_four_explanation": "Four directional claims across two cancers: Bonferroni 98.75% two-sided intervals; also retain per-cohort 97.5% intervals.",
+      "secondary_interval": 0.95,
+      "fold_stratified_resampling": true,
+      "pooled_results": "do_not_pool_cancers",
+      "fitted_model_uncertainty": "conditional_on_saved_outer_fits"
+    },
+    "target_selection": {
+      "primary_seats": 1,
+      "secondary_seats": 4,
+      "pool": "full training repeated-state PCP families with original coarse support and nonzero gross contribution",
+      "minimum_training_patients": 20,
+      "minimum_training_TSS": 3,
+      "budget_sufficient_bound_pixels": 2007040,
+      "top_contribution_pool": 20,
+      "ranking": [
+        "budget_guaranteed_PCP_holders",
+        "all_three_background_holders",
+        "gross_contribution",
+        "canonical_order"
+      ],
+      "all_factor_scales_positive": true,
+      "heldout_or_response_based_target_selection": false
+    },
+    "cohort_screening": {
+      "primary": "exclude source-protocol failures, unresolved diagnosis/origin observations, and source-flagged prior-treatment cases; retain original annotations",
+      "n_primary": 156,
+      "primary_events": 90,
+      "n_lenient_candidate": 161,
+      "pathology_adjudicated_pure_ductal_claim": false,
+      "selection_uses_outcomes_or_model_responses": false
+    }
+  },
+  "local_K50": {
+    "seed": 11,
+    "n_init": 20,
+    "max_iter": 300,
+    "tolerance": 0.0001,
+    "training_sample_cap": 20000,
+    "algorithm": "lloyd",
+    "area_weighted_fit": false
+  },
+  "global_dictionary": {
+    "states": 20,
+    "SVD_dimensions": 32,
+    "scope": "each_registered_training_scope",
+    "weights": "each_patient_equal; within_patient_area_proportional",
+    "scaling": "global_train_weighted; SVD_on_within_WSI_residual; prediction_projects_absolute_scaled_patch_features",
+    "seed": 11,
+    "n_init": 20
+  },
+  "clinical": {
+    "age": "training_median_plus_missing_indicator",
+    "gender": "training_categorical_with_unknown",
+    "stage": "verbatim_training_categorical_with_unknown",
+    "ridge": 0.0,
+    "ties": "Breslow"
+  },
+  "backbone": {
+    "CT": "CT_WEAK_LOCAL_ON",
+    "CT_candidates": {
+      "local_penalties": [
+        1.6,
+        0.4,
+        0.16,
+        0.04
+      ],
+      "fusion_lambdas": [
+        10.0,
+        1.0,
+        0.1,
+        0.01
+      ]
+    },
+    "candidate_order": "fusion_lambda_outer_then_local_penalty",
+    "T": "M0_REG_ON",
+    "T_candidates": {
+      "ranks": [
+        2,
+        4
+      ],
+      "ridge": 0.003
+    },
+    "selection": "maximum_mean_inner_risk730_Uno_C; ties_within_1e-10_original_candidate_order",
+    "clinical_tissue_offsets": "own_3fold_crossfits; all_nested_learned_components_training_owned"
+  },
+  "AP": {
+    "selection": "original_R9: >=10 and >=10% active patients, >=3 TSS, >=3 distinct connected U triangles; top20/order; 100 source-stratified bootstraps hits>=80; all leave-one-TSS-out; top<=9",
+    "seed": 20261008,
+    "triangle_selection": "V2: reserve primary from full training-operable repeated-state pool; top20 coarse gross contribution then budget-guaranteed PCP patient coverage, complete background coverage, gross contribution and canonical ties; fill four remaining slots from original N2/Dglobal1/Djoint1/H1 shortlist",
+    "lambdas": [
+      100.0,
+      10.0,
+      1.0,
+      0.1,
+      0.01
+    ],
+    "selection_rule": "paired-difference one-SE; choose largest eligible ridge; one upward extension because all V1 CT folds selected the previous upper boundary",
+    "representation": "original selected AP count-density/opportunity plus registered family amount and mass-weighted Helmert allocation",
+    "new_open_coordinates": "primary repeated-source family same-source P-to-zero three types; all six coordinates declared before fit",
+    "baseline": "frozen_selected_backbone_baseline; AP increment jointly refit using crossfit backbone offset; no new AP baseline"
+  },
+  "identification": {
+    "teachers": [
+      {
+        "teacher_id": "A_POS",
+        "family": "abundance",
+        "coefficients": [
+          0.01,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "teacher_id": "A_NEG",
+        "family": "abundance",
+        "coefficients": [
+          -0.01,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "teacher_id": "L_POS",
+        "family": "low_order",
+        "coefficients": [
+          0.0,
+          0.01,
+          0.0
+        ]
+      },
+      {
+        "teacher_id": "L_NEG",
+        "family": "low_order",
+        "coefficients": [
+          0.0,
+          -0.01,
+          0.0
+        ]
+      },
+      {
+        "teacher_id": "T_POS",
+        "family": "structure",
+        "coefficients": [
+          0.0,
+          0.0,
+          0.01
+        ]
+      },
+      {
+        "teacher_id": "T_NEG",
+        "family": "structure",
+        "coefficients": [
+          0.0,
+          0.0,
+          -0.01
+        ]
+      },
+      {
+        "teacher_id": "AT_NN",
+        "family": "mixed",
+        "coefficients": [
+          -0.01,
+          0.0,
+          -0.01
+        ]
+      },
+      {
+        "teacher_id": "AT_NP",
+        "family": "mixed",
+        "coefficients": [
+          -0.01,
+          0.0,
+          0.01
+        ]
+      },
+      {
+        "teacher_id": "AT_PN",
+        "family": "mixed",
+        "coefficients": [
+          0.01,
+          0.0,
+          -0.01
+        ]
+      },
+      {
+        "teacher_id": "AT_PP",
+        "family": "mixed",
+        "coefficients": [
+          0.01,
+          0.0,
+          0.01
+        ]
+      },
+      {
+        "teacher_id": "LT_NN",
+        "family": "mixed",
+        "coefficients": [
+          0.0,
+          -0.01,
+          -0.01
+        ]
+      },
+      {
+        "teacher_id": "LT_NP",
+        "family": "mixed",
+        "coefficients": [
+          0.0,
+          -0.01,
+          0.01
+        ]
+      },
+      {
+        "teacher_id": "LT_PN",
+        "family": "mixed",
+        "coefficients": [
+          0.0,
+          0.01,
+          -0.01
+        ]
+      },
+      {
+        "teacher_id": "LT_PP",
+        "family": "mixed",
+        "coefficients": [
+          0.0,
+          0.01,
+          0.01
+        ]
+      },
+      {
+        "teacher_id": "NULL",
+        "family": "null",
+        "coefficients": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "factor_scale": "training_patient_equal_IQR_else_population_SD; zero scale unavailable",
+    "factors": [
+      "source_valid_area/total_valid_area",
+      "unique_physical_source_source_P_pairs/D_mm2",
+      "(N_PCP-N_PCC)/(1+sum_registered_six_counts)"
+    ],
+    "query_budget": 5,
+    "M_queries": [
+      "motif_fixed_q.005_seed20261015",
+      "motif_fixed_q.025_seed20261015",
+      "PCP_source_pair_P_to_0",
+      "PCC_source_pair_P_to_0",
+      "PPP_source_pair_P_to_0"
+    ],
+    "W_queries": "five_global_runnerup_budgets",
+    "relative_SVD_cutoff": 1e-08,
+    "coordinate_tolerance": 1e-08,
+    "zero_band": 0.001,
+    "teacher_family_weighting": "five_equal_families"
+  },
+  "controls": {
+    "seeds": [
+      2026102301,
+      2026102302,
+      2026102303,
+      2026102304,
+      2026102305
+    ],
+    "covariates": [
+      "log_area_min",
+      "log_area_max",
+      "C_degree_min",
+      "C_degree_max",
+      "P_degree_min",
+      "P_degree_max",
+      "U_degree_min",
+      "U_degree_max",
+      "min_gap_um",
+      "neighbor_mean_0",
+      "neighbor_mean_1",
+      "neighbor_mean_2",
+      "neighbor_mean_3",
+      "neighbor_mean_4",
+      "neighbor_mean_5",
+      "neighbor_mean_6",
+      "neighbor_mean_7",
+      "neighbor_mean_8",
+      "neighbor_mean_9",
+      "neighbor_mean_10",
+      "neighbor_mean_11",
+      "neighbor_mean_12",
+      "neighbor_mean_13",
+      "neighbor_mean_14",
+      "neighbor_mean_15",
+      "neighbor_mean_16",
+      "neighbor_mean_17",
+      "neighbor_mean_18",
+      "neighbor_mean_19",
+      "neighbor_abs_difference_0",
+      "neighbor_abs_difference_1",
+      "neighbor_abs_difference_2",
+      "neighbor_abs_difference_3",
+      "neighbor_abs_difference_4",
+      "neighbor_abs_difference_5",
+      "neighbor_abs_difference_6",
+      "neighbor_abs_difference_7",
+      "neighbor_abs_difference_8",
+      "neighbor_abs_difference_9",
+      "neighbor_abs_difference_10",
+      "neighbor_abs_difference_11",
+      "neighbor_abs_difference_12",
+      "neighbor_abs_difference_13",
+      "neighbor_abs_difference_14",
+      "neighbor_abs_difference_15",
+      "neighbor_abs_difference_16",
+      "neighbor_abs_difference_17",
+      "neighbor_abs_difference_18",
+      "neighbor_abs_difference_19"
+    ],
+    "scale": "training_patient_equal_population_moments",
+    "caliper": "each of 9 geometry coordinates <=1 training SD",
+    "distance": "mean squared 9 geometry z differences plus mean squared 40 neighbor marginal z differences",
+    "nearest_top_k": 10,
+    "without_replacement": true,
+    "missingness": "exact pattern; mandatory geometry finite; zero-SD coordinates exactly equal; L unavailable if any required slot in any seed fails",
+    "balance_threshold": 0.2,
+    "balance_role": "descriptive; no re-matching after responses"
+  },
+  "noise": {
+    "sigmas": [
+      0.0,
+      1e-06,
+      3e-06,
+      1e-05,
+      3e-05,
+      0.0001,
+      0.0003,
+      0.001
+    ],
+    "repeats": 512,
+    "master_seed": 2026101924,
+    "state_identity": "physical state; no method/seed/sigma in Gaussian key",
+    "covariance": "I+ones shared baseline",
+    "positive_noise_decoder": "known-covariance GLS",
+    "CI_z": 1.959963984540054,
+    "zero_noise_decoder": "original SVD excluding exact zero factor changes",
+    "prefixes": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "integration": "normalized trapezoid over positive log10 sigma"
+  },
+  "conditional": {
+    "doses": [
+      "0",
+      "1/10",
+      "1/4",
+      "1/2",
+      "3/4",
+      "1"
+    ],
+    "integer_rule": "exact rational ceil(q*N_donor); all integer k when donor<=20",
+    "fixed_total": true,
+    "soft_controls_separately_labeled": true,
+    "graph_realizability_claim": false
+  },
+  "same_instance": {
+    "original": "PCC fixed original locus",
+    "target_order": "SHA256 OPT4_PCC original parent support identities and windows",
+    "X": "same-source P_to_0 all windows",
+    "Z": "fixed_second_source_to_recipient C_to_P all windows",
+    "states": [
+      "PCC",
+      "0CC",
+      "PCP",
+      "0CP"
+    ],
+    "Q": "00-10-01+11",
+    "risk_additive": false
+  },
+  "tolerances": {
+    "graph_integer_counts": "exact",
+    "restored_graph_and_loci": "exact",
+    "feature_rtol": 1e-12,
+    "feature_atol": 1e-10,
+    "forward_rtol": 1e-10,
+    "forward_atol": 1e-10,
+    "ledger_atol": 1e-10,
+    "bootstrap_independent_atol": 1e-10
+  },
+  "deviations_from_historical_assets": [
+    "No gastric patients, slots, state meanings, fitted dictionaries, or predictors reused. PAAD V2 reuses the source-screened subset of V1 per-slide label-free assets; all cross-patient dictionaries and predictors are refitted.",
+    "Candidate selection and all transforms are re-learned within every inner and crossfit training scope.",
+    "Per-user resolution: motif <=1 patch per original parent; global retains complete threshold plateaus.",
+    "All three original tissue seeds are used for both recipients; global seed aliases reuse identical physical states.",
+    "Clinical Stage uses observed categorical labels, without a guessed continuous or histologic meaning.",
+    "No first-20-patient historical cap; all eligible outer-test patients are evaluated."
+  ]
+}

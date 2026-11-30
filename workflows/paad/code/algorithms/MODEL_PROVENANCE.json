@@ -1,0 +1,119 @@
+[
+  {
+    "source": "audit/supplemental_reference/extent_common.py",
+    "source_sha256": "5f318db475597b25cc2607846ddafbd5b2028c538627c0e27fae8c2a3f15000d",
+    "definition": "weights",
+    "first_line": 48,
+    "last_line": 50,
+    "definition_sha256": "7a12d8228cc543280e205007d2a215903edae624fad7c377abb7c1f10aea63d7",
+    "modification": "none"
+  },
+  {
+    "source": "/data/yixuandai/dyx/cross_cancer_transfer_20261030/MOTIF_CROSS_CANCER_V1/reference_code/training_core/features.py",
+    "source_sha256": "7a1e4f4c9be4266f3cb8b0db562b9250172dd091eb59d9a1a1162f6d8b7e9298",
+    "definition": "pca_fit",
+    "first_line": 59,
+    "last_line": 91,
+    "definition_sha256": "b4f7f50bd4dda885a32fff713d39018a4af380237df0e6368857fd4a8c924bc1",
+    "modification": "none"
+  },
+  {
+    "source": "/data/yixuandai/dyx/cross_cancer_transfer_20261030/MOTIF_CROSS_CANCER_V1/reference_code/triangle_probes/representation.py",
+    "source_sha256": "78baae6cea0e40298d74158b0f899b38ba21da19d3798e8f351ec0b75e2defa1",
+    "definition": "canonical",
+    "first_line": 5,
+    "last_line": 9,
+    "definition_sha256": "58eaf7516fb7bc9c794dffc90253b52025a4b5cf3671258e54c495be2cec5557",
+    "modification": "none"
+  },
+  {
+    "source": "/data/yixuandai/dyx/cross_cancer_transfer_20261030/MOTIF_CROSS_CANCER_V1/reference_code/triangle_probes/representation.py",
+    "source_sha256": "78baae6cea0e40298d74158b0f899b38ba21da19d3798e8f351ec0b75e2defa1",
+    "definition": "helmert",
+    "first_line": 10,
+    "last_line": 14,
+    "definition_sha256": "47d7d953fb5d75abade593c574252cbd3a509461b93dc4a844d1fc9388938a1f",
+    "modification": "none"
+  },
+  {
+    "source": "/data/yixuandai/dyx/cross_cancer_transfer_20261030/MOTIF_CROSS_CANCER_V1/reference_code/triangle_probes/representation.py",
+    "source_sha256": "78baae6cea0e40298d74158b0f899b38ba21da19d3798e8f351ec0b75e2defa1",
+    "definition": "encode_group",
+    "first_line": 37,
+    "last_line": 39,
+    "definition_sha256": "2c3aecebfcff6035e498554ea9a39d8f5e50d9f31c93275fed00e2993b462853",
+    "modification": "none"
+  },
+  {
+    "source": "/data/yixuandai/dyx/cross_cancer_transfer_20261030/MOTIF_CROSS_CANCER_V1/reference_code/triangle_probes/representation.py",
+    "source_sha256": "78baae6cea0e40298d74158b0f899b38ba21da19d3798e8f351ec0b75e2defa1",
+    "definition": "ledger_group",
+    "first_line": 81,
+    "last_line": 84,
+    "definition_sha256": "dcd883c1666d796ca852460d72191af21f9a658724a5daae1665fb3cb55aa591",
+    "modification": "none"
+  },
+  {
+    "source": "/data/yixuandai/dyx/cross_cancer_transfer_20261030/MOTIF_CROSS_CANCER_V1/reference_code/triangle_probes/common.py",
+    "source_sha256": "ac89408a6a35183df593d5fb0b5e0cf913c8d8a2357d1bc64b85adbd03f953f5",
+    "definition": "legacy_state",
+    "first_line": 86,
+    "last_line": 93,
+    "definition_sha256": "9eb7c11152db70aa6fc30a6e5e209d5a3087c79940655962abd312284546e2be",
+    "modification": "none"
+  },
+  {
+    "source": "/data/yixuandai/dyx/cross_cancer_transfer_20261030/MOTIF_CROSS_CANCER_V1/reference_code/triangle_probes/common.py",
+    "source_sha256": "ac89408a6a35183df593d5fb0b5e0cf913c8d8a2357d1bc64b85adbd03f953f5",
+    "definition": "oneSE",
+    "first_line": 119,
+    "last_line": 121,
+    "definition_sha256": "ee4111c6ebd36cf3cca997fa1160dfa94e44e20ee73726a95849c6aa953cd226",
+    "modification": "none"
+  },
+  {
+    "source": "/data/yixuandai/dyx/cross_cancer_transfer_20261030/MOTIF_CROSS_CANCER_V1/reference_code/triangle_probes/common.py",
+    "source_sha256": "ac89408a6a35183df593d5fb0b5e0cf913c8d8a2357d1bc64b85adbd03f953f5",
+    "definition": "calibration",
+    "first_line": 113,
+    "last_line": 118,
+    "definition_sha256": "790543146e53f52b2cf358c33f7aa1acaa80291dc4f7060d754b6494b779035f",
+    "modification": "none"
+  },
+  {
+    "source": "/data/yixuandai/dyx/cross_cancer_transfer_20261030/MOTIF_CROSS_CANCER_V1/reference_code/training_core/prior_experiment.py",
+    "source_sha256": "03098b83216340348f811e309780060de9ef3875679cda9265e7a8b4b74c45ec",
+    "definition": "candidate_summary",
+    "first_line": 193,
+    "last_line": 203,
+    "definition_sha256": "e6b209584d1f9cfe873af40a576156817fab26d1d46882cf14aa00e79ef7eb04",
+    "modification": "none"
+  },
+  {
+    "source": "audit/supplemental_reference/extent_features.py",
+    "source_sha256": "02253f2d0e92b42b3511a7864c1a140b0e6f688ffe04f561770946db3624eb03",
+    "definition": "decode",
+    "first_line": 10,
+    "last_line": 16,
+    "definition_sha256": "c8dc27fa63347cd14fbf9abc2853414b36747675b3dfc9188bd95d70ce3f3f1d",
+    "modification": "none"
+  },
+  {
+    "source": "audit/supplemental_reference/extent_features.py",
+    "source_sha256": "02253f2d0e92b42b3511a7864c1a140b0e6f688ffe04f561770946db3624eb03",
+    "definition": "inventory",
+    "first_line": 18,
+    "last_line": 26,
+    "definition_sha256": "09fa33c3714d3756e86e6900fdceddbcd7c2e079b3d5ff2c87b26a1b0d0cf33d",
+    "modification": "none"
+  },
+  {
+    "source": "audit/supplemental_reference/extent_features.py",
+    "source_sha256": "02253f2d0e92b42b3511a7864c1a140b0e6f688ffe04f561770946db3624eb03",
+    "definition": "select_pattern_ids",
+    "first_line": 30,
+    "last_line": 44,
+    "definition_sha256": "33436780a8d69965baadf6d057209b4001501fc5377bc32945e6e46114ec4de5",
+    "modification": "none"
+  }
+]

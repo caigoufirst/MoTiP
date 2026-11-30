@@ -1,0 +1,71 @@
+{
+  "AP_storage": "New AP cells grouped in 32-window atomic lossless bundles. Every key/mask/parent/matrix retained.",
+  "BLAS_threads": 1,
+  "GPU_sessions_touched": false,
+  "adapter_files": [
+    {
+      "bytes": 10041,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/packed_ap_measurement.py",
+      "sha256": "61b3942068dbd4022eee2c17d49483fea790e3127a00316f69252c4d5b0a1eef"
+    },
+    {
+      "bytes": 3271,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/source_digest_seed.py",
+      "sha256": "25ec48a4c5234b6c5e95ff7bb63eeee117f843681182500ff6e32383202fefba"
+    },
+    {
+      "bytes": 5662,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/ap_execution.py",
+      "sha256": "760d4c6ec669d0bf3438e418295c41b899e9b36aa0d9d1388a6cb927622a4430"
+    },
+    {
+      "bytes": 2449,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/ap_delivery_records.py",
+      "sha256": "788c2b87da1f256854a0b19bbbac5b73dd5de8f800e00676cbc2302333abe212"
+    },
+    {
+      "bytes": 1230,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/runtime_ap/sitecustomize.py",
+      "sha256": "929679e2597e891f3114989c6ef18917b7d57c76dfe515a1d19de62bb909b109"
+    }
+  ],
+  "analysis_lock": {
+    "bytes": 8517924,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ANALYSIS_LOCK.json",
+    "sha256": "f4c92b14a5aebdc409d58b034e56c342db888c03054d513aaeb601f4396d027d"
+  },
+  "at": "2026-11-05T07:29:49.435759+00:00",
+  "cache_sizes_unchanged": true,
+  "formal_test_results_used_for_optimization": false,
+  "frozen": true,
+  "graph_consumers": "Original complete graph/chunk and all measurement payload verification retained in physical graph, perturbation and acceptance consumers.",
+  "launch_environment": {
+    "COAD_AP_EXECUTION_POLICY": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_AP_EXECUTION_V1.json",
+    "COAD_IO_EXECUTION_POLICY": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_IO_EXECUTION_V1.json",
+    "COAD_MEASUREMENT_DEMAND_POLICY": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_MEASUREMENT_DEMAND_V1.json",
+    "COAD_VERIFIED_DIGEST_CACHE_POLICY": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_DIGEST_CACHE_V1.json",
+    "PYTHONPATH": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/runtime_ap:/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code"
+  },
+  "original_receipts": "Existing complete measurements reused unchanged; unfinished legacy windows retained and reused.",
+  "original_scientific_files_unchanged": true,
+  "previous_policies": [
+    {
+      "bytes": 4374,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_IO_EXECUTION_V1.json",
+      "sha256": "5e16774be290948c1600bfd7822909c68688758101a3f5816a6c20c1eeb11c2e"
+    }
+  ],
+  "scientific_changes": false,
+  "scopes_splits_algorithms_targets_seeds_budgets_statistics_unchanged": true,
+  "shared_source_hashes": "Import only previously fully verified payload hashes bound by shared-source proof; verify device/inode/size/mtime/ctime/resolved path for every source before and after import. Modified sources rejected.",
+  "total_measurement_workers": 30,
+  "training_reuse": "Verify all consumed full features, assignments, parent mapping, windows and loci; defer unused graph/AP payload reads until actual graph consumers.",
+  "validations": [
+    {
+      "bytes": 17309,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/AP_EXECUTION_VALIDATION.json",
+      "sha256": "3777865cc5dacbb50a7d824f2c145002fea8b9663e8dc787039a2ddacb930858"
+    }
+  ],
+  "workers_per_fold": 6
+}

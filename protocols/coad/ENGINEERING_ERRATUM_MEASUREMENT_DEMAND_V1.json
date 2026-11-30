@@ -1,0 +1,161 @@
+{
+  "adapter_files": [
+    {
+      "bytes": 3941,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/measurement_demand.py",
+      "sha256": "88cafb3d5321b8054c28b9dfc7a1283ebee177540b372dacd214acff646451c0"
+    },
+    {
+      "bytes": 15233,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/demand_execution.py",
+      "sha256": "284a2f252208cc3f2aff08644ae9b6a74836299a735337ee78cd4705318a05ff"
+    },
+    {
+      "bytes": 790,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/runtime_demand/sitecustomize.py",
+      "sha256": "6f33862e1a9b5303538cfbdb2a053bea6724f133cfff671e694d664974fff81d"
+    },
+    {
+      "bytes": 5558,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/prepare_demand_execution.py",
+      "sha256": "c971ca8185e84aaf2b5af118adab75a5dadcf33468f20effce102a9c27a9bcd7"
+    },
+    {
+      "bytes": 6627,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/handoff_demand_execution.py",
+      "sha256": "bf16ce26699ace17f736e400a683566c14ad9dce85d90d57d6ffae4f37293ad7"
+    },
+    {
+      "bytes": 13476,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/validate_demand_execution.py",
+      "sha256": "230d01f817cd70633f0e6a3e6a8395267ea9d21d74df05116f09f2846948ac89"
+    },
+    {
+      "bytes": 5989,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/validate_demand_provider.py",
+      "sha256": "45a6348dbcaa7a0afb5a6892b2978c4ace15973a3b01c6d014013dc543420efb"
+    },
+    {
+      "bytes": 4737,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/validate_demand_bootstrap.py",
+      "sha256": "e8de6eebba9178c33340df26d392d03f6ebb3385de7b091615b4d73d43b15c5a"
+    },
+    {
+      "bytes": 1355,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/digest_cache_capacity.py",
+      "sha256": "b379db459abfdab3755e1b209db84962c6e2578117b4a6b4e3188fc18c5a57f7"
+    },
+    {
+      "bytes": 1182,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/execution_affinity.py",
+      "sha256": "6484224c01550dcc2b865f983312c0a99fb353e3c577ef6e8af8b12a5db02086"
+    },
+    {
+      "bytes": 3626,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/README_MEASUREMENT_EXECUTION.txt",
+      "sha256": "d11f67d17631ba519d2bd9fa1cd317e54a4953146061a2b80a0a40709e7224c5"
+    }
+  ],
+  "analysis_lock": {
+    "bytes": 8517924,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ANALYSIS_LOCK.json",
+    "sha256": "f4c92b14a5aebdc409d58b034e56c342db888c03054d513aaeb601f4396d027d"
+  },
+  "at": "2026-11-04T03:26:15.240801+00:00",
+  "checkpoint_parent_inventory": {
+    "21c2c381d81acea691398b8304f1eff1ca026f17ff8bbbe80ece5e93b3d09eb0": 16,
+    "438b158a1aecdb3073116bdc3ca91d645ea3322911abe8e1c888ed24a05c42a8": 16,
+    "9582553b907953fe7936b591fd5b22b03fc1cf51d41c46fc215db788bf320d15": 16,
+    "d6d9c8993b435febbb38b627ff3e56fa0b800d36b19509310caf82d3b3428219": 16,
+    "fac6d5b851517a61830c36eebb406638fc6c0d42366b4b4442075a678a425703": 16
+  },
+  "digest_capacity_change": "Execution-only upper bound rises from 50000 to 400000 metadata entries. The V1 hasher, modification checks and bounded-LRU algorithm are unchanged. No source image/feature arrays are cached by this change.",
+  "frozen": true,
+  "launch_environment": {
+    "COAD_MEASUREMENT_DEMAND_POLICY": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_MEASUREMENT_DEMAND_V1.json",
+    "COAD_VERIFIED_DIGEST_CACHE_POLICY": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/ENGINEERING_ERRATUM_DIGEST_CACHE_V1.json",
+    "PYTHONPATH": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/runtime_demand:/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code"
+  },
+  "manifest": {
+    "bytes": 7009981,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/locks/MEASUREMENT_DEMAND_V1.json",
+    "sha256": "a73c13f9412b204e34bf0dcc1d302c39e1732220beb8070b524ce85b712d41ba"
+  },
+  "no_existing_physical_asset_deleted_or_overwritten": true,
+  "no_new_test_results_used": true,
+  "numerical_algorithms_byte_identical": true,
+  "options": {
+    "BLAS_threads": 1,
+    "CPU_affinity_union_limit": 32,
+    "RAM_reserve_bytes": 34359738368,
+    "digest_cache_max_entries_per_process": 400000,
+    "disk_reserve_bytes": 53687091200,
+    "fold_cpu_affinity": {
+      "0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "1": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "2": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "3": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "4": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    "monitor_cpu_affinity": [
+      30,
+      31
+    ],
+    "scope_cache_bytes_per_fold": 2147483648,
+    "scope_cache_max_scopes": 32,
+    "workers_per_fold": 6
+  },
+  "original_800_training_sets_and_all_registered_experiments_retained": true,
+  "original_measurement_keys": "unchanged for all physical scope-patient states; completed model/tuning parent keys kept dense if needed",
+  "scientific_changes": false,
+  "unneeded_rows": "Explicit UNMEASURED index padding only; never a physical-state file, baseline, clinical response, or completed patient. Predictions and fits reject such rows. Unconsumed eta is NaN.",
+  "user_authorization": "2026-11-04: audit amplified scope-patient tasks, use only required patients, retain splits and numerical algorithms; allow 16-32 CPUs",
+  "validations": [
+    {
+      "bytes": 2617,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/datasets/demand_execution_validation/854ac202822d6cd9ec23e75bccf728144f2fa7a21131adbdb0c19ade23d97657/COMPLETE.json",
+      "sha256": "64c7758c091b967f272c34fb8cd8eb0f7b6e2e6ab497ed11c5ae8572d7eb0a35"
+    },
+    {
+      "bytes": 2255,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/demand_provider_validation/bba949f22b17d06eae6cb6d382846f857be4cce2e8ef9ba5316e1898a6043de3/COMPLETE.json",
+      "sha256": "6d170608300598086961d280dc1678f8723a6bd390b55dc379643ca615bb0d1a"
+    }
+  ],
+  "version": "COAD_MEASUREMENT_DEMAND_EXECUTION_V1"
+}

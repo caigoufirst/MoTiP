@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "scope": "Synthetic CPU fixtures for gastric primitives and frozen PAAD/COAD algorithms; no cohort rerun or GPU use",
+  "python": "3.11.4 (main, Sep 14 2026, 20:29:51) [GCC 11.4.0]",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.0.5",
+    "shapely": "2.1.2",
+    "scikit-learn": "1.9.0",
+    "scikit-survival": "0.28.0",
+    "Pillow": "12.3.0",
+    "mpmath": "1.3.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "seconds": 70.919,
+  "suites": [
+    {
+      "workflow": "gastric",
+      "suite": "gastric-primitives",
+      "passed": true,
+      "returncode": 0,
+      "checks": 8,
+      "seconds": 0.165,
+      "receipt": "receipts/gastric_GASTRIC_PRIMITIVES.json"
+    },
+    {
+      "workflow": "paad",
+      "suite": "fixtures",
+      "passed": true,
+      "returncode": 0,
+      "checks": 25,
+      "seconds": 1.518,
+      "receipt": "receipts/paad_FRONTEND_FIXTURES.json"
+    },
+    {
+      "workflow": "paad",
+      "suite": "graph-fixtures",
+      "passed": true,
+      "returncode": 0,
+      "checks": 8,
+      "seconds": 24.026,
+      "receipt": "receipts/paad_GRAPH_FIXTURES.json"
+    },
+    {
+      "workflow": "paad",
+      "suite": "model-fixtures",
+      "passed": true,
+      "returncode": 0,
+      "checks": 7,
+      "seconds": 28.734,
+      "receipt": "receipts/paad_MODEL_COMPONENT_FIXTURES.json"
+    },
+    {
+      "workflow": "paad",
+      "suite": "target-selection-fixtures",
+      "passed": true,
+      "returncode": 0,
+      "checks": 6,
+      "seconds": 1.62,
+      "receipt": "receipts/paad_TARGET_SELECTION_FIXTURES.json"
+    },
+    {
+      "workflow": "paad",
+      "suite": "perturbation-fixtures",
+      "passed": true,
+      "returncode": 0,
+      "checks": 9,
+      "seconds": 2.37,
+      "receipt": "receipts/paad_PERTURBATION_FIXTURES.json"
+    },
+    {
+      "workflow": "paad",
+      "suite": "svd-fixtures",
+      "passed": true,
+      "returncode": 0,
+      "checks": 6,
+      "seconds": 0.766,
+      "receipt": "receipts/paad_SVD_FIXTURES.json"
+    },
+    {
+      "workflow": "paad",
+      "suite": "union-fixtures",
+      "passed": true,
+      "returncode": 0,
+      "checks": 4,
+      "seconds": 8.336,
+      "receipt": "receipts/paad_UNION_FIXTURES.json"
+    },
+    {
+      "workflow": "coad",
+      "suite": "candidate-selection",
+      "passed": true,
+      "returncode": 0,
+      "checks": 10,
+      "seconds": 0.465,
+      "receipt": "receipts/coad_CANDIDATE_SELECTION_VALIDATION.json"
+    },
+    {
+      "workflow": "coad",
+      "suite": "numerics",
+      "passed": true,
+      "returncode": 0,
+      "checks": 47,
+      "seconds": 2.822,
+      "receipt": "receipts/coad_NUMERIC_VALIDATION.json"
+    }
+  ],
+  "source_manifest_sha256": "d6db52a42ab1d5c48aefa3b291e7a62c2263c14020a92a8ca01641c7318f6270",
+  "total_checks": 130,
+  "execution_context": "All suites executed from a detached copy using the unified entry point."
+}

@@ -1,0 +1,481 @@
+{
+  "reference_bundle_manifest_sha256": "8c97c533d7ae4ec52116d646c6b83469f9e5afd4a80eb65f7eff5b5da7de9045",
+  "historical_modules_imported": false,
+  "records": [
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/route_src/contextmotifsurv_v16/v16_1_single_patch/engineering.py",
+      "source_sha256": "47c22811387c0c502ba4e21b55cc58bf06c67074ef05f76bd4e1ab2855d147c5",
+      "destination": "image_core.py",
+      "destination_sha256": "2853801271659c00cd555edec5d7b86583555d966ebc1ee5216668d931cdc516",
+      "adaptation": "imports and constants only; selected unit bodies verbatim",
+      "units": [
+        {
+          "name": "ReadBox",
+          "start_line": 93,
+          "end_line": 103,
+          "sha256": "636fa3f5528d5d4c5d0713987741d4bc1426f4a4be6009acd0054e496920ceac"
+        },
+        {
+          "name": "physical_read_box",
+          "start_line": 106,
+          "end_line": 140,
+          "sha256": "a958bf0a2dc0b98d2a31c996f2e3cf67273d85ad5f1f37ec2de89aa85e9b9dbe"
+        },
+        {
+          "name": "grid_shape",
+          "start_line": 143,
+          "end_line": 152,
+          "sha256": "8c52ad8439e4cec440fbf6d1cd607f926b3cf8d0d47b10c82b3e6a977b2c1ef4"
+        },
+        {
+          "name": "QcMetrics",
+          "start_line": 169,
+          "end_line": 175,
+          "sha256": "7c6a7ef3b3888da38a2f6efbe36bd30e1538a089077083d5b130cbc7a66dad5c"
+        },
+        {
+          "name": "tissue_mask",
+          "start_line": 187,
+          "end_line": 201,
+          "sha256": "3bfc003112b5f19b5aee83d9baf55c04704e78dbf89a6c27eb4a195d6fa85f9c"
+        },
+        {
+          "name": "_laplacian",
+          "start_line": 204,
+          "end_line": 213,
+          "sha256": "91023fd0f85462e094ba7df9ce6a4d5cf7c47396ecc77407579e98093e96d0a4"
+        },
+        {
+          "name": "measure_image_qc",
+          "start_line": 216,
+          "end_line": 247,
+          "sha256": "7347baa2d9b89e362ffa29b1fd1e790b4e03d921f48087783a29e0950f108dce"
+        },
+        {
+          "name": "core_qc_reasons",
+          "start_line": 250,
+          "end_line": 276,
+          "sha256": "c3f1fbd75105f00374fbee1c42fed73523e305107136af8edc13a53515de71ab"
+        },
+        {
+          "name": "pack_support",
+          "start_line": 279,
+          "end_line": 283,
+          "sha256": "80052eafcdd7535d9f31efcdeadb2ef97757b60d527bb21a5ddebbef8439a05c"
+        },
+        {
+          "name": "unpack_support",
+          "start_line": 286,
+          "end_line": 290,
+          "sha256": "8641548c80692a715bcb9e6312ec887109b5e488beed9c4ff94b899d3d785644"
+        },
+        {
+          "name": "normalize_core",
+          "start_line": 293,
+          "end_line": 305,
+          "sha256": "4ebab2366c77ced17649aad8a61fa7595c9e6503ccbf8e0e52a59fd6ae3e77d8"
+        },
+        {
+          "name": "exact_distinct_rows",
+          "start_line": 308,
+          "end_line": 315,
+          "sha256": "4f74b133b45260872454d1dea5dc1b92f037bb121668362c4b4b6cf2e049e491"
+        },
+        {
+          "name": "canonical_sample_indices",
+          "start_line": 318,
+          "end_line": 324,
+          "sha256": "7409b9f30ee90d656c14967bb1c0077eaefa183a154478da26a95e4b37b92d12"
+        },
+        {
+          "name": "nearest_centers",
+          "start_line": 327,
+          "end_line": 356,
+          "sha256": "f3287e77f4e0a67c8573193566312091f945dad4789a8324852e52cc4172098f"
+        },
+        {
+          "name": "all_member_descriptors",
+          "start_line": 359,
+          "end_line": 393,
+          "sha256": "5f8e7091c49a9a6825d8c0550a9e64eaf8f4c62958d2a812d40844b43eb82405"
+        },
+        {
+          "name": "_read_box_rgb",
+          "start_line": 984,
+          "end_line": 994,
+          "sha256": "560fe42e7af056a299c0f08e922efcfcf0f9cf3ee3e0813b4c531f947f45ca52"
+        },
+        {
+          "name": "build_uni2",
+          "start_line": 997,
+          "end_line": 1022,
+          "sha256": "d9b82ea3d6c068f1b8cb8decd5ffcdc33d4e12c8dbb2ccf50c2e28fa1e5722dc"
+        },
+        {
+          "name": "_image_transform",
+          "start_line": 1080,
+          "end_line": 1088,
+          "sha256": "db282ecbf110264181588f41f2ad5b3a86b83935d847a10d7c7baefbb7a7b312"
+        },
+        {
+          "name": "infer_rgb_batch",
+          "start_line": 1091,
+          "end_line": 1103,
+          "sha256": "d5c79d9391ec506a9128f42eb522a07b10b5c9059ee98dd86766b39d5a9b068b"
+        },
+        {
+          "name": "_core_box_from_manifest_row",
+          "start_line": 1106,
+          "end_line": 1117,
+          "sha256": "8f46f87a56ca23c888a2da8fc8f4529b011f3854f915195a4e9ac7e3478ca69b"
+        }
+      ]
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/route_src/contextmotifsurv_v16/v16_3/global_validation.py",
+      "source_sha256": "f1363e17a6733583dbfa9e02274b916165c579699d4e1a81ad270be8e7bc94ef",
+      "destination": "global_core.py",
+      "destination_sha256": "58a44d583aa2b29c2aa3b14b21827776166de8ea10032afbf83834d4d8c9a466",
+      "adaptation": "imports and constants only; selected unit bodies verbatim",
+      "units": [
+        {
+          "name": "training_weights",
+          "start_line": 84,
+          "end_line": 117,
+          "sha256": "74f359f494879a30380a6f5baa5aeccbcacf1ee79ec3e4c76b815831edc0ce92"
+        },
+        {
+          "name": "scaler_and_within_residual",
+          "start_line": 120,
+          "end_line": 146,
+          "sha256": "797fcdcccebda26bb636d5ab7bd29b094056dc1118bf4b2e2197f7fcd6795f7f"
+        },
+        {
+          "name": "project",
+          "start_line": 149,
+          "end_line": 151,
+          "sha256": "25ecb25281f719eb34e1a5943e56ea2f41eb5047f69701a51b7e6aa4cce04d5b"
+        }
+      ]
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/route_src/contextmotifsurv_v16/v16_2/pipeline.py",
+      "source_sha256": "38bd1ba6b5b693bcee59a245caf7d3da22d2204e3bdda4255f809572b5b13c05",
+      "destination": "svd_core.py",
+      "destination_sha256": "2385a33c36f7b8d2ca29b1d768d2895d9dbba2d99e3793095ed3d08cb701fcb9",
+      "adaptation": "imports and constants only; selected unit bodies verbatim",
+      "units": [
+        {
+          "name": "_canonicalize_svd_rows",
+          "start_line": 622,
+          "end_line": 655,
+          "sha256": "1cb448cb9e73e530116bdbad683ccfaa94d9f4fc57a775bce7d02859727569e8"
+        }
+      ]
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/route_src/contextmotifsurv_v16/v16_3/spatial.py",
+      "source_sha256": "07a6ac132befc34cbebd0d808182f934884d50473079e55c7dd15da67bec2258",
+      "destination": "spatial.py",
+      "destination_sha256": "07a6ac132befc34cbebd0d808182f934884d50473079e55c7dd15da67bec2258",
+      "adaptation": [],
+      "complete_module": true
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/route_src/contextmotifsurv_v16/v16_3k/graph.py",
+      "source_sha256": "c9d93db8ebd8053f0b70bf2bf5e207454154f83e9d8195141efb56ebd32ff485",
+      "destination": "graph_core.py",
+      "destination_sha256": "c9d93db8ebd8053f0b70bf2bf5e207454154f83e9d8195141efb56ebd32ff485",
+      "adaptation": [],
+      "complete_module": true
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/route_src/contextmotifsurv_v16/v16_3l_geometry.py",
+      "source_sha256": "2e4d9369b5a2051bb61bc9e16833767143181c98ae384792630bdbc234d88e54",
+      "destination": "geometry.py",
+      "destination_sha256": "47bdb0a1271038b650fd90f04b3597bbfaff7dd1c99a745839ca8dab377b1afe",
+      "adaptation": [
+        [
+          "from .v16_3.spatial import PackedSupport",
+          "from .spatial import PackedSupport"
+        ],
+        [
+          "from .v16_3k.graph import rectangles_by_region, contact_segments, junction_events, rect_witness",
+          "from .graph_core import rectangles_by_region, contact_segments, junction_events, rect_witness"
+        ]
+      ],
+      "complete_module": true
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/training_core/stable_baseline.py",
+      "source_sha256": "bf58573e4d2c7f36f0fb80699cd0c82c1d636266885a44c8b2feab0d074da567",
+      "destination": "baseline.py",
+      "destination_sha256": "bf58573e4d2c7f36f0fb80699cd0c82c1d636266885a44c8b2feab0d074da567",
+      "adaptation": [],
+      "complete_module": true
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/training_core/methods.py",
+      "source_sha256": "5d692a901226436aa9cf0fa834eb38bfc085275633f927f3e78c0a4c27ee8009",
+      "destination": "cox_core.py",
+      "destination_sha256": "a8a454f1ef6554b960a867d7650c560869838aa3a523f1e96ee481d47b05226b",
+      "adaptation": "imports and constants only; selected unit bodies verbatim",
+      "units": [
+        {
+          "name": "standardizer",
+          "start_line": 61,
+          "end_line": 70,
+          "sha256": "ce0f921964e0023bbb6ea0c902c6dd3574413fe24f05e2fee1b64ffc252c9714"
+        },
+        {
+          "name": "clinical_transform",
+          "start_line": 165,
+          "end_line": 169,
+          "sha256": "46fc11107ae4d3071cde5be539181aaf0b58ed84f0c534700ee170fb20aca819"
+        },
+        {
+          "name": "clinical_fit",
+          "start_line": 171,
+          "end_line": 191,
+          "sha256": "7b3f4982dceffb5cd38199f64445f2ba751b64a7af772fb5ff8e2ad50aa0a9b5"
+        },
+        {
+          "name": "offset_values",
+          "start_line": 193,
+          "end_line": 196,
+          "sha256": "7c92d34967d00104f9de4048111b0efff4b1d2a0c650a92d8527e8511dd42efb"
+        },
+        {
+          "name": "crossfit_offsets",
+          "start_line": 198,
+          "end_line": 207,
+          "sha256": "ac4394202facae0b394f381f38793b4951c050c4be6337f389e316ebd7b80479"
+        },
+        {
+          "name": "survival",
+          "start_line": 213,
+          "end_line": 221,
+          "sha256": "ec65e6ca0709c9de94abf826aae5f6c0bd262eaad3cf499683ec46868c23735b"
+        },
+        {
+          "name": "CoxObjective",
+          "start_line": 223,
+          "end_line": 239,
+          "sha256": "b4678fc80af5a19823b658f0d18897ddbbe665cb7fba43698285c46b4da3b9c6"
+        },
+        {
+          "name": "RidgeCox",
+          "start_line": 241,
+          "end_line": 279,
+          "sha256": "66125c9e407aac6badc26c9b4d78047fe6403903bbfc5fce1391f57d307bef49"
+        }
+      ]
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/training_core/tissue_stage1_prediction.py",
+      "source_sha256": "4cb21f8c1ae0b2339456d8bf8a2ab53abf6b187058a409e35023d770f16e8ff7",
+      "destination": "clinical_preparation.py",
+      "destination_sha256": "2f9538c9ab537bdc677f4ca3abf167cb186b019fff71ee540d1ee499f22225af",
+      "adaptation": "imports and constants only; selected unit bodies verbatim",
+      "units": [
+        {
+          "name": "clinical_matrix",
+          "start_line": 47,
+          "end_line": 53,
+          "sha256": "b593be4a2c83363eccc88f51b2d505d0b6c2b49ee6a05f1c7b04f551380206c2"
+        },
+        {
+          "name": "prepare",
+          "start_line": 55,
+          "end_line": 91,
+          "sha256": "df13ebffd74d4de6767f3fdac2de8ba78d8ec9eb5bd9c2812a5aacc811ac571a"
+        }
+      ]
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/training_core/features.py",
+      "source_sha256": "7a1e4f4c9be4266f3cb8b0db562b9250172dd091eb59d9a1a1162f6d8b7e9298",
+      "destination": "feature_pca.py",
+      "destination_sha256": "2618445df8dde796fd3651a343c5db84014d0e4542bd4726e572488519fbd16c",
+      "adaptation": "imports and constants only; selected unit bodies verbatim",
+      "units": [
+        {
+          "name": "pca_fit",
+          "start_line": 59,
+          "end_line": 91,
+          "sha256": "b4f7f50bd4dda885a32fff713d39018a4af380237df0e6368857fd4a8c924bc1"
+        },
+        {
+          "name": "cox_scores",
+          "start_line": 93,
+          "end_line": 100,
+          "sha256": "0b917e0bc364d6a0af308ff998180f6ae076edbf29f498aa300af313d2420db2"
+        }
+      ]
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/triangle_probes/representation.py",
+      "source_sha256": "78baae6cea0e40298d74158b0f899b38ba21da19d3798e8f351ec0b75e2defa1",
+      "destination": "closure_core.py",
+      "destination_sha256": "a25ded53b14de70c73182f82236fd9d403bfc92160d3ad1046bb2616e824c21d",
+      "adaptation": "imports and constants only; selected unit bodies verbatim",
+      "units": [
+        {
+          "name": "canonical",
+          "start_line": 5,
+          "end_line": 9,
+          "sha256": "58eaf7516fb7bc9c794dffc90253b52025a4b5cf3671258e54c495be2cec5557"
+        },
+        {
+          "name": "helmert",
+          "start_line": 10,
+          "end_line": 14,
+          "sha256": "47d7d953fb5d75abade593c574252cbd3a509461b93dc4a844d1fc9388938a1f"
+        },
+        {
+          "name": "encode_group",
+          "start_line": 37,
+          "end_line": 39,
+          "sha256": "2c3aecebfcff6035e498554ea9a39d8f5e50d9f31c93275fed00e2993b462853"
+        },
+        {
+          "name": "transform110",
+          "start_line": 69,
+          "end_line": 72,
+          "sha256": "107a8fae7331a32d75c218768c6d84d476dd68d7215a3e2152654ce6495de945"
+        },
+        {
+          "name": "effective",
+          "start_line": 73,
+          "end_line": 79,
+          "sha256": "c005ae172d5874c19b57a3c1296b2b16834b87318b2f206758b235a9e27ff4a9"
+        },
+        {
+          "name": "ledger_group",
+          "start_line": 81,
+          "end_line": 84,
+          "sha256": "dcd883c1666d796ca852460d72191af21f9a658724a5daae1665fb3cb55aa591"
+        }
+      ]
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/triangle_probes/common.py",
+      "source_sha256": "ac89408a6a35183df593d5fb0b5e0cf913c8d8a2357d1bc64b85adbd03f953f5",
+      "destination": "selection_core.py",
+      "destination_sha256": "39fa6b400d6012e201e578faa99e713755dd5e59b8f21f9d83d78d6e78aa55c1",
+      "adaptation": "imports and constants only; selected unit bodies verbatim",
+      "units": [
+        {
+          "name": "legacy_state",
+          "start_line": 86,
+          "end_line": 93,
+          "sha256": "9eb7c11152db70aa6fc30a6e5e209d5a3087c79940655962abd312284546e2be"
+        },
+        {
+          "name": "anchor",
+          "start_line": 97,
+          "end_line": 101,
+          "sha256": "84dbf1feee314c3928daa7911fba08f1a8d07d0b55717735340458d95d72b2c1"
+        },
+        {
+          "name": "calibration",
+          "start_line": 113,
+          "end_line": 118,
+          "sha256": "790543146e53f52b2cf358c33f7aa1acaa80291dc4f7060d754b6494b779035f"
+        },
+        {
+          "name": "oneSE",
+          "start_line": 119,
+          "end_line": 121,
+          "sha256": "ee4111c6ebd36cf3cca997fa1160dfa94e44e20ee73726a95849c6aa953cd226"
+        }
+      ]
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/query_noise/decoder.py",
+      "source_sha256": "eedc9a338e966b9a67c6f7b8176418cbe2e51ba626b3aaf1044c9600c8fd1c22",
+      "destination": "noise_decoder.py",
+      "destination_sha256": "eedc9a338e966b9a67c6f7b8176418cbe2e51ba626b3aaf1044c9600c8fd1c22",
+      "adaptation": [],
+      "complete_module": true
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/query_noise/noise.py",
+      "source_sha256": "2d4b5fc623921f0d19431b5d5b98f43a58f234954dc67c71b295adfc63ddcfd8",
+      "destination": "noise.py",
+      "destination_sha256": "2d4b5fc623921f0d19431b5d5b98f43a58f234954dc67c71b295adfc63ddcfd8",
+      "adaptation": [],
+      "complete_module": true
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/identification_efficiency/recover_only.py",
+      "source_sha256": "2769f1966c901b7ca69b4091d91c130658f2ea7a9e6a40ab15c772f582a2128b",
+      "destination": "recover_only.py",
+      "destination_sha256": "2769f1966c901b7ca69b4091d91c130658f2ea7a9e6a40ab15c772f582a2128b",
+      "adaptation": [],
+      "complete_module": true
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/identification_efficiency/oracle_interface.py",
+      "source_sha256": "6770cbecb7a85028f5f609dfe7b7d4718ceba1cabaa9d178e176e947c053cbc8",
+      "destination": "oracle_interface.py",
+      "destination_sha256": "6770cbecb7a85028f5f609dfe7b7d4718ceba1cabaa9d178e176e947c053cbc8",
+      "adaptation": [],
+      "complete_module": true
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/route_src/contextmotifsurv_v16/tissue_full/inputs.py",
+      "source_sha256": "17d041b52d4ef3513c9f2941c813d8b49c1b56a0f916856ef4b7f606287eed27",
+      "destination": "parent_core.py",
+      "destination_sha256": "83567d5ff2c27cdb33913a8ffc9ee9d529fc7e6a4b089c9ba32339d99e8a7656",
+      "adaptation": "imports and constants only; selected unit bodies verbatim",
+      "units": [
+        {
+          "name": "parent_components",
+          "start_line": 127,
+          "end_line": 156,
+          "sha256": "f3c64db83890ee0ed7c71e73e6e6187d3a38ec93634079bb405979ad9a45b521"
+        }
+      ]
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/external_crossed/original_numeric.py",
+      "source_sha256": "b77cb3128d59c212d9703a2988162138e8cba5d9b014027c4e09fdb0edd81ba7",
+      "destination": "motif_core.py",
+      "destination_sha256": "338a8135d5aa08d4497ad76b2aefe62076723e81bd9b50d1de68663e1783e8cb",
+      "adaptation": "imports and constants only; selected unit bodies verbatim",
+      "units": [
+        {
+          "name": "canonical_lookup",
+          "start_line": 4,
+          "end_line": 18,
+          "sha256": "71e88aacd39112b5b311584ad15b0ec0c8f20c9ccd4c42c4cc9c963d1d156dba"
+        },
+        {
+          "name": "decode_type",
+          "start_line": 21,
+          "end_line": 34,
+          "sha256": "bd9e0a960cf5b3e4166871521292277a10f63dadf62eb2c78d9e03290c909d6d"
+        },
+        {
+          "name": "iter_numeric_window",
+          "start_line": 37,
+          "end_line": 88,
+          "sha256": "0ee474eadff3f38f83521d9f57b13e080cc8959216aa3c5f04d3aced7506f0e0"
+        },
+        {
+          "name": "_window_locus_components",
+          "start_line": 91,
+          "end_line": 129,
+          "sha256": "ebae3e3f708135c8fe4d38ea6ee784caf544d48232c6936eaf5e62537900988f"
+        }
+      ]
+    },
+    {
+      "source": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/reference_code/external_crossed/native/graph_kernel.cpp",
+      "source_sha256": "239bf882f6497c095580bf4abac9f4f8babd3925a965061308ffebbacf8ead68",
+      "destination": "native/graph_kernel.cpp",
+      "adaptation": "none; compile locally"
+    }
+  ]
+}

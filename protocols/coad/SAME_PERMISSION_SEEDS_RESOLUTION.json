@@ -1,0 +1,26 @@
+{
+  "COAD_test_responses_used": false,
+  "at": "2026-11-02T09:59:37.360950+00:00",
+  "exact_source_line": "R-edge/L-edge：前两次组织查询与M完全相同；后三次均为P→0、k=1，仅随机/一般空间匹配选边，沿用V1.23的候选池、尺度、匹配约束和5个种子2026102301—2026102305。这是关系选边对照，不是V1.17的局部组织替换R/L。",
+  "formal_analysis_lock_complete": false,
+  "historical_fixed_state_ids_or_models_adopted": false,
+  "id": "same_permission_five_seeds",
+  "line": 77,
+  "original_config_absence_does_not_make_documented_values_unknown": true,
+  "original_external_CONFIG_json_available": false,
+  "other_COAD_protocol_settings_unchanged": true,
+  "scope": "R-edge/L-edge random and spatially matched relation selection only",
+  "seeds": [
+    2026102301,
+    2026102302,
+    2026102303,
+    2026102304,
+    2026102305
+  ],
+  "source": {
+    "bytes": 25951,
+    "path": "/ics/yixuandai/dyx/cross_cancer/MOTIF_CROSS_CANCER_V1/scientific_reference/HISTORICAL_EXTERNAL_PLAN.txt",
+    "sha256": "7a4ac25edb275af01656a1ec82d08f384c0b13418ca1a0ad7f6c53d26bc0dbd9"
+  },
+  "status": "resolved_from_explicit_reference_plan"
+}

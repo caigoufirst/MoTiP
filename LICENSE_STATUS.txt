@@ -1,0 +1,15 @@
+License status: pending author/institution selection.
+
+No open-source license has been assigned to this repository. The authors have
+authorized publication of the source code; a code reuse license remains to be
+selected. Public availability does not itself assign a reuse license.
+
+Third-party components are referenced rather than bundled as model weights or
+installed libraries. The workflows use UNI2-h, PyTorch/torchvision, timm,
+OpenSlide, NumPy, SciPy, pandas, scikit-learn, scikit-survival, Shapely and other
+dependencies recorded in environments/. Their respective terms continue to
+apply. Access to encoder weights is separate from access to this source code.
+
+Original notices in copied source are preserved. Dependencies and clinical or
+image data are not relicensed by this package. No paper DOI, copyright owner or
+author list has been invented.

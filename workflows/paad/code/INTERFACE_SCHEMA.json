@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "entry": "python3 code/launch.py CONFIG --stage STAGE",
+  "cohort_config": {
+    "required": [
+      "cohort",
+      "raw_wsi_root",
+      "output_root",
+      "work_root",
+      "clinical_table",
+      "clinical_format",
+      "shared_protocol",
+      "encoder_checkpoint",
+      "original_table_columns",
+      "bundle_root",
+      "runtime_python"
+    ],
+    "clinical_format": "tsv; UTF-8-sig; file extension is ignored",
+    "original_table_columns_required": [
+      "patient_id",
+      "time",
+      "event",
+      "age",
+      "sex",
+      "stage"
+    ],
+    "optional_source_paths": [
+      "metadata_json",
+      "sample_sheet",
+      "gdc_clinical_json",
+      "biospecimen_json"
+    ],
+    "optional_runtime": [
+      "cuda_library_root",
+      "runtime_readonly_package_roots",
+      "shared_release_archive"
+    ],
+    "path_constraints": "new work/output roots outside raw image and original bundle roots; source inputs read-only"
+  },
+  "patient_table": {
+    "unit": "one patient, one prelocked first-QC-passing primary diagnostic slide",
+    "required_columns": [
+      "patient_id",
+      "event",
+      "time",
+      "Age",
+      "Gender",
+      "Stage"
+    ],
+    "event": "0 censored, 1 death; independently verified against each cohort GDC source",
+    "time": "finite positive days; unconfirmed origin explicitly retained",
+    "clinical_categories": "age numeric with training imputation; Gender and Stage categorical with training-owned unknown encoding"
+  },
+  "feature_interface": {
+    "raw_patch_features": "N by 1536 float32, z112.float32.npy",
+    "support": "N by 224 by 28 uint8 packed bit masks, support.h5; 0.5 micrometers/pixel",
+    "mapping": "feature_mapping.parquet has unique patch_id and feature_row, actual MPP and physical read coordinates",
+    "local_descriptors": "50 by 3072 float64 mean and SD; leading 1536 means enter scoped G20",
+    "coarse_features": {
+      "area": 26400,
+      "coverage": 26400,
+      "concentration": 26400,
+      "den": 180,
+      "valid": 180,
+      "empty": 180
+    },
+    "AP": "integer canonical graph keys and counts; training-selected representation owned by each scope"
+  },
+  "formal_gates": [
+    "exact shared source/dependency release",
+    "source-confirmed clinical event/time",
+    "pixel QC and frozen encoding receipts",
+    "label-free K50 and geometry receipts",
+    "immutable analysis lock before training-owned dictionary and survival fits"
+  ],
+  "cohort_independent": true,
+  "historical_runners_imported": false
+}

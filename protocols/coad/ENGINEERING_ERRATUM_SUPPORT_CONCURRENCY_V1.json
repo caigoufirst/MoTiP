@@ -1,0 +1,143 @@
+{
+  "CPU_handoff": {
+    "bytes": 4072,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/SUPPORT_CPU_HANDOFF.json",
+    "sha256": "b233817c8498ab58bb589dfc373fef81fcbc763cd092c352e51b0b8bea955dec"
+  },
+  "GPU_workers_not_restarted": true,
+  "QC_accounting": "Verified fewer-than-50-patch exclusions are separately accounted, never labelled as support or feature success, and no longer stay permanently pending",
+  "affected": [
+    {
+      "current_support": {
+        "bytes": 1756,
+        "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/datasets/support/023ca8d1-d8ef-492e-b542-e5e16e1ded09/COMPLETE.json",
+        "sha256": "1174e9f0cf5986234bd0a8afc458b04fcb68f01375b9358d57be6764dee7f68a"
+      },
+      "file_id": "023ca8d1-d8ef-492e-b542-e5e16e1ded09",
+      "geometry": {
+        "bytes": 1366,
+        "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/datasets/patch_geometry_v2/023ca8d1-d8ef-492e-b542-e5e16e1ded09/COMPLETE.json",
+        "sha256": "ee2617b832ef758cf4b956ffe287d92612c3ba203e8158a2f2085e60e5a337d5"
+      },
+      "old_support": {
+        "bytes": 1756,
+        "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/datasets/support/023ca8d1-d8ef-492e-b542-e5e16e1ded09/COMPLETE.json",
+        "sha256": "19080f232015b00fbc6a0e8543f0179d05c9cb9a0fb638860a3876dcdda21a62"
+      }
+    },
+    {
+      "current_support": {
+        "bytes": 1759,
+        "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/datasets/support/930bd45f-64f8-48a9-a4f3-e14c383ce6b6/COMPLETE.json",
+        "sha256": "bce13139e01e84b8256df66fbe7cb45d6fbb65375cd406ac8c1eaecaa2fc6936"
+      },
+      "file_id": "930bd45f-64f8-48a9-a4f3-e14c383ce6b6",
+      "geometry": {
+        "bytes": 1368,
+        "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/datasets/patch_geometry_v2/930bd45f-64f8-48a9-a4f3-e14c383ce6b6/COMPLETE.json",
+        "sha256": "9a7ed2b7f859b88869f110fc551971009a4f05090ed9503c17775809f686fd4f"
+      },
+      "old_support": {
+        "bytes": 1759,
+        "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/datasets/support/930bd45f-64f8-48a9-a4f3-e14c383ce6b6/COMPLETE.json",
+        "sha256": "0e4e81547e45703846490147356a7e2e14f7ff4af1afd0684f404c7e109e4ed7"
+      }
+    },
+    {
+      "current_support": {
+        "bytes": 1756,
+        "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/datasets/support/ae37fe26-235b-465b-89c2-dd3b30473da2/COMPLETE.json",
+        "sha256": "0b26fd9c24056dfb7f6581175e53a4691b85d5612e07ff59df7f92342d69fb0c"
+      },
+      "file_id": "ae37fe26-235b-465b-89c2-dd3b30473da2",
+      "geometry": {
+        "bytes": 1366,
+        "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/datasets/patch_geometry_v2/ae37fe26-235b-465b-89c2-dd3b30473da2/COMPLETE.json",
+        "sha256": "53664322841e6485d9f67ce3e4a5652a5a5b3aceb3224a0ebc7f7a98a09f1226"
+      },
+      "old_support": {
+        "bytes": 1756,
+        "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/datasets/support/ae37fe26-235b-465b-89c2-dd3b30473da2/COMPLETE.json",
+        "sha256": "b999ba529ba290637b3935324c01d4badab32203201507fd1917525e8d5c2751"
+      }
+    }
+  ],
+  "at": "2026-11-03T00:03:03.857297+00:00",
+  "changed_execution_files": [
+    {
+      "bytes": 3142,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/support_guard.py",
+      "sha256": "b445b31f529c4bb9ee65a6d962c8dac2b698752bae03617ef7e863f1d260edc6"
+    },
+    {
+      "bytes": 6396,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/audit_support_assets.py",
+      "sha256": "5b683ce40c07b78a22a815cf51864ca0d923844fd80d3a05c491077e9f481ee2"
+    },
+    {
+      "bytes": 13859,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/monitor_integrity.py",
+      "sha256": "462b4e1de4f2c24f058bd110d13f1106bf3b8d5d290850381b5ceca4f44a48a7"
+    },
+    {
+      "bytes": 3142,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/precompute_geometry.py",
+      "sha256": "b99d1795d0b353b307bdf7e71ed7152caebdfd5dd9167f7b7d2f302a0e48be53"
+    },
+    {
+      "bytes": 3283,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/geometry_backfill.py",
+      "sha256": "e71ec996fd368844c60c124d71628fd20c7770101b15dedfe62a14391b65469f"
+    },
+    {
+      "bytes": 8577,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/run_cross_cancer.py",
+      "sha256": "05cca06f7037406c87e01eb892ea70342170aa421f47242c473db228e84a2396"
+    },
+    {
+      "bytes": 3421,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/repair_geometry_receipts.py",
+      "sha256": "0815baff982d7a640c8cec09c3819e7608eea6a04b3be6842287f6166172405f"
+    }
+  ],
+  "correction": "Serialize support commits by file ID; never regenerate a committed mismatching support; retain old geometry and use it only after complete CPU reconstruction from current independently verified support gives identical patch rows and every pair",
+  "formal_model_or_response_used": false,
+  "frozen": true,
+  "numerical_implementations_unchanged": [
+    {
+      "bytes": 8390,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/graph_build.py",
+      "sha256": "821e36a31c9879fb88e9e9fbbee21d482deed768ed9aa21daa82f5fa176469bb"
+    },
+    {
+      "bytes": 45159,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/spatial.py",
+      "sha256": "07a6ac132befc34cbebd0d808182f934884d50473079e55c7dd15da67bec2258"
+    },
+    {
+      "bytes": 19138,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/geometry.py",
+      "sha256": "47bdb0a1271038b650fd90f04b3597bbfaff7dd1c99a745839ca8dab377b1afe"
+    },
+    {
+      "bytes": 1303,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/geometry_exact.py",
+      "sha256": "7727ca05c6a9da3420ecf10923dba8a855800fd1b40e200f599d7a64abced985"
+    },
+    {
+      "bytes": 12769,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/reusable_geometry.py",
+      "sha256": "9ac1270b50f16926652980028ce3f4b23403e71d57a16c26728fa23d4dac5acb"
+    }
+  ],
+  "observed_issue": "Concurrent outcome-free support creation changed receipt identity; three cached patch geometries retain valid numerical files but cite an earlier support receipt",
+  "old_assets_not_overwritten": true,
+  "replay_requirement": "Per-file geometry_receipt_resolutions/COMPLETE.json must pass exact full-data comparison and remain checksum-valid before source-receipt bridge is accepted",
+  "scientific_rules_changed": false,
+  "validation": {
+    "bytes": 1310,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/SUPPORT_GUARD_VALIDATION.json",
+    "sha256": "7d0243d96ef6883229c28e94155438220e406c64b67da6c601a3582cd7f90dd4"
+  },
+  "version": "COAD_SUPPORT_COMMIT_CONCURRENCY_V1"
+}

@@ -1,0 +1,60 @@
+{
+  "COAD_test_responses_accessed": false,
+  "GPU_reencoding_required": false,
+  "affected": [
+    {
+      "CPU": 26,
+      "file_id": "0e5316aa-c726-46e3-881b-c2bf918c1231",
+      "previous_backfill": {
+        "bytes": 13014,
+        "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/GEOMETRY_BACKFILL_2.json",
+        "sha256": "4f4c60f57bbd78ccec51946af75036104654f6ac5ac89f05224f09ac9aff448d"
+      },
+      "previous_failure": "ResourceCheckpoint('Resource checkpoint: disk/RAM reserve reached')"
+    },
+    {
+      "CPU": 27,
+      "file_id": "96b86ad8-69b1-4ce5-9382-6175af5db999",
+      "previous_backfill": {
+        "bytes": 13724,
+        "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/GEOMETRY_BACKFILL_3.json",
+        "sha256": "1acc77aeacdf37006bb9dd2fa3b31545e72c40e9869daacb19e39c513ef92008"
+      },
+      "previous_failure": "ResourceCheckpoint('Resource checkpoint: disk/RAM reserve reached')"
+    }
+  ],
+  "at": "2026-11-03T10:59:43.957308+00:00",
+  "code": {
+    "bytes": 4252,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/resume_pending_geometry.py",
+    "sha256": "06e4c1349074c2e46a71048d9c06f6bb799f298bf169082ad57a145112aaa7da"
+  },
+  "frozen": true,
+  "issue": "The prior CPU geometry dispatchers retained capacity checkpoints in permanent failure lists; two unfinished units did not retry after RAM recovered.",
+  "numerical_sources": [
+    {
+      "bytes": 12769,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/reusable_geometry.py",
+      "sha256": "9ac1270b50f16926652980028ce3f4b23403e71d57a16c26728fa23d4dac5acb"
+    },
+    {
+      "bytes": 8390,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/graph_build.py",
+      "sha256": "821e36a31c9879fb88e9e9fbbee21d482deed768ed9aa21daa82f5fa176469bb"
+    },
+    {
+      "bytes": 3142,
+      "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/code/local_method/support_guard.py",
+      "sha256": "b445b31f529c4bb9ee65a6d962c8dac2b698752bae03617ef7e863f1d260edc6"
+    }
+  ],
+  "original_assets_preserved": true,
+  "remedy": "Resume only those two registered units with unchanged numerical patch_pairs, verified existing chunks and retryable ResourceCheckpoint handling.",
+  "scientific_rules_changed": false,
+  "validation": {
+    "bytes": 1120,
+    "path": "/ics/yixuandai/dyx/cross_cancer_runs/COAD_v1/audit/GEOMETRY_CAPACITY_RESUME_VALIDATION.json",
+    "sha256": "5eae065d98d95cddf8c2a2da7357416f71ecfb48e0bf5b071532da2aee29a6c3"
+  },
+  "version": "COAD_GEOMETRY_CAPACITY_RESUME_V1"
+}
