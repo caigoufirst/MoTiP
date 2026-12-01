@@ -39,6 +39,7 @@ python scripts/run_checks.py --output /tmp/motip-checks
 
 | 想看什么 | 文件 |
 |---|---|
+| 详细实验协议、模型任务表、完整参数与种子 | [实验协议](docs/EXPERIMENTAL_PROTOCOL.md) |
 | 论文每项实验对应哪些代码 | `docs/PAPER_TO_CODE.md` |
 | 三个癌种怎样选择目标 | `docs/TARGET_SELECTION.md` |
 | 如何准备新的运行目录、还缺哪些输入 | `docs/REPRODUCING.md` |

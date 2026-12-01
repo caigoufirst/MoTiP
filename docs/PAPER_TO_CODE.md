@@ -1,5 +1,8 @@
 # Paper experiments and code
 
+The [experimental protocol](EXPERIMENTAL_PROTOCOL.md) describes the response-model
+assignments, perturbation settings and evaluation rules used by these analyses.
+
 Paths below are relative to the repository root. Figure numbers follow the
 current manuscript: Figure 6 is the spatial atlas; Figure 7 is the four-patch
 response-accounting example. Presentation-only manuscript/figure generators are

@@ -7,6 +7,17 @@ and reproducibility documentation are publicly available.
 Repository: https://github.com/caigoufirst/MoTiP
 Code snapshot tag: `v0.1.0`
 
+## Protocol documentation, 2026-12-02
+
+Added [the detailed experimental protocol](EXPERIMENTAL_PROTOCOL.md), including
+the eight-row task-to-model registry, representation and state-count selection,
+known-rule and noise benchmarks, perturbation settings, matching, response
+accounting, model characterization and cross-cancer target selection. These
+details now accompany the research code and are linked from the article.
+
+This update changes documentation only. Scientific source files, recorded
+configurations, results and the `v0.1.0` code snapshot remain unchanged.
+
 ## Changes made during code organization
 
 1. Collected the actual gastric source snapshot, PAAD V2 source, and the final

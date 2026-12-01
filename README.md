@@ -67,6 +67,7 @@ mapped in [terminology](docs/TERMINOLOGY.md).
 ## Reproduction and reading guide
 
 - [中文说明](README_zh.md)
+- [Detailed experimental protocol and response-model registry](docs/EXPERIMENTAL_PROTOCOL.md)
 - [Paper experiments and source files](docs/PAPER_TO_CODE.md)
 - [Target selection, thresholds and tie handling](docs/TARGET_SELECTION.md)
 - [Reproduction levels and required inputs](docs/REPRODUCING.md)

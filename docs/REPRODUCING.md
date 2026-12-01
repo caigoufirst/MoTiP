@@ -1,5 +1,10 @@
 # Reproducing the method and paper experiments
 
+See the [experimental protocol](EXPERIMENTAL_PROTOCOL.md) for the task-to-model
+registry, representation settings, perturbation paths, matching rules, response
+thresholds and cross-cancer tuning. The protocol links each component to the
+implementation and recorded configuration.
+
 ## What can run from this package alone?
 
 | Level | Included | Additional inputs | Release validation |
