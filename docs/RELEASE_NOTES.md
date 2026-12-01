@@ -1,11 +1,11 @@
-# MoTiP private submission snapshot
+# MoTiP research code
 
-Code organization was completed on 2026-11-30. On 2026-12-01, the author requested
-private GitHub storage during submission. Public release is planned upon paper
-publication, subject to applicable third-party license restrictions.
+Code organization was completed on 2026-11-30. The repository was made public
+on 2026-12-01. The MoTiP source code, training and evaluation configurations,
+and reproducibility documentation are publicly available.
 
 Repository: https://github.com/caigoufirst/MoTiP
-Private snapshot tag: `v0.1.0`
+Code snapshot tag: `v0.1.0`
 
 ## Changes made during code organization
 
@@ -50,6 +50,3 @@ gastric files; those scientific files were not rewritten.
 The repository contains research source code, analysis configurations,
 documentation and synthetic validation receipts. Raw data, model/encoder
 weights, private IHGC assets and full installed environments are excluded.
-A code reuse license and final paper citation remain to be specified.
-
-The manuscript has not been changed to claim that code is publicly available.

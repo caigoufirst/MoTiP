@@ -11,16 +11,13 @@ the fitted additive score used in those experiments.
 This repository contains the research code and analysis configurations for
 **MoTiP: Motif-conditioned virtual tissue perturbation in computational
 pathology**. The manuscript snapshot is recorded in
-`provenance/PAPER_IDENTITY.json`. A code license and final paper citation remain
-to be specified; see [license status](LICENSE_STATUS.txt).
+`provenance/PAPER_IDENTITY.json`.
 
 Repository: [caigoufirst/MoTiP](https://github.com/caigoufirst/MoTiP).
-Private submission snapshot: `v0.1.0`.
+Code snapshot: `v0.1.0`.
 
-The implementation is not publicly available at initial submission. We plan to
-release the source code, training and evaluation configurations, and
-reproducibility materials upon publication, subject to applicable third-party
-license restrictions.
+The MoTiP source code, training and evaluation configurations, and
+reproducibility documentation are publicly available in this repository.
 
 ## Start here
 
@@ -74,7 +71,6 @@ mapped in [terminology](docs/TERMINOLOGY.md).
 - [Target selection, thresholds and tie handling](docs/TARGET_SELECTION.md)
 - [Reproduction levels and required inputs](docs/REPRODUCING.md)
 - [Release scope and changes](docs/RELEASE_NOTES.md)
-- [License status and third-party components](LICENSE_STATUS.txt)
 
 Raw slides, individual clinical tables, IHGC images, encoder/model weights and
 large cached graphs are not distributed in this package. Historical scripts in

@@ -3,8 +3,8 @@
   "manuscript_sha256": "427badac3f980771450f752e02ca9a18e8a3f65a7dc6f2bbabe4b7daa2c59855",
   "recorded_date": "2026-11-30",
   "manuscript_included": false,
-  "publication_status": "private submission snapshot; public release planned upon paper publication, subject to applicable third-party license restrictions",
-  "repository_visibility": "private",
+  "publication_status": "source code, training and evaluation configurations, and reproducibility documentation publicly available",
+  "repository_visibility": "public",
   "repository_url": "https://github.com/caigoufirst/MoTiP",
   "release_tag": "v0.1.0",
   "snapshot_date": "2026-12-01"

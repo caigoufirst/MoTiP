@@ -1,9 +1,7 @@
-License status: pending author/institution selection.
+Code availability and third-party components
 
-No open-source license has been assigned to this repository. The repository
-remains private during submission. Public release is planned upon paper
-publication, subject to applicable third-party license restrictions. A code
-reuse license remains to be selected.
+The MoTiP source code is publicly available at
+https://github.com/caigoufirst/MoTiP.
 
 Third-party components are referenced rather than bundled as model weights or
 installed libraries. The workflows use UNI2-h, PyTorch/torchvision, timm,
